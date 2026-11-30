@@ -1,0 +1,40 @@
+{
+  "figure": "fig_methods_demonstration",
+  "producer": {
+    "path": "docs/research/paper_copy_trading/submission/figures/scripts/make_corrected_figures.py",
+    "sha256": "54e6536d5310833e0f687452a88d4fa21b86d3c551fe95e8d34acd754bb211af"
+  },
+  "scope": "Plotted numerical data derive from these immediate artifacts and the supplied function. Axis ticks, layout, and policy annotations are declared in the producer.",
+  "inputs": [
+    {
+      "path": "analysis/metrics_v2/reviewer_revision_audit_20260726.json",
+      "sha256": "28c94af03f81d24fbf620c73a53c03b177bada3db7d400f764493258a52c81fe"
+    },
+    {
+      "path": "analysis/metrics_v2/historical_condition_map_sqlite/complete_wallets_ledger.json.gz",
+      "sha256": "712de87f582dacfec082e80aaa8576ac64b09e276b4d7c8695e3c3a2c6a5c2a8"
+    },
+    {
+      "path": "analysis/metrics_v2/oos_condition_map_sqlite_60d/complete_wallets_ledger.json.gz",
+      "sha256": "3c7d95a4669819797056d629d336de311f29e6b5ab7743c3b43e9ba9b33a3843"
+    },
+    {
+      "path": "analysis/metrics_v2/wi213_leaderboard_transfer_audit_60d.json",
+      "sha256": "1f306b975b7d58088e9520f9b42eadd1e8ddf1579099629bf977bf0d37d69a8d"
+    },
+    {
+      "path": "analysis/metrics_v2/leader_price_floor_primary_20261119.json",
+      "sha256": "426adbdf8a26e9ce3dbb6467cd86d78056980a4dcba51591bc5d468bfa98bad2"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "docs/research/paper_copy_trading/submission/figures/fig_methods_demonstration.pdf",
+      "sha256": "f3d6667ee0ef6d3a8afb7be27570c730ac933e38505749f55eea53ad3c289531"
+    },
+    {
+      "path": "docs/research/paper_copy_trading/submission/figures/fig_methods_demonstration.png",
+      "sha256": "a8c83068d22a1fad3f75564425d3a8aabf2e90fd8df4f348825c249936caa92c"
+    }
+  ]
+}

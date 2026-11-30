@@ -1,0 +1,36 @@
+{
+  "figure": "fig_protocol_diagnostics",
+  "producer": {
+    "path": "docs/research/paper_copy_trading/submission/figures/scripts/make_corrected_figures.py",
+    "sha256": "54e6536d5310833e0f687452a88d4fa21b86d3c551fe95e8d34acd754bb211af"
+  },
+  "scope": "Plotted numerical data derive from these immediate artifacts and the supplied function. Axis ticks, layout, and policy annotations are declared in the producer.",
+  "inputs": [
+    {
+      "path": "analysis/metrics_v2/condition_map_matched_pool_contrast_complete_random.json",
+      "sha256": "5fc1bce7f772d842fa0f10ea77854e276bdbf3a427a2e87f3ab1e0b3a328a988"
+    },
+    {
+      "path": "analysis/metrics_v2/condition_map_matched_pool_contrast_all_random.json",
+      "sha256": "45bc07d94d099f838d4ebe39374b4e9969428e15599269d4e55803ae29ac7eca"
+    },
+    {
+      "path": "analysis/metrics_v2/leader_price_floor_primary_20261119.json",
+      "sha256": "426adbdf8a26e9ce3dbb6467cd86d78056980a4dcba51591bc5d468bfa98bad2"
+    },
+    {
+      "path": "analysis/metrics_v2/persistence_reanalysis_20261114/wi210_persistence_style_audit.json",
+      "sha256": "ac4451af81ebfa6190c41c47dc36d0f7bd2047962b0fec8327e6f7a5ace0bebf"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "docs/research/paper_copy_trading/submission/figures/fig_protocol_diagnostics.pdf",
+      "sha256": "d1c572534df627ab00abf72a04bf3d6647ae97847c89be0283787c22d80fa6ec"
+    },
+    {
+      "path": "docs/research/paper_copy_trading/submission/figures/fig_protocol_diagnostics.png",
+      "sha256": "9812d3455ec6db660bc8a4551067c1f03d254ff479d368c844dd3befc958b8c6"
+    }
+  ]
+}

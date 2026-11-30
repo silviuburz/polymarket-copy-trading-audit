@@ -1,0 +1,21 @@
+# Python dependencies for "Auditing Public-Leader Copy-Trading Evaluations in Prediction Markets"
+# Reference environment: Python 3.12.3 on Linux x86_64. Use requirements-lock.txt for reproduction.
+
+# HTTP requests for Polymarket API access
+requests>=2.31.0
+
+# Streaming parser for multi-hundred-MB compressed trader histories
+ijson>=3.3.0
+
+# Statistical tests (t-test, chi-squared, Cohen's d)
+numpy>=1.26.0
+scipy>=1.11.0
+
+# Manuscript figure generation
+matplotlib>=3.8.0
+
+# Reproducibility and regression tests
+pytest>=8.0.0
+
+# All other functionality uses the Python standard library:
+# json, csv, math, logging, datetime, collections, argparse, threading, etc.

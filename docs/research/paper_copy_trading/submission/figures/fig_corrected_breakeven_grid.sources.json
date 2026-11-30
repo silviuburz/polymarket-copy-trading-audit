@@ -1,0 +1,28 @@
+{
+  "figure": "fig_corrected_breakeven_grid",
+  "producer": {
+    "path": "docs/research/paper_copy_trading/submission/figures/scripts/make_corrected_figures.py",
+    "sha256": "54e6536d5310833e0f687452a88d4fa21b86d3c551fe95e8d34acd754bb211af"
+  },
+  "scope": "Plotted numerical data derive from these immediate artifacts and the supplied function. Axis ticks, layout, and policy annotations are declared in the producer.",
+  "inputs": [
+    {
+      "path": "analysis/metrics_v2/wi207_breakeven_prevalence_grid.json",
+      "sha256": "493257b389e8c24f49a28d8bbb607ffa8592440153fca34608efe0279b759b67"
+    },
+    {
+      "path": "analysis/metrics_v2/wi207_breakeven_prevalence_grid_audit.json",
+      "sha256": "d13b9cd8799e8d67b18bbae000b2f259e4455c7612e1a12df8c28f764c7218db"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "docs/research/paper_copy_trading/submission/figures/fig_corrected_breakeven_grid.pdf",
+      "sha256": "15ceeff358b3ca2009917ae1f642664ab023028fe4f5d4af5f3d98cf70df1aa5"
+    },
+    {
+      "path": "docs/research/paper_copy_trading/submission/figures/fig_corrected_breakeven_grid.png",
+      "sha256": "4d7f4973e99623ccab90c351be513d0fca1b3c179a904783518f09fb0d110e72"
+    }
+  ]
+}

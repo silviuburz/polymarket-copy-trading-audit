@@ -1,0 +1,635 @@
+{
+  "schema_version": 1,
+  "bundle_format": "copy-trading-normalized-facts-v1",
+  "manifest": "input_manifest.json",
+  "units": {
+    "prices": "USDC per binary share, in [0,1] where admissible",
+    "returns": "percent; interval differences are percentage points",
+    "time": "integer Unix seconds, UTC"
+  },
+  "scope": "Offline numerical reanalysis of declared frozen normalized inputs. Not API recapture, raw-to-normalized ingestion, independent validation of normalization, or a bulk-data distribution.",
+  "parameters": {
+    "premium": 0.01,
+    "stake": 100.0,
+    "bootstrap_primary": 10000,
+    "bootstrap_contrast": 10000,
+    "bootstrap_persistence": 5000,
+    "bootstrap_crossing": 10000,
+    "persistence_split_date": "2025-07-01",
+    "persistence_min_positions": 20,
+    "persistence_profiles": [
+      {
+        "file": "wi210_persistence_style_audit.json",
+        "split_date": "2025-07-01",
+        "min_positions": 20
+      },
+      {
+        "file": "wi210_persistence_style_audit_min10.json",
+        "split_date": "2025-07-01",
+        "min_positions": 10
+      },
+      {
+        "file": "wi210_persistence_style_audit_split_2025-04-01_min10.json",
+        "split_date": "2025-04-01",
+        "min_positions": 10
+      },
+      {
+        "file": "wi210_persistence_style_audit_split_2025-10-01_min10.json",
+        "split_date": "2025-10-01",
+        "min_positions": 10
+      }
+    ],
+    "synthetic": {
+      "prevalences": [
+        0.1,
+        0.3,
+        0.5,
+        1.0
+      ],
+      "conditional_edges": [
+        0.0,
+        0.01,
+        0.02,
+        0.03,
+        0.05,
+        0.07,
+        0.1,
+        0.15
+      ],
+      "seed_base": 3000,
+      "seed_count": 20,
+      "n_traders": 200,
+      "n_markets": 1000,
+      "markets_per_trader": 200
+    },
+    "expansion": {
+      "origin": "2026-05-23",
+      "historical_blocks": [
+        [
+          "2023-01-01",
+          "2023-12-31"
+        ],
+        [
+          "2024-01-01",
+          "2024-06-30"
+        ],
+        [
+          "2024-07-01",
+          "2024-12-31"
+        ],
+        [
+          "2025-01-01",
+          "2025-06-30"
+        ],
+        [
+          "2025-07-01",
+          "2025-12-31"
+        ],
+        [
+          "2026-01-01",
+          "2026-05-02"
+        ]
+      ],
+      "ranking_metrics": [
+        "win_rate",
+        "total_pnl",
+        "stake_roi",
+        "equal_pos_roi",
+        "brier"
+      ],
+      "minimum_counts": [
+        1,
+        5,
+        10,
+        25,
+        50
+      ],
+      "brier_minimum_counts": [
+        5,
+        10,
+        25,
+        50
+      ],
+      "sensitivity_metrics": [
+        "brier",
+        "stake_roi"
+      ],
+      "sensitivity_minimum_counts": [
+        10,
+        25
+      ],
+      "lookback_days": [
+        30,
+        60,
+        90,
+        180
+      ],
+      "top_k": [
+        5,
+        10,
+        25
+      ],
+      "recent_buys": {
+        "lookback_days": 14,
+        "minimum": 5
+      },
+      "first_m": [
+        1,
+        3,
+        5,
+        10,
+        25,
+        null
+      ],
+      "time_horizon_days": [
+        3,
+        7,
+        14,
+        30
+      ],
+      "delay_seconds": [
+        60,
+        300,
+        900,
+        1800,
+        3600,
+        21600,
+        86400
+      ],
+      "price_gates": [
+        "G0_ungated",
+        "G1_fill_le_leader",
+        "G2_mid_le_leader",
+        "G3_drift_le_2c",
+        "G4_drift_le_5c",
+        "G5_flat_band"
+      ],
+      "follow_key": [
+        "unit",
+        "conditionId",
+        "label"
+      ],
+      "cap_consumption": "Every accepted fill, including non-primary quote sources, consumes follow and horizon caps.",
+      "request_failures": "Replay recorded case-specific failures and propagate uncertain cap states; a missing bundle lookup is a fatal input error, never a frozen request failure."
+    }
+  },
+  "components": {
+    "protocol": {
+      "dependencies": [
+        "primary"
+      ],
+      "required_roles": [
+        "study_protocol",
+        "capture_metadata",
+        "entity_exclusions",
+        "expansion_historical",
+        "expansion_prospective60",
+        "expansion_prospective150"
+      ],
+      "scope": "Verify declared policy, lock/capture dates and identity masks against supplied study facts. Recompute cohort counts from identifiers; do not recreate historical protocol attestations."
+    },
+    "primary": {
+      "dependencies": [
+        "accounting"
+      ],
+      "required_roles": [
+        "follows_historical",
+        "follows_prospective",
+        "follows_random_complete",
+        "follows_random_all"
+      ],
+      "scope": "Recompute fills, per-event returns, support cells, intervals, concentration and equal-leader inference on frozen accepted-event identities. Does not reselect the original primary sample."
+    },
+    "matched": {
+      "dependencies": [
+        "primary"
+      ],
+      "required_roles": [],
+      "scope": "Recompute exact-market-side and month-price contrasts and wallet-cluster bootstrap from accepted-event facts."
+    },
+    "persistence": {
+      "required_roles": [
+        "persistence_leaderboard",
+        "persistence_random"
+      ],
+      "scope": "Recompute all four pre-existing persistence specifications from frozen current-map position facts. Versioned reanalysis supersedes, but does not overwrite or claim parity with, the older normalization snapshot."
+    },
+    "synthetic": {
+      "required_roles": [],
+      "scope": "Regenerate every fixture and policy run from fixed seeds, then recompute grid aggregation and paired-seed crossing bootstrap. Does not read the recorded grid summaries."
+    },
+    "scoring": {
+      "required_roles": [
+        "scoring_historical",
+        "scoring_prospective"
+      ],
+      "scope": "Recompute price-domain diagnostics and raw/clipped/excluded rankings from numeric sufficient score series. Raw-field join and ingestion counts are not regenerated."
+    },
+    "candidate": {
+      "required_roles": [
+        "candidate_facts"
+      ],
+      "scope": "Recompute the original candidate-clock decision tables and independent cap paths from frozen normalized candidate/reference facts. Does not backfill the later investigation."
+    },
+    "accounting": {
+      "required_roles": [
+        "accounting_endpoint_facts"
+      ],
+      "scope": "Recompute accounting identities, gates and panel summaries from observed endpoint-component totals. Per-leader arm activity observations are unavailable; transfer prevalence is not reproduced."
+    },
+    "expansion": {
+      "dependencies": [
+        "primary"
+      ],
+      "required_roles": [
+        "expansion_historical",
+        "expansion_prospective60",
+        "expansion_prospective150",
+        "frozen_quote_failures"
+      ],
+      "scope": "Recompute rankings, all fixed-grid candidate/cap paths, returns and D1-D4 summaries from strict-clock score facts, buy times, supported candidate tapes, quote lookups and case-specific recorded failures. Candidates support only the declared fixed grid."
+    },
+    "churn": {
+      "required_roles": [
+        "daily_rank_facts"
+      ],
+      "scope": "Recompute D5 calendar-lag overlap, observed spells and cohort retention from normalized daily ranks and prefix-quality flags, not archive recapture."
+    },
+    "clock_backfill": {
+      "dependencies": [
+        "candidate"
+      ],
+      "required_roles": [
+        "candidate_facts",
+        "clock_backfill_quotes"
+      ],
+      "scope": "Recompute the complete A1 clock comparison from original candidate/reference facts and recorded additional quote observations. No live query or raw-reference rejoin.",
+      "schemas": {
+        "clock_backfill_quotes": "clock_backfill_quotes_v1"
+      }
+    },
+    "wallet_clock": {
+      "dependencies": [],
+      "required_roles": [
+        "wallet_clock_inputs"
+      ],
+      "scope": "Recompute A2 daily rankings, candidate overlap, and wallet/common admissibility policies from ordered score observations, a fixed-plan supported BUY tape, and observed case-specific quote calls. Common condition payout/usability is retained.",
+      "schemas": {
+        "wallet_clock_inputs": "wallet_clock_inputs_v1"
+      }
+    },
+    "source_audits": {
+      "dependencies": [
+        "primary",
+        "candidate"
+      ],
+      "required_roles": [
+        "audit_conditions",
+        "audit_reference_panel",
+        "audit_reference_full_panel",
+        "audit_chain_sample",
+        "audit_chain_rpc",
+        "audit_candidate_chain_sample",
+        "audit_candidate_chain_rpc",
+        "audit_candidate_historical",
+        "audit_candidate_prospective",
+        "audit_delay_observations",
+        "audit_delay_one_minute_lookups"
+      ],
+      "scope": "Offline condition-field exclusion accounting, raw/reference panel, cached public-chain sample checks, original candidate/cap first exits conditional on the complete frozen accepted-event price store, fixed-event delay and separate condition/week dependence. Not raw recapture, executable quotes, first feed availability or universal validation."
+    }
+  },
+  "file_schemas": {
+    "follow_facts": {
+      "encoding": "json",
+      "fields": [
+        "schema_version",
+        "window",
+        "rows"
+      ],
+      "row_required": [
+        "trade_ts",
+        "entry_ts",
+        "oracle_price_ts",
+        "leader_wallet",
+        "conditionId",
+        "outcome_side",
+        "leader_price",
+        "follower_mid_price",
+        "price_source",
+        "outcome",
+        "resolution_ts"
+      ],
+      "forbidden_derived_row_fields": [
+        "follower_return_pct",
+        "follower_pnl",
+        "follower_fill_price",
+        "trade_brier"
+      ]
+    },
+    "mapped_positions": {
+      "encoding": "gzip-jsonl",
+      "row": {
+        "wallet": "stable within-pool identifier",
+        "positions": "[null (unmapped), or [resolution_ts, avg_price, binary_payout]]"
+      }
+    },
+    "expansion": {
+      "encoding": "json index, with all child files listed and hashed in input_manifest.json",
+      "fields": [
+        "schema_version",
+        "arm",
+        "start",
+        "end",
+        "score_start",
+        "wallets",
+        "scores",
+        "buys",
+        "calendar",
+        "trades",
+        "supported_slots",
+        "quotes"
+      ],
+      "score_columns": [
+        "resolution_id",
+        "unit",
+        "ts",
+        "brier",
+        "won",
+        "legacy_roi",
+        "pnl",
+        "cost"
+      ],
+      "trade_columns": [
+        "event_id",
+        "unit",
+        "ts",
+        "day",
+        "asset",
+        "condition_id",
+        "label",
+        "side",
+        "leader_price",
+        "size",
+        "resolution_status",
+        "resolution_ts",
+        "payout",
+        "clock_source"
+      ],
+      "quote_columns": [
+        "asset",
+        "condition_id",
+        "target",
+        "secondary",
+        "status",
+        "observation"
+      ],
+      "quote_status": [
+        "available",
+        "empty"
+      ],
+      "buy_columns": [
+        "unit",
+        "timestamps"
+      ],
+      "slot_columns": [
+        "day",
+        "unit"
+      ],
+      "calendar_columns": [
+        "day",
+        "first_processed_trade_ts"
+      ]
+    },
+    "clock_backfill_quotes_v1": {
+      "encoding": "gzip-jsonl",
+      "required": [
+        "sequence",
+        "store_event_id",
+        "event_key_sha256",
+        "quote"
+      ],
+      "coverage": "Exactly every originally unavailable candidate reaching quote lookup under either clock."
+    },
+    "wallet_clock_inputs_v1": {
+      "encoding": "json",
+      "schema_version": 1,
+      "required": [
+        "schema_version",
+        "parameters",
+        "window",
+        "units",
+        "common_scores",
+        "wallet_scores",
+        "calendar",
+        "trades",
+        "supported_slots",
+        "quotes"
+      ],
+      "child_files": "Every child path must be in the bundle SHA-256 manifest."
+    },
+    "clock_score_series_v1": {
+      "encoding": "gzip-jsonl",
+      "columns": [
+        "timestamp",
+        "unit",
+        "squared_price_gap"
+      ],
+      "order": "Timestamp nondecreasing; equal-time source order is retained, not sorted by loss."
+    },
+    "clock_units_v1": {
+      "encoding": "json",
+      "row": [
+        "unit",
+        "wallet_tie_key"
+      ],
+      "order": "Original wallet-address lexical order; unit integers alone do not define ties."
+    },
+    "clock_calendar_v1": {
+      "encoding": "gzip-jsonl",
+      "row": [
+        "utc_day",
+        "ranking_ts"
+      ],
+      "definition": "First processed complete-wallet trade in that day, including non-BUY trades."
+    },
+    "clock_trade_union_v1": {
+      "encoding": "gzip-jsonl",
+      "columns": [
+        "event_id",
+        "trade_ts",
+        "ranking_ts",
+        "unit",
+        "asset",
+        "conditionId",
+        "outcome_side",
+        "store_status",
+        "common_res_ts",
+        "wallet_close_ts",
+        "outcome"
+      ],
+      "order": "trade_ts, then original event_id",
+      "scope": "BUY rows for the union of the two fixed ranking plans; not a full-cohort raw tape."
+    },
+    "clock_supported_slots_v1": {
+      "encoding": "gzip-jsonl",
+      "row": [
+        "utc_day",
+        "unit"
+      ],
+      "coverage": "Exactly the union of common-clock and wallet-clock selected unit-days, including zero-BUY slots."
+    },
+    "clock_policy_quote_calls_v1": {
+      "encoding": "gzip-jsonl",
+      "required": [
+        "policy",
+        "ordinal",
+        "event_id",
+        "asset",
+        "conditionId",
+        "target",
+        "quote"
+      ],
+      "order": "Recovered policy order, then original lookup-call order within policy.",
+      "status": [
+        "available",
+        "no_observation",
+        "unavailable"
+      ],
+      "semantics": "A recorded unavailable response is not a known empty response. An absent input row is fatal."
+    },
+    "audit_conditions": {
+      "format": "jsonl.gz",
+      "row": [
+        "condition_id",
+        "resolution_ts",
+        "outcomes",
+        "outcomes_by_index",
+        "stored_exclusion_reason",
+        "clock_source"
+      ],
+      "scope": "One row per frozen condition record; no stored usable verdict."
+    },
+    "audit_reference_panel": {
+      "format": "json",
+      "fields": [
+        "schema_version",
+        "seed",
+        "rows"
+      ],
+      "row": [
+        "panel_event",
+        "ledger",
+        "raw_trades",
+        "closed_positions",
+        "reference",
+        "quote"
+      ],
+      "scope": "Separately retained raw, reference, ledger and exact-token quote primitives."
+    },
+    "audit_reference_full_panel": {
+      "format": "json",
+      "fields": [
+        "schema_version",
+        "seed",
+        "rows"
+      ],
+      "row": [
+        "panel_event",
+        "ledger",
+        "raw_trades",
+        "closed_positions",
+        "reference",
+        "quote"
+      ],
+      "scope": "Every direct-history prospective accepted event, independently joined to raw records, reference and quote."
+    },
+    "audit_chain_sample": {
+      "format": "json",
+      "fields": [
+        "schema_version",
+        "head_block",
+        "references"
+      ],
+      "scope": "Declared deterministic trade sample and minimized raw reference specifications, not checks."
+    },
+    "audit_chain_rpc": {
+      "format": "jsonl.gz",
+      "row": [
+        "method",
+        "params",
+        "result"
+      ],
+      "scope": "Immutable cached public JSON-RPC responses; every requested lookup must exist."
+    },
+    "audit_candidate_chain_sample": {
+      "format": "json",
+      "fields": [
+        "schema_version",
+        "head_block",
+        "references"
+      ],
+      "scope": "Declared condition sample; no stored chain status or agreement verdict."
+    },
+    "audit_candidate_chain_rpc": {
+      "format": "jsonl.gz",
+      "row": [
+        "method",
+        "params",
+        "result"
+      ],
+      "scope": "Immutable cached public JSON-RPC responses, separate provenance from API references."
+    },
+    "audit_candidate_historical": {
+      "format": "json",
+      "fields": [
+        "schema_version",
+        "arm",
+        "window",
+        "wallets",
+        "trades",
+        "scores"
+      ],
+      "scope": "Index of normalized original event/score tapes; source-wallet counters are explicitly stored metadata."
+    },
+    "audit_candidate_prospective": {
+      "format": "json",
+      "fields": [
+        "schema_version",
+        "arm",
+        "window",
+        "wallets",
+        "trades",
+        "scores"
+      ],
+      "scope": "As above. Full included-wallet event tape, not just accepted or selected events."
+    },
+    "audit_delay_observations": {
+      "format": "json",
+      "fields": [
+        "schema_version",
+        "parameters",
+        "arms"
+      ],
+      "scope": "Accepted delay quote observations plus explicit original event_id order. No returns, fills, lags, inclusion flags or common-support verdicts."
+    },
+    "audit_delay_one_minute_lookups": {
+      "format": "json",
+      "fields": [
+        "schema_version",
+        "delay_seconds",
+        "arms"
+      ],
+      "scope": "Each remaining pre-resolution one-minute event lookup is observed, explicitly empty, or explicitly unrecovered; unrecovered inputs never count as empty observations."
+    },
+    "study_declarations_v1": {
+      "study_protocol": "Declared pre-window policy/history document; not a calculated performance report.",
+      "capture_metadata": {
+        "schema_version": 1,
+        "extension_first_observed_at": "Recorded offset-aware ISO timestamp",
+        "source_capture_record_sha256": "Fingerprint of acquisition provenance record"
+      },
+      "entity_exclusions": "Captured native API classifications keyed by wallet. Reader derives exclusion count from the identities and validates native errors, cohort membership and normalization fingerprints."
+    }
+  }
+}

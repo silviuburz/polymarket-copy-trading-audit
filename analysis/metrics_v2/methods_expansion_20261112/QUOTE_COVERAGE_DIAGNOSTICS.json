@@ -1,0 +1,531 @@
+{
+  "source_month_is": "Nominal target UTC month",
+  "baseline_arms": {
+    "historical": {
+      "baseline_case_id": "3a9d8d93d5d722569e096910",
+      "baseline_evidence_sha256": "8d914ae661938ab8f87ad954dcd229596879bfb0276de6caa370dcaea12e9355",
+      "baseline_policy_coverage_complete": true,
+      "accepted_clock_sources": {
+        "polygon_condition_resolution": 3817
+      },
+      "month_source_lag": [
+        {
+          "target_month_utc": "2023-01",
+          "price_source": "history",
+          "n": 1,
+          "median_seconds": 3328,
+          "maximum_seconds": 3328
+        },
+        {
+          "target_month_utc": "2023-02",
+          "price_source": "history",
+          "n": 9,
+          "median_seconds": 2967,
+          "maximum_seconds": 3435
+        },
+        {
+          "target_month_utc": "2023-03",
+          "price_source": "history",
+          "n": 56,
+          "median_seconds": 1815.0,
+          "maximum_seconds": 4913
+        },
+        {
+          "target_month_utc": "2023-04",
+          "price_source": "history",
+          "n": 21,
+          "median_seconds": 1971,
+          "maximum_seconds": 4997
+        },
+        {
+          "target_month_utc": "2023-05",
+          "price_source": "history",
+          "n": 17,
+          "median_seconds": 1675,
+          "maximum_seconds": 4536
+        },
+        {
+          "target_month_utc": "2023-06",
+          "price_source": "history",
+          "n": 78,
+          "median_seconds": 1525.5,
+          "maximum_seconds": 3513
+        },
+        {
+          "target_month_utc": "2023-07",
+          "price_source": "history",
+          "n": 64,
+          "median_seconds": 1438.5,
+          "maximum_seconds": 3568
+        },
+        {
+          "target_month_utc": "2023-08",
+          "price_source": "history",
+          "n": 62,
+          "median_seconds": 1784.0,
+          "maximum_seconds": 3552
+        },
+        {
+          "target_month_utc": "2023-09",
+          "price_source": "history",
+          "n": 34,
+          "median_seconds": 1455.5,
+          "maximum_seconds": 3593
+        },
+        {
+          "target_month_utc": "2023-10",
+          "price_source": "history",
+          "n": 98,
+          "median_seconds": 1493.0,
+          "maximum_seconds": 3544
+        },
+        {
+          "target_month_utc": "2023-11",
+          "price_source": "history",
+          "n": 57,
+          "median_seconds": 1982,
+          "maximum_seconds": 3581
+        },
+        {
+          "target_month_utc": "2023-11",
+          "price_source": "trades",
+          "n": 1,
+          "median_seconds": 210,
+          "maximum_seconds": 210
+        },
+        {
+          "target_month_utc": "2023-12",
+          "price_source": "history",
+          "n": 43,
+          "median_seconds": 2165,
+          "maximum_seconds": 3565
+        },
+        {
+          "target_month_utc": "2024-01",
+          "price_source": "history",
+          "n": 72,
+          "median_seconds": 1602.5,
+          "maximum_seconds": 3592
+        },
+        {
+          "target_month_utc": "2024-02",
+          "price_source": "history",
+          "n": 68,
+          "median_seconds": 1852.5,
+          "maximum_seconds": 3582
+        },
+        {
+          "target_month_utc": "2024-03",
+          "price_source": "history",
+          "n": 161,
+          "median_seconds": 1941,
+          "maximum_seconds": 3595
+        },
+        {
+          "target_month_utc": "2024-04",
+          "price_source": "history",
+          "n": 150,
+          "median_seconds": 1556.0,
+          "maximum_seconds": 3539
+        },
+        {
+          "target_month_utc": "2024-05",
+          "price_source": "history",
+          "n": 94,
+          "median_seconds": 1594.5,
+          "maximum_seconds": 4018
+        },
+        {
+          "target_month_utc": "2024-06",
+          "price_source": "history",
+          "n": 53,
+          "median_seconds": 1603,
+          "maximum_seconds": 3510
+        },
+        {
+          "target_month_utc": "2024-07",
+          "price_source": "history",
+          "n": 153,
+          "median_seconds": 1915,
+          "maximum_seconds": 3598
+        },
+        {
+          "target_month_utc": "2024-08",
+          "price_source": "history",
+          "n": 204,
+          "median_seconds": 1596.5,
+          "maximum_seconds": 3594
+        },
+        {
+          "target_month_utc": "2024-09",
+          "price_source": "history",
+          "n": 217,
+          "median_seconds": 2066,
+          "maximum_seconds": 3569
+        },
+        {
+          "target_month_utc": "2024-10",
+          "price_source": "history",
+          "n": 207,
+          "median_seconds": 1761,
+          "maximum_seconds": 3584
+        },
+        {
+          "target_month_utc": "2024-11",
+          "price_source": "history",
+          "n": 132,
+          "median_seconds": 1862.5,
+          "maximum_seconds": 3581
+        },
+        {
+          "target_month_utc": "2024-12",
+          "price_source": "history",
+          "n": 77,
+          "median_seconds": 2375,
+          "maximum_seconds": 3558
+        },
+        {
+          "target_month_utc": "2025-01",
+          "price_source": "history",
+          "n": 60,
+          "median_seconds": 1666.5,
+          "maximum_seconds": 3581
+        },
+        {
+          "target_month_utc": "2025-02",
+          "price_source": "history",
+          "n": 117,
+          "median_seconds": 1786,
+          "maximum_seconds": 3597
+        },
+        {
+          "target_month_utc": "2025-03",
+          "price_source": "history",
+          "n": 111,
+          "median_seconds": 2058,
+          "maximum_seconds": 3599
+        },
+        {
+          "target_month_utc": "2025-04",
+          "price_source": "history",
+          "n": 66,
+          "median_seconds": 1451.5,
+          "maximum_seconds": 3573
+        },
+        {
+          "target_month_utc": "2025-05",
+          "price_source": "history",
+          "n": 53,
+          "median_seconds": 2596,
+          "maximum_seconds": 3521
+        },
+        {
+          "target_month_utc": "2025-06",
+          "price_source": "history",
+          "n": 102,
+          "median_seconds": 1928.5,
+          "maximum_seconds": 3544
+        },
+        {
+          "target_month_utc": "2025-07",
+          "price_source": "history",
+          "n": 77,
+          "median_seconds": 1493,
+          "maximum_seconds": 3573
+        },
+        {
+          "target_month_utc": "2025-08",
+          "price_source": "history",
+          "n": 50,
+          "median_seconds": 1707.5,
+          "maximum_seconds": 3449
+        },
+        {
+          "target_month_utc": "2025-09",
+          "price_source": "history",
+          "n": 83,
+          "median_seconds": 2156,
+          "maximum_seconds": 5711
+        },
+        {
+          "target_month_utc": "2025-10",
+          "price_source": "history",
+          "n": 123,
+          "median_seconds": 1692,
+          "maximum_seconds": 3586
+        },
+        {
+          "target_month_utc": "2025-11",
+          "price_source": "history",
+          "n": 83,
+          "median_seconds": 1619,
+          "maximum_seconds": 3572
+        },
+        {
+          "target_month_utc": "2025-12",
+          "price_source": "history",
+          "n": 44,
+          "median_seconds": 2087.5,
+          "maximum_seconds": 3468
+        },
+        {
+          "target_month_utc": "2025-12",
+          "price_source": "trades",
+          "n": 1,
+          "median_seconds": 260,
+          "maximum_seconds": 260
+        },
+        {
+          "target_month_utc": "2026-01",
+          "price_source": "history",
+          "n": 81,
+          "median_seconds": 1382,
+          "maximum_seconds": 3538
+        },
+        {
+          "target_month_utc": "2026-02",
+          "price_source": "history",
+          "n": 46,
+          "median_seconds": 2590.5,
+          "maximum_seconds": 4587
+        },
+        {
+          "target_month_utc": "2026-03",
+          "price_source": "history",
+          "n": 77,
+          "median_seconds": 1779,
+          "maximum_seconds": 22641
+        },
+        {
+          "target_month_utc": "2026-04",
+          "price_source": "history",
+          "n": 488,
+          "median_seconds": 2365.0,
+          "maximum_seconds": 59152
+        },
+        {
+          "target_month_utc": "2026-04",
+          "price_source": "trades",
+          "n": 6,
+          "median_seconds": 2307.0,
+          "maximum_seconds": 3230
+        },
+        {
+          "target_month_utc": "2026-05",
+          "price_source": "history",
+          "n": 20,
+          "median_seconds": 2965.5,
+          "maximum_seconds": 3571
+        }
+      ]
+    },
+    "prospective120": {
+      "baseline_case_id": "54f700288edc2503f0c3e1d6",
+      "baseline_evidence_sha256": "80e1a5f6de6daeb90dd7a6521220ec2c2921988a419631a1e0c2c928efe12382",
+      "baseline_policy_coverage_complete": true,
+      "accepted_clock_sources": {
+        "polygon_condition_resolution": 2543
+      },
+      "month_source_lag": [
+        {
+          "target_month_utc": "2026-05",
+          "price_source": "history",
+          "n": 288,
+          "median_seconds": 1445.0,
+          "maximum_seconds": 3587
+        },
+        {
+          "target_month_utc": "2026-06",
+          "price_source": "history",
+          "n": 718,
+          "median_seconds": 1284.5,
+          "maximum_seconds": 3591
+        },
+        {
+          "target_month_utc": "2026-06",
+          "price_source": "trades",
+          "n": 5,
+          "median_seconds": 435,
+          "maximum_seconds": 2094
+        },
+        {
+          "target_month_utc": "2026-07",
+          "price_source": "history",
+          "n": 555,
+          "median_seconds": 1946,
+          "maximum_seconds": 3738
+        },
+        {
+          "target_month_utc": "2026-07",
+          "price_source": "trades",
+          "n": 1,
+          "median_seconds": 996,
+          "maximum_seconds": 996
+        },
+        {
+          "target_month_utc": "2026-08",
+          "price_source": "history",
+          "n": 512,
+          "median_seconds": 1685.0,
+          "maximum_seconds": 3610
+        },
+        {
+          "target_month_utc": "2026-09",
+          "price_source": "history",
+          "n": 463,
+          "median_seconds": 1837,
+          "maximum_seconds": 3570
+        },
+        {
+          "target_month_utc": "2026-09",
+          "price_source": "trades",
+          "n": 1,
+          "median_seconds": 1410,
+          "maximum_seconds": 1410
+        }
+      ]
+    },
+    "prospective150": {
+      "baseline_case_id": "4d6cda577e7007bcc1ed3482",
+      "baseline_evidence_sha256": "2c0aaa5057b93963b06dbd2ca858ca669775679b3939d5a1f4568b5e928c3103",
+      "baseline_policy_coverage_complete": true,
+      "accepted_clock_sources": {
+        "polygon_condition_resolution": 3256
+      },
+      "month_source_lag": [
+        {
+          "target_month_utc": "2026-05",
+          "price_source": "history",
+          "n": 288,
+          "median_seconds": 1445.0,
+          "maximum_seconds": 3587
+        },
+        {
+          "target_month_utc": "2026-06",
+          "price_source": "history",
+          "n": 718,
+          "median_seconds": 1284.5,
+          "maximum_seconds": 3591
+        },
+        {
+          "target_month_utc": "2026-06",
+          "price_source": "trades",
+          "n": 5,
+          "median_seconds": 435,
+          "maximum_seconds": 2094
+        },
+        {
+          "target_month_utc": "2026-07",
+          "price_source": "history",
+          "n": 555,
+          "median_seconds": 1946,
+          "maximum_seconds": 3738
+        },
+        {
+          "target_month_utc": "2026-07",
+          "price_source": "trades",
+          "n": 1,
+          "median_seconds": 996,
+          "maximum_seconds": 996
+        },
+        {
+          "target_month_utc": "2026-08",
+          "price_source": "history",
+          "n": 512,
+          "median_seconds": 1685.0,
+          "maximum_seconds": 3610
+        },
+        {
+          "target_month_utc": "2026-09",
+          "price_source": "history",
+          "n": 802,
+          "median_seconds": 2391.5,
+          "maximum_seconds": 3580
+        },
+        {
+          "target_month_utc": "2026-09",
+          "price_source": "trades",
+          "n": 1,
+          "median_seconds": 1410,
+          "maximum_seconds": 1410
+        },
+        {
+          "target_month_utc": "2026-10",
+          "price_source": "history",
+          "n": 371,
+          "median_seconds": 1881,
+          "maximum_seconds": 5828
+        },
+        {
+          "target_month_utc": "2026-10",
+          "price_source": "trades",
+          "n": 3,
+          "median_seconds": 1364,
+          "maximum_seconds": 2621
+        }
+      ]
+    },
+    "prospective60": {
+      "baseline_case_id": "89eee773163006467f495c0a",
+      "baseline_evidence_sha256": "3caca53a946cfb22d862f72b887627f589677c7b19ba2272e13b5ab0f932c144",
+      "baseline_policy_coverage_complete": true,
+      "accepted_clock_sources": {
+        "polygon_condition_resolution": 1476
+      },
+      "month_source_lag": [
+        {
+          "target_month_utc": "2026-05",
+          "price_source": "history",
+          "n": 288,
+          "median_seconds": 1445.0,
+          "maximum_seconds": 3587
+        },
+        {
+          "target_month_utc": "2026-06",
+          "price_source": "history",
+          "n": 718,
+          "median_seconds": 1284.5,
+          "maximum_seconds": 3591
+        },
+        {
+          "target_month_utc": "2026-06",
+          "price_source": "trades",
+          "n": 5,
+          "median_seconds": 435,
+          "maximum_seconds": 2094
+        },
+        {
+          "target_month_utc": "2026-07",
+          "price_source": "history",
+          "n": 464,
+          "median_seconds": 1916.0,
+          "maximum_seconds": 3597
+        },
+        {
+          "target_month_utc": "2026-07",
+          "price_source": "trades",
+          "n": 1,
+          "median_seconds": 996,
+          "maximum_seconds": 996
+        }
+      ]
+    }
+  },
+  "unique_policy_cases": 1030,
+  "incomplete_policy_case_count": 12,
+  "incomplete_policy_case_ids": [
+    "01f24b4e21905eb6ff5f8561",
+    "0e8199d11d1595a087d6d020",
+    "22ce8de70a745c80059d0f06",
+    "2b58c1805563becde7ca365c",
+    "32507403da48dd727656b7cc",
+    "9039726d370d365b6ee98728",
+    "93758c9c2f90acd244c75d0f",
+    "984eef5e245bcdd00ae686ef",
+    "a22e9c635f3a8424e0ebb1e5",
+    "a3ddd12e050f68412c4762cd",
+    "d126113f49bba7763cb4b21d",
+    "f6182bcb27beed8713e006b2"
+  ],
+  "interpretation": "Accepted rows are public-observation stubs, not demonstrated fills. Unknown inputs are propagated through caps; incomplete-policy means describe definitely accepted rows only."
+}

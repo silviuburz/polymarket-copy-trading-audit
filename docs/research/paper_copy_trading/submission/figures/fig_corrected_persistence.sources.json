@@ -1,0 +1,24 @@
+{
+  "figure": "fig_corrected_persistence",
+  "producer": {
+    "path": "docs/research/paper_copy_trading/submission/figures/scripts/make_corrected_figures.py",
+    "sha256": "54e6536d5310833e0f687452a88d4fa21b86d3c551fe95e8d34acd754bb211af"
+  },
+  "scope": "Plotted numerical data derive from these immediate artifacts and the supplied function. Axis ticks, layout, and policy annotations are declared in the producer.",
+  "inputs": [
+    {
+      "path": "analysis/metrics_v2/persistence_reanalysis_20261114/wi210_persistence_style_audit.json",
+      "sha256": "ac4451af81ebfa6190c41c47dc36d0f7bd2047962b0fec8327e6f7a5ace0bebf"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "docs/research/paper_copy_trading/submission/figures/fig_corrected_persistence.pdf",
+      "sha256": "f55d7813d56bbbd791fa5dc575947d61effb50c1e81487958cd5cf9a35d3274f"
+    },
+    {
+      "path": "docs/research/paper_copy_trading/submission/figures/fig_corrected_persistence.png",
+      "sha256": "c6dbbfe5c7dc47cb9508e06af7f5c42373a579e27a3c8eaecbf63cd84693dcde"
+    }
+  ]
+}

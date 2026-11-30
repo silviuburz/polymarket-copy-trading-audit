@@ -1,0 +1,230 @@
+{
+  "all_contract_verdicts_correct": true,
+  "case_source_sha256": "6b68027be373a07b25d40f320e67b73935eec2271c0f98e582348d9a674e7e46",
+  "cases": [
+    {
+      "case": "valid_no_first",
+      "category": "valid",
+      "contract_accept": true,
+      "expected_accept": true,
+      "schema_accept": true,
+      "timestamp_accept": true
+    },
+    {
+      "case": "valid_yes_first",
+      "category": "valid",
+      "contract_accept": true,
+      "expected_accept": true,
+      "schema_accept": true,
+      "timestamp_accept": true
+    },
+    {
+      "case": "valid_losing_side",
+      "category": "valid",
+      "contract_accept": true,
+      "expected_accept": true,
+      "schema_accept": true,
+      "timestamp_accept": true
+    },
+    {
+      "case": "valid_target_equality",
+      "category": "valid",
+      "contract_accept": true,
+      "expected_accept": true,
+      "schema_accept": true,
+      "timestamp_accept": true
+    },
+    {
+      "case": "valid_last_pre_settlement_second",
+      "category": "valid",
+      "contract_accept": true,
+      "expected_accept": true,
+      "schema_accept": true,
+      "timestamp_accept": true
+    },
+    {
+      "case": "valid_one_dollar_fill",
+      "category": "valid",
+      "contract_accept": true,
+      "expected_accept": true,
+      "schema_accept": true,
+      "timestamp_accept": true
+    },
+    {
+      "case": "future_score",
+      "category": "temporal_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": false,
+      "timestamp_accept": false
+    },
+    {
+      "case": "score_cutoff_equality",
+      "category": "temporal_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": false,
+      "timestamp_accept": false
+    },
+    {
+      "case": "action_before_ranking",
+      "category": "temporal_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": false,
+      "timestamp_accept": false
+    },
+    {
+      "case": "missing_observation_time",
+      "category": "temporal_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": false,
+      "timestamp_accept": false
+    },
+    {
+      "case": "observation_before_target",
+      "category": "temporal_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": false,
+      "timestamp_accept": false
+    },
+    {
+      "case": "observation_at_settlement",
+      "category": "temporal_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": false,
+      "timestamp_accept": false
+    },
+    {
+      "case": "wallet_clock_after_common_resolution",
+      "category": "other_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": true,
+      "timestamp_accept": true
+    },
+    {
+      "case": "wrong_condition",
+      "category": "other_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": true,
+      "timestamp_accept": true
+    },
+    {
+      "case": "wrong_token_same_time",
+      "category": "other_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": true,
+      "timestamp_accept": true
+    },
+    {
+      "case": "sell_with_valid_timestamps",
+      "category": "other_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": false,
+      "timestamp_accept": true
+    },
+    {
+      "case": "index_label_conflict",
+      "category": "other_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": true,
+      "timestamp_accept": true
+    },
+    {
+      "case": "wrong_reported_payoff",
+      "category": "other_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": true,
+      "timestamp_accept": true
+    },
+    {
+      "case": "negative_outcome_index",
+      "category": "other_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": false,
+      "timestamp_accept": true
+    },
+    {
+      "case": "fractional_payout",
+      "category": "other_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": false,
+      "timestamp_accept": true
+    },
+    {
+      "case": "nonfinite_price",
+      "category": "other_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": false,
+      "timestamp_accept": true
+    },
+    {
+      "case": "over_one_dollar_fill",
+      "category": "other_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": false,
+      "timestamp_accept": true
+    },
+    {
+      "case": "negative_price",
+      "category": "other_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": false,
+      "timestamp_accept": true
+    },
+    {
+      "case": "repeated_follow_key",
+      "category": "other_invalid",
+      "contract_accept": false,
+      "expected_accept": false,
+      "schema_accept": false,
+      "timestamp_accept": true
+    }
+  ],
+  "design": "Same disclosed 24-case conformance set; no new cases chosen to favor a baseline.",
+  "generated_at": "2026-10-24T21:01:49+00:00",
+  "groups": {
+    "other_invalid": {
+      "contract_accept": 0,
+      "n": 12,
+      "schema_accept": 5,
+      "timestamp_accept": 12
+    },
+    "temporal_invalid": {
+      "contract_accept": 0,
+      "n": 6,
+      "schema_accept": 0,
+      "timestamp_accept": 0
+    },
+    "valid": {
+      "contract_accept": 6,
+      "n": 6,
+      "schema_accept": 6,
+      "timestamp_accept": 6
+    }
+  },
+  "producer_sha256": "f01628746b1a35a88844077cadbfb3231a7569f46f40233ecfad54c8669b3557",
+  "reference_failures_missed_by_schema": [
+    "wallet_clock_after_common_resolution",
+    "wrong_condition",
+    "wrong_token_same_time",
+    "index_label_conflict",
+    "wrong_reported_payoff"
+  ],
+  "schema_baseline": "Temporal order plus local side, payout, index, price, and follow-key checks; no external identity or settlement reference.",
+  "schema_version": 1
+}

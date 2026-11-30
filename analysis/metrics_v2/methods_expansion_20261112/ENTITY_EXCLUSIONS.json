@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-12T21:02:27+00:00",
+  "producer_sha256": "3bf4f53296ad573536d02c555fb9a89d606c2d10d55ec7e9c94b42f1cef6b7b7",
+  "capture_manifest_sha256": "a1bc5b75c022e82892ad09eff3477f90f2958a86cc0028c01cc4bff0267b0261",
+  "native_error_evidence_sha256": "8e7972d3cc365aed62a691539dc284a79df2fb5cdb4a3cd823bf188bc52f7d84",
+  "requested_addresses": 1054,
+  "completed_user_captures": 1052,
+  "excluded_protocol_entities": 2,
+  "excluded_wallets": {
+    "0xada200001000ef00d07553cee7006808f895c6f1": {
+      "wallet_id": 714,
+      "original_complete_flag": 1,
+      "reason": "API identifies address as a protocol contract, not a user account.",
+      "api_error": {
+        "error": "user is a protocol contract address: 0xada200001000ef00d07553cee7006808f895c6f1",
+        "code": "invalid_request",
+        "parameter": "user",
+        "retryable": false,
+        "trace_id": "24a0d0bdbe9b485e88fc2d6cbff8259e"
+      },
+      "raw_capture": null
+    },
+    "0xada2005600dec949baf300f4c6120000bdb6eaab": {
+      "wallet_id": 715,
+      "original_complete_flag": 1,
+      "reason": "API identifies address as a protocol contract, not a user account.",
+      "api_error": {
+        "error": "user is a protocol contract address: 0xada2005600dec949baf300f4c6120000bdb6eaab",
+        "code": "invalid_request",
+        "parameter": "user",
+        "retryable": false,
+        "trace_id": "153c1c43ef5341a79b72d4b002f7f871"
+      },
+      "raw_capture": null
+    }
+  },
+  "policy": "Exclude verified non-user protocol entities from new analysis selection, for all arms. Do not invent empty captures, change the locked pool, promote incomplete wallets, or overwrite any original score row."
+}

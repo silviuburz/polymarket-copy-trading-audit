@@ -1,0 +1,67 @@
+{
+  "definitions": {
+    "cluster_bootstrap": "resample leaders with replacement, retain every event in each sampled cluster, and recompute event-weighted mean",
+    "equal_leader": "unweighted mean of within-leader mean returns"
+  },
+  "generated_at": "2026-07-23T11:14:42+00:00",
+  "historical": {
+    "concentration": {
+      "top_1_share": 0.086157,
+      "top_2_share": 0.161019
+    },
+    "equal_leader": {
+      "ci95": [
+        -23.899762,
+        -4.228467
+      ],
+      "mean_pct": -14.064114,
+      "median_leader_mean_pct": -13.919173,
+      "n_leaders": 95,
+      "se_pp": 4.95368
+    },
+    "event_weighted_leader_cluster_bootstrap": {
+      "ci95": [
+        -18.111137,
+        -3.586262
+      ],
+      "median_pct": -10.113458,
+      "n_bootstrap": 10000,
+      "n_clusters": 95,
+      "rng_seed": 20260712
+    },
+    "event_weighted_mean_pct": -10.294117,
+    "n_events": 3807,
+    "source": "analysis/metrics_v2/historical_condition_map_sqlite/complete_wallets_ledger.json.gz",
+    "source_sha256": "712de87f582dacfec082e80aaa8576ac64b09e276b4d7c8695e3c3a2c6a5c2a8"
+  },
+  "oos": {
+    "concentration": {
+      "top_1_share": 0.460544,
+      "top_2_share": 0.904082
+    },
+    "equal_leader": {
+      "ci95": [
+        -30.04571,
+        53.6672
+      ],
+      "mean_pct": 11.810745,
+      "median_leader_mean_pct": 2.890333,
+      "n_leaders": 15,
+      "se_pp": 19.51544
+    },
+    "event_weighted_leader_cluster_bootstrap": {
+      "ci95": [
+        2.583621,
+        28.229552
+      ],
+      "median_pct": 20.161616,
+      "n_bootstrap": 10000,
+      "n_clusters": 15,
+      "rng_seed": 20260713
+    },
+    "event_weighted_mean_pct": 20.526162,
+    "n_events": 1470,
+    "source": "analysis/metrics_v2/oos_condition_map_sqlite_60d/complete_wallets_ledger.json.gz",
+    "source_sha256": "3c7d95a4669819797056d629d336de311f29e6b5ab7743c3b43e9ba9b33a3843"
+  }
+}
