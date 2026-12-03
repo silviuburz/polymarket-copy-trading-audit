@@ -1,0 +1,848 @@
+{
+ "prespecification_commit": "18755d8",
+ "section": "5.2",
+ "created_utc": "2026-12-02T17:00:04.546278+00:00",
+ "archives": [
+  "2026-05-07.tar.xz",
+  "2026-05-08.tar.xz",
+  "2026-05-23.tar.xz",
+  "2026-05-24.tar.xz",
+  "2026-05-25.tar.xz",
+  "2026-05-26.tar.xz",
+  "2026-05-27.tar.xz",
+  "2026-05-28.tar.xz",
+  "2026-05-29.tar.xz",
+  "2026-05-30.tar.xz",
+  "2026-05-31.tar.xz",
+  "2026-06-01.tar.xz",
+  "2026-06-02.tar.xz",
+  "2026-06-03.tar.xz",
+  "2026-06-04.tar.xz",
+  "2026-06-05.tar.xz",
+  "2026-06-06.tar.xz",
+  "2026-06-07.tar.xz",
+  "2026-06-08.tar.xz",
+  "2026-06-09.tar.xz",
+  "2026-06-10.tar.xz",
+  "2026-06-11.tar.xz",
+  "2026-06-12.tar.xz",
+  "2026-06-13.tar.xz",
+  "2026-06-14.tar.xz",
+  "2026-06-15.tar.xz",
+  "2026-06-16.tar.xz",
+  "2026-06-17.tar.xz",
+  "2026-06-18.tar.xz",
+  "2026-06-19.tar.xz",
+  "2026-06-20.tar.xz",
+  "2026-06-21.tar.xz",
+  "2026-06-22.tar.xz",
+  "2026-06-23.tar.xz",
+  "2026-06-24.tar.xz",
+  "2026-06-25.tar.xz",
+  "2026-06-26.tar.xz",
+  "2026-06-27.tar.xz",
+  "2026-06-28.tar.xz",
+  "2026-06-29.tar.xz",
+  "2026-06-30.tar.xz",
+  "2026-07-01.tar.xz",
+  "2026-07-02.tar.xz",
+  "2026-07-03.tar.xz",
+  "2026-07-04.tar.xz",
+  "2026-07-05.tar.xz",
+  "2026-07-06.tar.xz",
+  "2026-07-07.tar.xz",
+  "2026-07-08.tar.xz",
+  "2026-07-09.tar.xz",
+  "2026-07-10.tar.xz",
+  "2026-07-11.tar.xz",
+  "2026-07-12.tar.xz",
+  "2026-07-13.tar.xz",
+  "2026-07-14.tar.xz",
+  "2026-07-15.tar.xz",
+  "2026-07-16.tar.xz",
+  "2026-07-17.tar.xz",
+  "2026-07-18.tar.xz",
+  "2026-07-19.tar.xz",
+  "2026-07-20.tar.xz",
+  "2026-07-21.tar.xz"
+ ],
+ "ranking_times": 60,
+ "scored_positions": 2794588,
+ "positions_in_any_capture": 296908,
+ "tolerance": 1e-06,
+ "all_wallets": {
+  "totals": {
+   "pairs": 102067102,
+   "seen_before": 10619924,
+   "equal": 3161173,
+   "share_seen_before": 0.10404845236029137,
+   "share_equal_among_seen": 0.2976643712327885
+  },
+  "exploratory_difference_bands": {
+   "capture_after_settlement": {
+    "equal_1e-6": 1063744,
+    "within_0.01_cent": 2090263,
+    "larger": 44372,
+    "within_1_cent": 10697,
+    "within_0.5_cent": 6238,
+    "within_0.05_cent": 6218
+   },
+   "capture_before_settlement": {
+    "larger": 1561900,
+    "within_0.01_cent": 3289416,
+    "equal_1e-6": 2097429,
+    "within_1_cent": 168004,
+    "within_0.5_cent": 238441,
+    "within_0.05_cent": 43202
+   }
+  },
+  "per_day": [
+   {
+    "t_d": 1779494400,
+    "pairs": 1853423,
+    "seen_before": 30173,
+    "equal": 8081
+   },
+   {
+    "t_d": 1779580801,
+    "pairs": 1845886,
+    "seen_before": 43773,
+    "equal": 12128
+   },
+   {
+    "t_d": 1779667200,
+    "pairs": 1840840,
+    "seen_before": 49849,
+    "equal": 13709
+   },
+   {
+    "t_d": 1779753603,
+    "pairs": 1831869,
+    "seen_before": 55639,
+    "equal": 15381
+   },
+   {
+    "t_d": 1779840003,
+    "pairs": 1819064,
+    "seen_before": 60610,
+    "equal": 16779
+   },
+   {
+    "t_d": 1779926400,
+    "pairs": 1810447,
+    "seen_before": 65555,
+    "equal": 18121
+   },
+   {
+    "t_d": 1780012801,
+    "pairs": 1802528,
+    "seen_before": 70834,
+    "equal": 19610
+   },
+   {
+    "t_d": 1780099200,
+    "pairs": 1784236,
+    "seen_before": 74405,
+    "equal": 20740
+   },
+   {
+    "t_d": 1780185600,
+    "pairs": 1776496,
+    "seen_before": 79841,
+    "equal": 22448
+   },
+   {
+    "t_d": 1780272001,
+    "pairs": 1774972,
+    "seen_before": 85211,
+    "equal": 23998
+   },
+   {
+    "t_d": 1780358403,
+    "pairs": 1785041,
+    "seen_before": 95698,
+    "equal": 27213
+   },
+   {
+    "t_d": 1780444803,
+    "pairs": 1782045,
+    "seen_before": 101491,
+    "equal": 28899
+   },
+   {
+    "t_d": 1780531200,
+    "pairs": 1777673,
+    "seen_before": 105395,
+    "equal": 30067
+   },
+   {
+    "t_d": 1780617600,
+    "pairs": 1774454,
+    "seen_before": 110848,
+    "equal": 31525
+   },
+   {
+    "t_d": 1780704000,
+    "pairs": 1772149,
+    "seen_before": 115564,
+    "equal": 32965
+   },
+   {
+    "t_d": 1780790400,
+    "pairs": 1768638,
+    "seen_before": 119547,
+    "equal": 34138
+   },
+   {
+    "t_d": 1780876803,
+    "pairs": 1761647,
+    "seen_before": 123006,
+    "equal": 35367
+   },
+   {
+    "t_d": 1780963201,
+    "pairs": 1758154,
+    "seen_before": 127407,
+    "equal": 36866
+   },
+   {
+    "t_d": 1781049601,
+    "pairs": 1756969,
+    "seen_before": 131847,
+    "equal": 38339
+   },
+   {
+    "t_d": 1781136000,
+    "pairs": 1754742,
+    "seen_before": 135610,
+    "equal": 39622
+   },
+   {
+    "t_d": 1781222400,
+    "pairs": 1752065,
+    "seen_before": 139070,
+    "equal": 40649
+   },
+   {
+    "t_d": 1781308800,
+    "pairs": 1752583,
+    "seen_before": 143655,
+    "equal": 42017
+   },
+   {
+    "t_d": 1781395200,
+    "pairs": 1748409,
+    "seen_before": 147350,
+    "equal": 43172
+   },
+   {
+    "t_d": 1781481601,
+    "pairs": 1742983,
+    "seen_before": 152053,
+    "equal": 44647
+   },
+   {
+    "t_d": 1781568003,
+    "pairs": 1742836,
+    "seen_before": 157117,
+    "equal": 46249
+   },
+   {
+    "t_d": 1781654401,
+    "pairs": 1738698,
+    "seen_before": 161125,
+    "equal": 47489
+   },
+   {
+    "t_d": 1781740802,
+    "pairs": 1736969,
+    "seen_before": 165561,
+    "equal": 48959
+   },
+   {
+    "t_d": 1781827201,
+    "pairs": 1738225,
+    "seen_before": 170266,
+    "equal": 50421
+   },
+   {
+    "t_d": 1781913601,
+    "pairs": 1733317,
+    "seen_before": 173748,
+    "equal": 51538
+   },
+   {
+    "t_d": 1782000002,
+    "pairs": 1730290,
+    "seen_before": 177528,
+    "equal": 52726
+   },
+   {
+    "t_d": 1782086402,
+    "pairs": 1727183,
+    "seen_before": 181546,
+    "equal": 53914
+   },
+   {
+    "t_d": 1782172802,
+    "pairs": 1722327,
+    "seen_before": 185594,
+    "equal": 55159
+   },
+   {
+    "t_d": 1782259201,
+    "pairs": 1716162,
+    "seen_before": 189377,
+    "equal": 56320
+   },
+   {
+    "t_d": 1782345601,
+    "pairs": 1709912,
+    "seen_before": 194199,
+    "equal": 57761
+   },
+   {
+    "t_d": 1782432001,
+    "pairs": 1700084,
+    "seen_before": 198143,
+    "equal": 58989
+   },
+   {
+    "t_d": 1782518401,
+    "pairs": 1693952,
+    "seen_before": 202957,
+    "equal": 60477
+   },
+   {
+    "t_d": 1782604801,
+    "pairs": 1687298,
+    "seen_before": 207193,
+    "equal": 61864
+   },
+   {
+    "t_d": 1782691202,
+    "pairs": 1679749,
+    "seen_before": 210992,
+    "equal": 63033
+   },
+   {
+    "t_d": 1782777602,
+    "pairs": 1667924,
+    "seen_before": 213965,
+    "equal": 63912
+   },
+   {
+    "t_d": 1782864002,
+    "pairs": 1657269,
+    "seen_before": 220233,
+    "equal": 65880
+   },
+   {
+    "t_d": 1782950402,
+    "pairs": 1660266,
+    "seen_before": 230456,
+    "equal": 69131
+   },
+   {
+    "t_d": 1783036802,
+    "pairs": 1655024,
+    "seen_before": 234459,
+    "equal": 70432
+   },
+   {
+    "t_d": 1783123201,
+    "pairs": 1653344,
+    "seen_before": 237744,
+    "equal": 71496
+   },
+   {
+    "t_d": 1783209607,
+    "pairs": 1649494,
+    "seen_before": 241916,
+    "equal": 72738
+   },
+   {
+    "t_d": 1783296002,
+    "pairs": 1640378,
+    "seen_before": 244956,
+    "equal": 73744
+   },
+   {
+    "t_d": 1783382401,
+    "pairs": 1634972,
+    "seen_before": 249383,
+    "equal": 75134
+   },
+   {
+    "t_d": 1783468802,
+    "pairs": 1629889,
+    "seen_before": 253458,
+    "equal": 76479
+   },
+   {
+    "t_d": 1783555201,
+    "pairs": 1623517,
+    "seen_before": 256884,
+    "equal": 77596
+   },
+   {
+    "t_d": 1783641602,
+    "pairs": 1616017,
+    "seen_before": 259669,
+    "equal": 78469
+   },
+   {
+    "t_d": 1783728001,
+    "pairs": 1603472,
+    "seen_before": 262927,
+    "equal": 79605
+   },
+   {
+    "t_d": 1783814401,
+    "pairs": 1591947,
+    "seen_before": 265333,
+    "equal": 80407
+   },
+   {
+    "t_d": 1783900801,
+    "pairs": 1578737,
+    "seen_before": 268246,
+    "equal": 81461
+   },
+   {
+    "t_d": 1783987202,
+    "pairs": 1567723,
+    "seen_before": 270386,
+    "equal": 82185
+   },
+   {
+    "t_d": 1784073602,
+    "pairs": 1560233,
+    "seen_before": 273328,
+    "equal": 83037
+   },
+   {
+    "t_d": 1784160001,
+    "pairs": 1551987,
+    "seen_before": 275785,
+    "equal": 83922
+   },
+   {
+    "t_d": 1784246401,
+    "pairs": 1543965,
+    "seen_before": 278200,
+    "equal": 84672
+   },
+   {
+    "t_d": 1784332800,
+    "pairs": 1537039,
+    "seen_before": 281086,
+    "equal": 85752
+   },
+   {
+    "t_d": 1784419204,
+    "pairs": 1527257,
+    "seen_before": 283524,
+    "equal": 86531
+   },
+   {
+    "t_d": 1784505603,
+    "pairs": 1519564,
+    "seen_before": 286535,
+    "equal": 87802
+   },
+   {
+    "t_d": 1784592001,
+    "pairs": 1512769,
+    "seen_before": 291674,
+    "equal": 89408
+   }
+  ]
+ },
+ "published_top_ten": {
+  "totals": {
+   "pairs": 1520831,
+   "seen_before": 35782,
+   "equal": 26071,
+   "share_seen_before": 0.023527926508599573,
+   "share_equal_among_seen": 0.7286065619585267
+  },
+  "exploratory_difference_bands": {
+   "capture_after_settlement": {
+    "within_0.01_cent": 1264,
+    "equal_1e-6": 3287
+   },
+   "capture_before_settlement": {
+    "equal_1e-6": 22784,
+    "within_0.01_cent": 7364,
+    "within_0.05_cent": 296,
+    "within_0.5_cent": 497,
+    "within_1_cent": 111,
+    "larger": 179
+   }
+  },
+  "per_day": [
+   {
+    "t_d": 1779494400,
+    "pairs": 23859,
+    "seen_before": 215,
+    "equal": 108
+   },
+   {
+    "t_d": 1779580801,
+    "pairs": 23982,
+    "seen_before": 253,
+    "equal": 133
+   },
+   {
+    "t_d": 1779667200,
+    "pairs": 24174,
+    "seen_before": 308,
+    "equal": 162
+   },
+   {
+    "t_d": 1779753603,
+    "pairs": 24355,
+    "seen_before": 369,
+    "equal": 198
+   },
+   {
+    "t_d": 1779840003,
+    "pairs": 24370,
+    "seen_before": 410,
+    "equal": 223
+   },
+   {
+    "t_d": 1779926400,
+    "pairs": 25382,
+    "seen_before": 461,
+    "equal": 256
+   },
+   {
+    "t_d": 1780012801,
+    "pairs": 26951,
+    "seen_before": 523,
+    "equal": 301
+   },
+   {
+    "t_d": 1780099200,
+    "pairs": 26723,
+    "seen_before": 590,
+    "equal": 345
+   },
+   {
+    "t_d": 1780185600,
+    "pairs": 26619,
+    "seen_before": 658,
+    "equal": 392
+   },
+   {
+    "t_d": 1780272001,
+    "pairs": 26708,
+    "seen_before": 743,
+    "equal": 458
+   },
+   {
+    "t_d": 1780358403,
+    "pairs": 27303,
+    "seen_before": 1017,
+    "equal": 700
+   },
+   {
+    "t_d": 1780444803,
+    "pairs": 22400,
+    "seen_before": 352,
+    "equal": 278
+   },
+   {
+    "t_d": 1780531200,
+    "pairs": 23827,
+    "seen_before": 383,
+    "equal": 300
+   },
+   {
+    "t_d": 1780617600,
+    "pairs": 24631,
+    "seen_before": 393,
+    "equal": 304
+   },
+   {
+    "t_d": 1780704000,
+    "pairs": 25920,
+    "seen_before": 427,
+    "equal": 336
+   },
+   {
+    "t_d": 1780790400,
+    "pairs": 25872,
+    "seen_before": 433,
+    "equal": 339
+   },
+   {
+    "t_d": 1780876803,
+    "pairs": 25851,
+    "seen_before": 438,
+    "equal": 344
+   },
+   {
+    "t_d": 1780963201,
+    "pairs": 25781,
+    "seen_before": 441,
+    "equal": 346
+   },
+   {
+    "t_d": 1781049601,
+    "pairs": 25824,
+    "seen_before": 445,
+    "equal": 349
+   },
+   {
+    "t_d": 1781136000,
+    "pairs": 25661,
+    "seen_before": 448,
+    "equal": 352
+   },
+   {
+    "t_d": 1781222400,
+    "pairs": 25545,
+    "seen_before": 449,
+    "equal": 353
+   },
+   {
+    "t_d": 1781308800,
+    "pairs": 25184,
+    "seen_before": 456,
+    "equal": 357
+   },
+   {
+    "t_d": 1781395200,
+    "pairs": 25069,
+    "seen_before": 457,
+    "equal": 357
+   },
+   {
+    "t_d": 1781481601,
+    "pairs": 25060,
+    "seen_before": 468,
+    "equal": 359
+   },
+   {
+    "t_d": 1781568003,
+    "pairs": 25159,
+    "seen_before": 482,
+    "equal": 371
+   },
+   {
+    "t_d": 1781654401,
+    "pairs": 25012,
+    "seen_before": 495,
+    "equal": 377
+   },
+   {
+    "t_d": 1781740802,
+    "pairs": 24871,
+    "seen_before": 509,
+    "equal": 385
+   },
+   {
+    "t_d": 1781827201,
+    "pairs": 25843,
+    "seen_before": 502,
+    "equal": 376
+   },
+   {
+    "t_d": 1781913601,
+    "pairs": 25655,
+    "seen_before": 516,
+    "equal": 387
+   },
+   {
+    "t_d": 1782000002,
+    "pairs": 25488,
+    "seen_before": 520,
+    "equal": 388
+   },
+   {
+    "t_d": 1782086402,
+    "pairs": 25422,
+    "seen_before": 525,
+    "equal": 391
+   },
+   {
+    "t_d": 1782172802,
+    "pairs": 25453,
+    "seen_before": 530,
+    "equal": 395
+   },
+   {
+    "t_d": 1782259201,
+    "pairs": 24883,
+    "seen_before": 517,
+    "equal": 390
+   },
+   {
+    "t_d": 1782345601,
+    "pairs": 26286,
+    "seen_before": 672,
+    "equal": 495
+   },
+   {
+    "t_d": 1782432001,
+    "pairs": 25140,
+    "seen_before": 528,
+    "equal": 396
+   },
+   {
+    "t_d": 1782518401,
+    "pairs": 25234,
+    "seen_before": 539,
+    "equal": 402
+   },
+   {
+    "t_d": 1782604801,
+    "pairs": 25125,
+    "seen_before": 545,
+    "equal": 408
+   },
+   {
+    "t_d": 1782691202,
+    "pairs": 24997,
+    "seen_before": 551,
+    "equal": 410
+   },
+   {
+    "t_d": 1782777602,
+    "pairs": 24294,
+    "seen_before": 551,
+    "equal": 410
+   },
+   {
+    "t_d": 1782864002,
+    "pairs": 24888,
+    "seen_before": 556,
+    "equal": 414
+   },
+   {
+    "t_d": 1782950402,
+    "pairs": 25011,
+    "seen_before": 576,
+    "equal": 421
+   },
+   {
+    "t_d": 1783036802,
+    "pairs": 26570,
+    "seen_before": 721,
+    "equal": 520
+   },
+   {
+    "t_d": 1783123201,
+    "pairs": 26475,
+    "seen_before": 730,
+    "equal": 527
+   },
+   {
+    "t_d": 1783209607,
+    "pairs": 26052,
+    "seen_before": 737,
+    "equal": 527
+   },
+   {
+    "t_d": 1783296002,
+    "pairs": 25561,
+    "seen_before": 747,
+    "equal": 534
+   },
+   {
+    "t_d": 1783382401,
+    "pairs": 23939,
+    "seen_before": 605,
+    "equal": 438
+   },
+   {
+    "t_d": 1783468802,
+    "pairs": 25226,
+    "seen_before": 602,
+    "equal": 444
+   },
+   {
+    "t_d": 1783555201,
+    "pairs": 24987,
+    "seen_before": 606,
+    "equal": 447
+   },
+   {
+    "t_d": 1783641602,
+    "pairs": 24891,
+    "seen_before": 616,
+    "equal": 454
+   },
+   {
+    "t_d": 1783728001,
+    "pairs": 24683,
+    "seen_before": 640,
+    "equal": 477
+   },
+   {
+    "t_d": 1783814401,
+    "pairs": 25107,
+    "seen_before": 797,
+    "equal": 585
+   },
+   {
+    "t_d": 1783900801,
+    "pairs": 24967,
+    "seen_before": 832,
+    "equal": 618
+   },
+   {
+    "t_d": 1783987202,
+    "pairs": 25034,
+    "seen_before": 886,
+    "equal": 655
+   },
+   {
+    "t_d": 1784073602,
+    "pairs": 26292,
+    "seen_before": 909,
+    "equal": 689
+   },
+   {
+    "t_d": 1784160001,
+    "pairs": 25299,
+    "seen_before": 952,
+    "equal": 719
+   },
+   {
+    "t_d": 1784246401,
+    "pairs": 25481,
+    "seen_before": 981,
+    "equal": 746
+   },
+   {
+    "t_d": 1784332800,
+    "pairs": 25488,
+    "seen_before": 1005,
+    "equal": 770
+   },
+   {
+    "t_d": 1784419204,
+    "pairs": 26527,
+    "seen_before": 1023,
+    "equal": 793
+   },
+   {
+    "t_d": 1784505603,
+    "pairs": 26628,
+    "seen_before": 1050,
+    "equal": 818
+   },
+   {
+    "t_d": 1784592001,
+    "pairs": 25812,
+    "seen_before": 1092,
+    "equal": 844
+   }
+  ]
+ },
+ "top_ten_distinct_wallets": 22
+}

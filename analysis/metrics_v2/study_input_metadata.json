@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "extension_capture": {
+    "first_observed_at": "2026-11-12T16:14:29+00:00"
+  },
+  "cohort": {
+    "excluded_protocol_entities": 2
+  },
+  "entity_declaration_sha256": "d091671a111de0f2ca0c8902b1a02d0ff67a2676e0904ab367013cdb5189ee46",
+  "capture_metadata_sha256": "54f2f431c6889081d1fab0a84a0439100905c1fa6b25c53a84cca1b49b82f2fd",
+  "scope": "Capture time and native account classifications are recorded input evidence. Cohort counts are derived from supplied identity sets, not copied summary totals."
+}

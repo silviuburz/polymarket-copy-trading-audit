@@ -1,0 +1,34 @@
+{
+ "prespecification_commit": "18755d8",
+ "section": "2.10",
+ "inputs": {
+  "book_check_records": "frl_r1_book_check_records.json.gz",
+  "world_cup_audit": "l2_entry_book_20261130/l2_entry_book_audit_20261130_follows.json.gz"
+ },
+ "R1@t_p": {
+  "counts": {
+   "world_cup_aligned": 26,
+   "this_check_not_captured": 19,
+   "this_check_stale": 3,
+   "both_observed": 4,
+   "both_no_ask": 3,
+   "both_ask": 1,
+   "best_ask_equal": 1
+  },
+  "median_best_ask_gap_cents": 0.0,
+  "world_cup_primary_rows": 26
+ },
+ "R3@t_p": {
+  "counts": {
+   "world_cup_aligned": 26,
+   "this_check_not_captured": 19,
+   "this_check_stale": 4,
+   "both_observed": 3,
+   "both_ask": 1,
+   "best_ask_equal": 1,
+   "both_no_ask": 2
+  },
+  "median_best_ask_gap_cents": 0.0,
+  "world_cup_primary_rows": 26
+ }
+}

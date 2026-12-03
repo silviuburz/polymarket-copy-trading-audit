@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "note": "One provenance record per folder of the data ZIP. The builder (tools/prepare_frl_r1_inputs.py) adds the computed counts, the fact files, and the SHA-256 of each collector script on the collection machine, and writes the result into input_manifest.json. Times are UTC, read from the run logs in logs/.",
+  "folders": {
+    "inputs": {
+      "origin": "First release frl-v1 of this study: the frozen Days 1-60 follow ledger (checked in at analysis/metrics_v2/oos_condition_map_sqlite_60d/complete_wallets_ledger.json.gz) and the candidate-clock evidence (analysis/metrics_v2/candidate_clock_20261025/candidate_clock_evidence_20261025.json.gz; also candidate/original_candidate_facts.json.gz in the frl-v1 data ZIP).",
+      "query": "None. Byte-identical copies.",
+      "scope": "1,476 ledger rows; analysis.studies.d1_rebuild.l2_entry_book_audit.load_follows joins them to the evidence and keeps the 1,470 direct follows that every revision check uses.",
+      "collected_utc": "Frozen before the first submission (2026-10-25 evidence; 2026-11 ledger). Not recollected.",
+      "collector": [],
+      "run_logs": [],
+      "raw_files": "These are the frozen first-release files themselves; the revision scripts stop if their SHA-256 differs (LEDGER_SHA256, EVIDENCE_SHA256 in frl_r1_book_extract.py).",
+      "rule_set": "Pre-specification 18755d8, Section 1.",
+      "read_by": ["ledger_numbers", "book_records", "midpoint", "other_buyers", "entry_timing"],
+      "paper_items": "All revision checks (the 1,470 Days 1-60 copied trades).",
+      "terms": "Derived data of this study, CC BY 4.0 (LICENSE-data)."
+    },
+    "order_book": {
+      "origin": "PMXT v2 archive of Polymarket CLOB order-book messages (one Parquet file per UTC hour), downloaded from the Pendulum Flow mirror https://dl.pendulumflow.com/pmxt/v2/polymarket_orderbook_<hour>.parquet.",
+      "query": "For each of the 1,470 trades, every UTC hour that overlaps [min(t_p, t+Delta) - lookback, max(t_p, t+Delta) + 15 min], with lookback 30 minutes (extract_30min) or 6 hours (extract_6h, amendment A7). From each hour, every row of the target markets of that hour (both tokens, every event type: book, price_change, last_trade_price, tick_size_change). Each hour file was checked against the archive's published SHA-256 list before use and was deleted after the rows were kept.",
+      "scope": "Target markets: the 1,457 conditions of the 1,470 trades. Hour status per manifest line: ok, missing_hour (HTTP 404), or not_in_checksum_list (not used).",
+      "collected_utc": "extract_30min: 2026-12-02 12:35:38 to 14:45:24. extract_6h: 2026-12-02 15:32:13 to 18:48:00.",
+      "collector": [
+        {"script": "analysis/studies/d1_rebuild/frl_r1_book_extract.py",
+         "command": "python -m analysis.studies.d1_rebuild.frl_r1_book_extract --ledger inputs/complete_wallets_ledger.json.gz --evidence inputs/candidate_clock_evidence_20261025.json.gz --sums book_check/pmxt_v2_SHA256SUMS.txt --out book_check/extract"},
+        {"script": "analysis/studies/d1_rebuild/frl_r1_book_extract.py",
+         "command": "python -m analysis.studies.d1_rebuild.frl_r1_book_extract --ledger inputs/complete_wallets_ledger.json.gz --evidence inputs/candidate_clock_evidence_20261025.json.gz --sums book_check/pmxt_v2_SHA256SUMS.txt --lookback-minutes 360 --out book_check/extract_6h"}
+      ],
+      "run_logs": ["logs/order_book_extract_30min.log", "logs/order_book_extract_6h.log"],
+      "raw_files": "Each hour manifest line (manifest.jsonl) gives the hour file's URL, size, computed SHA-256, and published SHA-256; raw_sources.json repeats them. The hour files themselves (about 200 MB each) are not redistributed. In this folder, book_check/extract is order_book/extract_30min and book_check/extract_6h is order_book/extract_6h.",
+      "rule_set": "Pre-specification 18755d8, Sections 2.1-2.3; amendment A7 for extract_6h.",
+      "read_by": ["book_records", "midpoint"],
+      "paper_items": "Section 3; Tables E.1 and E.2; Appendix E (archived-price check).",
+      "terms": "PMXT data, CC BY 4.0, credited to PMXT and mirrored unmodified by Pendulum Flow; only the rows of the target markets are redistributed."
+    },
+    "market_trades": {
+      "origin": "Polymarket Data API v2 trade feed (analysis/clients/data_api_v2.py, DataAPIv2.trades), by market.",
+      "query": "For each market: condition=<conditionId>, start=0, end=2000000000, no side filter, every page; once with taker_only=false (all fill legs) and once with taker_only=true (taker legs only). The market feed ignores server time bounds, so each feed is paged in full.",
+      "scope": "The 1,457 markets of the 1,470 trades; one file per market, markets/<conditionId>.json.gz, with keys all_legs, all_legs_meta, taker_only, taker_only_meta, conditionId, fetched_utc.",
+      "collected_utc": "2026-12-02 12:56:47 to 13:40:50 (7,528 API calls).",
+      "collector": [
+        {"script": "analysis/studies/d1_rebuild/frl_r1_market_trades.py",
+         "command": "python -m analysis.studies.d1_rebuild.frl_r1_market_trades --ledger inputs/complete_wallets_ledger.json.gz --evidence inputs/candidate_clock_evidence_20261025.json.gz --out market_trades"}
+      ],
+      "run_logs": ["logs/market_trades.log"],
+      "raw_files": "The saved feeds are the raw API responses (rows as returned, sorted keys); nothing was dropped.",
+      "rule_set": "Pre-specification 18755d8, Sections 3 and 4.3; deviation D2 (the Goldsky order-book subgraph named in Section 3.2 was paused, so the public Data API v2 market feed replaced it before any result).",
+      "read_by": ["other_buyers", "entry_timing"],
+      "paper_items": "Section 3; Tables E.3 and E.4.",
+      "terms": "Polymarket public API data, redistributed for research verification; not relicensed."
+    },
+    "oracle": {
+      "origin": "Polygon PoS event logs read through the public RPC https://polygon.gateway.tenderly.co.",
+      "query": "frl_r1_condition_resolutions_onchain.json: ConditionResolution logs of the Conditional Tokens contract 0x4D97DCd97eC945f40cF65F87097ACe5EA0476045 for the 1,457 conditions (analysis/clients/polygon_resolution.py). frl_r1_uma_proposals.json: for each condition, the UMA ProposePrice logs linked to it through the UMA CTF adapter 0x65070be91477460d8a7aeeb94ef92fe056c2f2a7 or, for Neg Risk markets, through the NegRiskAdapter 0xd91e80cf2e7be2e162c6513ced06f1dd0da35296, its operators, and their QuestionReported logs; blocks from 30 days before the earliest settlement to the latest settlement, in chunks of 50,000 blocks.",
+      "scope": "The 1,457 conditions of the 1,470 trades. Each decoded event keeps its block, block time, and transaction hash, so any record can be checked on a public Polygon explorer.",
+      "collected_utc": "frl_r1_condition_resolutions_onchain.json: 2026-12-02, before the scan. frl_r1_uma_proposals.json: 2026-12-02 15:59:18 to 16:08:34.",
+      "collector": [
+        {"script": "analysis/clients/polygon_resolution.py",
+         "command": "ConditionResolution logs for the 1,457 conditions (see the file's source field)"},
+        {"script": "analysis/studies/d1_rebuild/frl_r1_entry_timing.py",
+         "command": "python -m analysis.studies.d1_rebuild.frl_r1_entry_timing scan --census entry_timing/frl_r1_condition_resolutions_onchain.json --out entry_timing/frl_r1_uma_proposals.json"}
+      ],
+      "run_logs": ["logs/uma_proposals_scan.log"],
+      "raw_files": "Public chain data. The decoded fields come from the logs; the transaction hash of each event is kept.",
+      "rule_set": "Pre-specification 18755d8, Section 4; amendments A3 and A4.",
+      "read_by": ["entry_timing"],
+      "paper_items": "Section 3; Table E.4.",
+      "terms": "Public blockchain data."
+    },
+    "captures": {
+      "origin": "(1) The frozen Days 1-60 event store of the first submission (oos_event_store_60d_v1.sqlite, built from the Data API v1 wallet histories) and its economics companion (prospective_economics.sqlite: the average price of each scoring row). (2) The daily captures of the Data API v1 /positions endpoint for the study wallets, taken at the time by the study's capture job (daily_oos_capture.py) and kept as one archive per day (oos-capture-archive/<date>.tar.xz).",
+      "query": "Every scoring row of the complete wallets (resolution_events joined to source_wallets and score_economics). From each archive dated from the first capture (2026-05-07) to the last ranking day (2026-07-21), every captured position whose (wallet, condition, token) key is scored in a Days 1-60 lookback window, with the capture time and the captured average price (avgPrice).",
+      "scope": "The 60 ranking times of Days 1-60 and the 62 archives that exist in that span (2026-05-07, 2026-05-08, and 2026-05-23 to 2026-07-21; none exist for 2026-05-09 to 2026-05-22).",
+      "collected_utc": "Captures taken daily from 2026-05-07 (the job was stopped on 2026-11-12 when Data API v1 was retired). Facts exported on 2026-12-03.",
+      "collector": [
+        {"script": "tools/export_frl_r1_facts.py",
+         "command": "python tools/export_frl_r1_facts.py captures --store oos_event_store_60d_v1.sqlite --economics prospective_economics.sqlite --archive oos-capture-archive --out captures"}
+      ],
+      "run_logs": ["captures/export.log"],
+      "raw_files": "captures/EXPORT.json gives the size and SHA-256 of the store, the economics companion, and each of the 62 archives (3.24 GB; not redistributed). The export recomputes frl_r1_capture_check.json from these facts alone and compares it with the reference (captures/EXPORT.json, self_check).",
+      "rule_set": "Pre-specification 18755d8, Section 5.2.",
+      "read_by": ["captures"],
+      "paper_items": "Section 2.1; Table E.5, the four capture rows.",
+      "terms": "Derived data of this study, CC BY 4.0 (LICENSE-data); the captured prices are Polymarket public API data."
+    },
+    "v1_v2": {
+      "origin": "v1: the frozen Data API v1 wallet histories of the first submission (one file per wallet with trades and closed positions; paths in the v1 event store). v2: the re-pull of the same wallets through Polymarket Data API v2 (analysis/studies/d1_rebuild/frl_r1_v2_repull.py, mode taker_positions): /v2/trades and /v2/positions. Conditions and payouts: the frozen condition-resolution map (condition_resolution_map_v2.sqlite).",
+      "query": "v2 trades: user=<wallet>, side=BUY, taker_only=true, start=1763942400 (2025-11-24), end=1784678399 (2026-07-21), limit=500, cursor pages; v2 positions: user=<wallet>, every status. Compared: BUY trades on the v1 dates (2026-05-23 to 2026-07-21) by trade key (transaction, token, side, size, price, time); positions by (condition, token) on conditions that settled in the scoring window (2026-02-22 to 2026-07-21).",
+      "scope": "The 1,054 wallets of the frozen list; 1,052 complete in v2 (2 contract-style wallets return HTTP 400). Wallets are named by index only.",
+      "collected_utc": "v2 re-pull: 2026-12-02, ended 22:03 (37,805,711 BUY trades and 9,884,383 position records from 103,419 requests). Facts exported on 2026-12-03.",
+      "collector": [
+        {"script": "analysis/studies/d1_rebuild/frl_r1_v2_repull.py", "command": "python -m analysis.studies.d1_rebuild.frl_r1_v2_repull --mode taker_positions"},
+        {"script": "tools/export_frl_r1_facts.py",
+         "command": "python tools/export_frl_r1_facts.py v1v2 --v1-store oos_event_store_60d_v1.sqlite --repull v2_repull --condition-db condition_resolution_map_v2.sqlite --out v1_v2"}
+      ],
+      "run_logs": ["v1_v2/export.log"],
+      "raw_files": "v1_v2/raw_files.json gives the SHA-256 of each wallet's v1 history file, v2 trade file, and v2 position file (by index); v1_v2/EXPORT.json gives the store and the condition map. The raw files (about 14 GB with the all-legs pull) are not redistributed. Trades are compared through the count and SHA-256 of each wallet's sorted key list: the two lists are identical for every wallet, so the counts follow from the digests.",
+      "rule_set": "Pre-specification 18755d8, Section 6.2; amendment A9.",
+      "read_by": ["v1v2"],
+      "paper_items": "Section 2.2; Table E.5, the two Data API rows; response, Comment 3.",
+      "terms": "Derived data of this study, CC BY 4.0 (LICENSE-data); the underlying records are Polymarket public API data."
+    },
+    "reruns": {
+      "origin": "Event stores built by the revision scripts with the published ingestion code: v2_inputs from the v2 re-pull (frl_r1_v1_v2_compare.py store); rebuild_taker and rebuild_all_legs with scores rebuilt from the re-pulled trades (frl_r1_rebuild_ranking.py store --mode taker or --mode all_legs; the all-legs pull is amendment A9). For each, the simulation context that the published engine built from the store, and the quote lookups that the rerun's price client recorded (CLOB price history and the frozen caches; amendment A5).",
+      "query": "The fact layout of the first release (prepare_copy_trading_inputs.Prepare.expansion): score rows of the complete wallets outside the entity exclusions, all buy times, the calendar, the buy trades of the unit-days that the rerun's selection holds, and every recorded quote lookup.",
+      "scope": "Days 1-60 (2026-05-23 to 2026-07-21), the published Brier case.",
+      "collected_utc": "v2_inputs: store 2026-12-02 22:15-22:52, rerun 22:52-22:57. rebuild_taker: 2026-12-02 22:58-23:11. rebuild_all_legs: all-legs pull ended 2026-12-03 03:50 (134,280,109 BUY fill legs, 273,208 requests); store and rerun 03:51-04:19. Facts exported on 2026-12-03.",
+      "collector": [
+        {"script": "analysis/studies/d1_rebuild/frl_r1_v1_v2_compare.py", "command": "python -m analysis.studies.d1_rebuild.frl_r1_v1_v2_compare store ... ; ... rerun ..."},
+        {"script": "analysis/studies/d1_rebuild/frl_r1_rebuild_ranking.py", "command": "python -m analysis.studies.d1_rebuild.frl_r1_rebuild_ranking store --mode taker|all_legs ... ; ... rerun ..."},
+        {"script": "tools/export_frl_r1_facts.py", "command": "python tools/export_frl_r1_facts.py reruns --r1-root R1_ROOT --workspace W --v1-data-root V1 --work SCRATCH --out reruns"}
+      ],
+      "run_logs": ["reruns/export.log"],
+      "raw_files": "reruns/EXPORT.json gives the size and SHA-256 of each store, context, overlay, selection, and lookup table. reruns/<name>/store_build.json is the store build record. The export replays each rerun from these facts alone and compares it with the reference (reruns/EXPORT.json, self_check).",
+      "rule_set": "Pre-specification 18755d8, Sections 5.1 and 6.2; amendments A5 and A9.",
+      "read_by": ["reruns"],
+      "paper_items": "Sections 2.1 and 2.2; Table E.5, rebuild and v2 rows; response, Comments 2 and 3.",
+      "terms": "Derived data of this study, CC BY 4.0 (LICENSE-data); prices are Polymarket public data."
+    },
+    "midrange": {
+      "origin": "The first-release facts of each arm (frl-v1 data ZIP, expansion/<arm>/), the economics companions of the methods-expansion workspace (average price of each score row), the selections and recorded quote lookups of the midrange run (frl_r1_midrange.py, amendment A5), and the frozen simulation contexts of the workspace (the buy trades of the extra unit-days).",
+      "query": "For each score row of the first-release facts, its average price by resolution_id. The unit-days that the midrange run's selections hold and the first-release facts do not, with their buy trades. Every quote lookup of the midrange run.",
+      "scope": "Arms historical, Days 1-60 (prospective60), and Days 1-150 (prospective150).",
+      "collected_utc": "Midrange run: 2026-12-02 16:20-16:44. Facts exported on 2026-12-03.",
+      "collector": [
+        {"script": "analysis/studies/d1_rebuild/frl_r1_midrange.py", "command": "python -m analysis.studies.d1_rebuild.frl_r1_midrange --root ROOT --workspace W --out midrange"},
+        {"script": "tools/export_frl_r1_facts.py", "command": "python tools/export_frl_r1_facts.py midrange --r1-root R1_ROOT --workspace W --v1-data-root V1 --work SCRATCH --out midrange"}
+      ],
+      "run_logs": ["midrange/export.log"],
+      "raw_files": "midrange/EXPORT.json gives the size and SHA-256 of each economics companion, selection, context, and lookup table. The export replays the three arms from these facts and the first-release facts and compares them with the reference (midrange/EXPORT.json, self_check).",
+      "rule_set": "Pre-specification 18755d8, Section 7; amendment A5.",
+      "read_by": ["midrange"],
+      "paper_items": "Table 4, midrange row; Section 4.2.",
+      "terms": "Derived data of this study, CC BY 4.0 (LICENSE-data)."
+    },
+    "book_validation": {
+      "origin": "PMXT v2 archive (Pendulum Flow mirror https://dl.pendulumflow.com/pmxt/v2/), the same archive as order_book/.",
+      "query": "The six hours drawn with the seed (pre-specification Section 2.9: three from 2026-05-16 to 2026-05-22 and three from 2026-07-22 to 2026-08-08, without degraded days) and the six hours before each. Each hour file was checked against the published SHA-256 list. Kept: every row of the assets that either run samples (book snapshots with their levels, level updates, trade prints), and, for every other asset with a snapshot pair in either run, its two pair snapshots with the times only (levels removed). With these rows, frl_r1_book_validation.validate_hour finds the same pairs and draws the same seeded sample as on the full hour files; the export checks this.",
+      "scope": "Hours 2026-05-16T21, 2026-05-17T15, 2026-05-19T06, 2026-07-22T05, 2026-07-24T19, 2026-08-07T13 and the six hours before each.",
+      "collected_utc": "First run 2026-12-02 (full hour files, deleted after use). Extract downloaded again and exported on 2026-12-03.",
+      "collector": [
+        {"script": "analysis/studies/d1_rebuild/frl_r1_book_validation.py", "command": "python -m analysis.studies.d1_rebuild.frl_r1_book_validation --sums pmxt_v2_SHA256SUMS.txt --out-dir validation [--min-gap-minutes 30 --max-gap-minutes 360 --previous-hours 6]"},
+        {"script": "tools/export_frl_r1_facts.py", "command": "python tools/export_frl_r1_facts.py validation --sums pmxt_v2_SHA256SUMS.txt --work SCRATCH --out book_validation"}
+      ],
+      "run_logs": ["book_validation/export.log"],
+      "raw_files": "book_validation/raw_hours.json gives the URL, size, and SHA-256 of each hour file (equal to the published values). The hour files are not redistributed.",
+      "rule_set": "Pre-specification 18755d8, Section 2.9; amendment A8.",
+      "read_by": ["validation"],
+      "paper_items": "Appendix E: rebuild accuracy.",
+      "terms": "PMXT data, CC BY 4.0, credited to PMXT and mirrored unmodified by Pendulum Flow."
+    },
+    "receipts": {
+      "origin": "Polygon PoS JSON-RPC (https://polygon.gateway.tenderly.co): eth_getTransactionReceipt and, where needed, eth_getBlockByNumber.",
+      "query": "The 20 buyer legs drawn with the seed 20261202 from the 282 legs that Section 3 uses (trades without a usable R1 book; windows W1-W3; all fill legs), as in frl_r1_other_buyers.run_receipts.",
+      "scope": "20 transactions. Receipts are public chain data and do not change.",
+      "collected_utc": "First run 2026-12-02 16:15. Replies recorded on 2026-12-03 by running the same check again with a recording client; the run must equal the first one.",
+      "collector": [
+        {"script": "analysis/studies/d1_rebuild/frl_r1_other_buyers.py", "command": "python -m analysis.studies.d1_rebuild.frl_r1_other_buyers --receipts ..."},
+        {"script": "tools/export_frl_r1_facts.py", "command": "python tools/export_frl_r1_facts.py receipts --r1-root R1_ROOT --v1-data-root V1 --work SCRATCH --out receipts"}
+      ],
+      "run_logs": ["receipts/export.log"],
+      "raw_files": "receipts/rpc_replies.json holds the replies themselves.",
+      "rule_set": "Pre-specification 18755d8, Section 3.2; deviation D2.",
+      "read_by": ["receipts"],
+      "paper_items": "Section 3 (the feed's buyer legs agree with their on-chain receipts).",
+      "terms": "Public blockchain data."
+    },
+    "world_cup": {
+      "origin": "The pre-specified World Cup order-book audit of 2026-11-30 (analysis/studies/d1_rebuild/l2_entry_book_audit.py), which matched the Days 1-60 follows to the order-book snapshots that our own collector saved during the 2026 World Cup (525,159 files).",
+      "query": "Its per-trade output rows (l2_entry_book_audit_20261130_follows.json.gz) and summary (l2_entry_book_audit_20261130.json), copied unchanged.",
+      "scope": "206 rows (target, rule, and lag variants) for the trades with a snapshot of the token; the cross-check uses the primary variant (t_p, both clocks, 60 s): 26 trades.",
+      "collected_utc": "Audit output written 2026-12-01 01:13.",
+      "collector": [
+        {"script": "analysis/studies/d1_rebuild/l2_entry_book_audit.py", "command": "see l2_entry_book_audit_20261130.json, producer and inputs"},
+        {"script": "tools/export_frl_r1_facts.py", "command": "python tools/export_frl_r1_facts.py world-cup --audit-dir analysis/metrics_v2/l2_entry_book_20261130 --out world_cup"}
+      ],
+      "run_logs": ["world_cup/export.log"],
+      "raw_files": "The collector's snapshot files are not redistributed; the audit summary records their count and the SHA-256 of their listing.",
+      "rule_set": "Pre-specification 18755d8, Section 2.10.",
+      "read_by": ["world_cup"],
+      "paper_items": "Response (cross-check of the order-book reconstruction).",
+      "terms": "Derived data of this study, CC BY 4.0 (LICENSE-data)."
+    },
+    "logs": {
+      "origin": "The run logs of the collection runs, copied unchanged.",
+      "query": "None.",
+      "scope": "One log per collection run; times are UTC (the collection machine runs on UTC).",
+      "collected_utc": "As in each log.",
+      "collector": [],
+      "run_logs": [],
+      "raw_files": "None.",
+      "rule_set": "None.",
+      "read_by": [],
+      "paper_items": "Provenance only.",
+      "terms": "CC BY 4.0 (LICENSE-data)."
+    }
+  }
+}

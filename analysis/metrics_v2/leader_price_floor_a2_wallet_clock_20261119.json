@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "rules": {
+    "leader_fill_floor": "fill = max(m + c, p_leader); primary",
+    "leader_fill_floor_plus_premium": "fill = max(m, p_leader) + c; conservative",
+    "premium_c": 0.01
+  },
+  "scope": "Section 4.6 (A2) 60-day wallet-clock reranking policies repriced under leader-price floors.",
+  "policies": {
+    "end_to_end_wallet_clock_policy": {
+      "baseline": {
+        "raw_accepted": 1546,
+        "direct_accepted": 1540,
+        "raw_mean_pct": 24.657264165588618,
+        "direct_mean_pct": 24.683712142857143,
+        "leaders": 13,
+        "direct_summary": {
+          "n": 1540,
+          "leaders": 13,
+          "mean_pct": 24.683712142857143,
+          "ci95": [
+            12.745075388944983,
+            36.6223488967693
+          ],
+          "top_2_share": 0.8584415584415583,
+          "effective_hhi": 2.639921634979296,
+          "positive_leaders": 9,
+          "negative_leaders": 4,
+          "equal_leader": {
+            "mean_pct": 1.1484194221418527,
+            "ci95": [
+              -24.109759555028067,
+              26.406598399311772
+            ]
+          }
+        }
+      },
+      "leader_fill_floor": {
+        "first_exit_raw": {
+          "priced": 1546
+        },
+        "raw_accepted": 1546,
+        "direct_accepted": 1540,
+        "raw_mean_pct": -0.36007147498358794,
+        "direct_mean_pct": -0.39334384797028615,
+        "leaders": 13,
+        "direct_summary": {
+          "n": 1540,
+          "leaders": 13,
+          "mean_pct": -0.39334384797028615,
+          "ci95": [
+            -1.4803456028182809,
+            0.6936579068777085
+          ],
+          "top_2_share": 0.8584415584415583,
+          "effective_hhi": 2.639921634979296,
+          "positive_leaders": 7,
+          "negative_leaders": 6,
+          "equal_leader": {
+            "mean_pct": -14.366104695985511,
+            "ci95": [
+              -32.94501873189796,
+              4.212809339926936
+            ]
+          }
+        }
+      },
+      "leader_fill_floor_plus_premium": {
+        "first_exit_raw": {
+          "priced": 784,
+          "fill_above_one_after_floor": 762
+        },
+        "raw_accepted": 784,
+        "direct_accepted": 779,
+        "raw_mean_pct": -1.5314789803713742,
+        "direct_mean_pct": -1.5989821012105794,
+        "leaders": 12,
+        "direct_summary": {
+          "n": 779,
+          "leaders": 12,
+          "mean_pct": -1.5989821012105794,
+          "ci95": [
+            -3.752702366265159,
+            0.5547381638440001
+          ],
+          "top_2_share": 0.9216944801026957,
+          "effective_hhi": 1.7458980784335163,
+          "positive_leaders": 6,
+          "negative_leaders": 5,
+          "equal_leader": {
+            "mean_pct": -13.509286147612459,
+            "ci95": [
+              -33.51462379239787,
+              6.496051497172951
+            ]
+          }
+        }
+      }
+    },
+    "wallet_rank_common_admissibility_policy": {
+      "baseline": {
+        "raw_accepted": 1570,
+        "direct_accepted": 1564,
+        "raw_mean_pct": 23.52766363057325,
+        "direct_mean_pct": 23.549372250639387,
+        "leaders": 13,
+        "direct_summary": {
+          "n": 1564,
+          "leaders": 13,
+          "mean_pct": 23.549372250639387,
+          "ci95": [
+            12.383767472534757,
+            34.714977028744016
+          ],
+          "top_2_share": 0.8497442455242967,
+          "effective_hhi": 2.6921889961368715,
+          "positive_leaders": 8,
+          "negative_leaders": 5,
+          "equal_leader": {
+            "mean_pct": -3.7771065460309976,
+            "ci95": [
+              -26.564967856273785,
+              19.010754764211793
+            ]
+          }
+        }
+      },
+      "leader_fill_floor": {
+        "first_exit_raw": {
+          "priced": 1570
+        },
+        "raw_accepted": 1570,
+        "direct_accepted": 1564,
+        "raw_mean_pct": -1.108228576493688,
+        "direct_mean_pct": -1.1438605438904754,
+        "leaders": 13,
+        "direct_summary": {
+          "n": 1564,
+          "leaders": 13,
+          "mean_pct": -1.1438605438904754,
+          "ci95": [
+            -2.812672911414049,
+            0.5249518236330983
+          ],
+          "top_2_share": 0.8497442455242967,
+          "effective_hhi": 2.6921889961368715,
+          "positive_leaders": 5,
+          "negative_leaders": 8,
+          "equal_leader": {
+            "mean_pct": -17.231440707809984,
+            "ci95": [
+              -35.018159775545676,
+              0.5552783599257083
+            ]
+          }
+        }
+      },
+      "leader_fill_floor_plus_premium": {
+        "first_exit_raw": {
+          "priced": 808,
+          "fill_above_one_after_floor": 762
+        },
+        "raw_accepted": 808,
+        "direct_accepted": 803,
+        "raw_mean_pct": -2.9529060487646315,
+        "direct_mean_pct": -3.027242370652187,
+        "leaders": 13,
+        "direct_summary": {
+          "n": 803,
+          "leaders": 13,
+          "mean_pct": -3.027242370652187,
+          "ci95": [
+            -5.778708488537993,
+            -0.27577625276638074
+          ],
+          "top_2_share": 0.9041095890410958,
+          "effective_hhi": 1.8094873284336424,
+          "positive_leaders": 4,
+          "negative_leaders": 8,
+          "equal_leader": {
+            "mean_pct": -19.10955745211785,
+            "ci95": [
+              -37.99373270051777,
+              -0.22538220371793471
+            ]
+          }
+        }
+      }
+    }
+  }
+}

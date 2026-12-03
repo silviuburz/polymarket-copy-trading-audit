@@ -1,0 +1,19 @@
+{
+ "exploratory": true,
+ "prespecification_commit": "18755d8",
+ "created_utc": "2026-12-03T04:20:08.478368+00:00",
+ "published": {
+  "trades": 1470,
+  "leaders": 15
+ },
+ "runs": {
+  "rebuild_all_legs": {
+   "accepted": 1417,
+   "top_two_published_trades": 1329,
+   "top_two_accepted": 1329,
+   "top_two_selected": 2,
+   "leaders": 12,
+   "leaders_also_published": 12
+  }
+ }
+}

@@ -1,0 +1,437 @@
+{
+  "status": "complete_with_accounting_migration_limitation",
+  "requested_wallets": 1054,
+  "completed_wallets": 1052,
+  "trades": 5833537,
+  "positions": 9527155,
+  "requests": 38778,
+  "raw_bytes": 1596793256,
+  "removed_equal_field_trade_rows": 0,
+  "ambiguous_position_identities": 5900,
+  "recorded_component_difference_counter": 14756,
+  "maximum_component_reconciliation_difference_usdc": 1.1641532182693481e-10,
+  "positions_with_invalid_average": 165,
+  "positions_with_nonpositive_lifetime_bought_shares": 67090,
+  "recalculated_equal_total_component_differences": 14514,
+  "collector_elapsed_seconds": 8017.655006777495,
+  "client_versions": {
+    "57403d10217bd43db7712307f36ae1b18a84557103724142bcd3a39ae2ffd950": 1052
+  },
+  "collector_versions": {
+    "6e4a6ed0ddc5fcceeec1ef7a1e8a8fc9d191abcf333a5142e000459ef92de447": 903,
+    "fca9d51d721fff10cdc25632f70446bc71447fa442ffcd5a28c7d1dab2c0eedc": 149
+  },
+  "first_wallet_capture_at": "2026-11-12T16:14:29+00:00",
+  "last_wallet_capture_at": "2026-11-12T20:52:57+00:00",
+  "baseline_incomplete_wallets_not_promoted": 3,
+  "protocol_entity_exclusions": {
+    "schema_version": 1,
+    "created_at": "2026-11-12T21:02:27+00:00",
+    "producer_sha256": "3bf4f53296ad573536d02c555fb9a89d606c2d10d55ec7e9c94b42f1cef6b7b7",
+    "capture_manifest_sha256": "a1bc5b75c022e82892ad09eff3477f90f2958a86cc0028c01cc4bff0267b0261",
+    "native_error_evidence_sha256": "8e7972d3cc365aed62a691539dc284a79df2fb5cdb4a3cd823bf188bc52f7d84",
+    "requested_addresses": 1054,
+    "completed_user_captures": 1052,
+    "excluded_protocol_entities": 2,
+    "excluded_wallets": {
+      "0xada200001000ef00d07553cee7006808f895c6f1": {
+        "wallet_id": 714,
+        "original_complete_flag": 1,
+        "reason": "API identifies address as a protocol contract, not a user account.",
+        "api_error": {
+          "error": "user is a protocol contract address: 0xada200001000ef00d07553cee7006808f895c6f1",
+          "code": "invalid_request",
+          "parameter": "user",
+          "retryable": false,
+          "trace_id": "24a0d0bdbe9b485e88fc2d6cbff8259e"
+        },
+        "raw_capture": null
+      },
+      "0xada2005600dec949baf300f4c6120000bdb6eaab": {
+        "wallet_id": 715,
+        "original_complete_flag": 1,
+        "reason": "API identifies address as a protocol contract, not a user account.",
+        "api_error": {
+          "error": "user is a protocol contract address: 0xada2005600dec949baf300f4c6120000bdb6eaab",
+          "code": "invalid_request",
+          "parameter": "user",
+          "retryable": false,
+          "trace_id": "153c1c43ef5341a79b72d4b002f7f871"
+        },
+        "raw_capture": null
+      }
+    },
+    "policy": "Exclude verified non-user protocol entities from new analysis selection, for all arms. Do not invent empty captures, change the locked pool, promote incomplete wallets, or overwrite any original score row."
+  },
+  "collection_manifest_sha256": "a1bc5b75c022e82892ad09eff3477f90f2958a86cc0028c01cc4bff0267b0261",
+  "raw_capture_input_manifest_sha256": "32a517d139986b25ea53811b189ad593d83419484e9d6fd74000681af77f6be0",
+  "overlap_audit": {
+    "wallets": [
+      {
+        "wallet_sha256": "441a9b45184b173b148873264c08b74c3034f1eceed067fdd8a308d9770583b4",
+        "counts": {
+          "old_rows": 1241,
+          "mapped_overlap": 1227,
+          "missing_in_v2": 0,
+          "brier_same": 210,
+          "won_same": 1227,
+          "legacy_return_same": 841,
+          "average_price_changed": 1017,
+          "realized_pnl_changed": 1059
+        },
+        "examples": [
+          {
+            "condition_sha256": "d0fcb45f4ebb5ee8200302186475e062c9d8e2764e113241248fd50d2520de1c",
+            "old_average": 0.711859,
+            "new_average": 0.7118,
+            "old_bought": 28728.888173,
+            "new_total_shares": 28728.8881
+          },
+          {
+            "condition_sha256": "5a1720505bd16c536afd123cff6afcb64c122b92b159be97fe890c048f254130",
+            "old_average": 0.413163,
+            "new_average": 0.4131,
+            "old_bought": 2420.348241,
+            "new_total_shares": 2420.3482
+          },
+          {
+            "condition_sha256": "b160283009c927a619c353426cccac5f385c3ae9218342e7917cde64632e5eed",
+            "old_average": 0.873319,
+            "new_average": 0.8733,
+            "old_bought": 6297.803979,
+            "new_total_shares": 6297.8039
+          }
+        ]
+      },
+      {
+        "wallet_sha256": "05623eeafebe60059dc8ec7c76b4d536bd28076b70868fedf6f778affc9b73e2",
+        "counts": {
+          "old_rows": 1630,
+          "mapped_overlap": 1630,
+          "missing_in_v2": 0,
+          "brier_same": 60,
+          "won_same": 1622,
+          "legacy_return_same": 35,
+          "average_price_changed": 1570,
+          "realized_pnl_changed": 1596
+        },
+        "examples": [
+          {
+            "condition_sha256": "cc516bed4571f0189650bd08340528ded77954e07e8ceac8a075892938bd6d87",
+            "old_average": 0.419999,
+            "new_average": 0.4383,
+            "old_bought": 11.90476,
+            "new_total_shares": 11.4076
+          },
+          {
+            "condition_sha256": "eb8ef775f807b0089aebe3417c8dbadb8c1aad57bd6fda5c12f7152b01825521",
+            "old_average": 0.769999,
+            "new_average": 0.7829,
+            "old_bought": 6.493505,
+            "new_total_shares": 6.3859
+          },
+          {
+            "condition_sha256": "83f9e816ecd53d3d09b5a38b446e4bd2ffb5590f4a60ab358b9717b8d69c3c8b",
+            "old_average": 0.699999,
+            "new_average": 0.7154,
+            "old_bought": 7.142856,
+            "new_total_shares": 6.9885
+          }
+        ]
+      },
+      {
+        "wallet_sha256": "15103818748844c597ab4e4f57b2074ccf421828f98e02fad99ac6864f317fe0",
+        "counts": {
+          "old_rows": 328,
+          "mapped_overlap": 320,
+          "missing_in_v2": 0,
+          "brier_same": 92,
+          "won_same": 312,
+          "legacy_return_same": 135,
+          "average_price_changed": 228,
+          "realized_pnl_changed": 266
+        },
+        "examples": [
+          {
+            "condition_sha256": "44380f51182f9b8cd334883260cdd653f43cd9938ae2aace5a3c49fdd57013c9",
+            "old_average": 0.685922,
+            "new_average": 0.6859,
+            "old_bought": 3819.9,
+            "new_total_shares": 3819.9
+          },
+          {
+            "condition_sha256": "44380f51182f9b8cd334883260cdd653f43cd9938ae2aace5a3c49fdd57013c9",
+            "old_average": 0.249148,
+            "new_average": 0.2491,
+            "old_bought": 20696.63,
+            "new_total_shares": 20696.63
+          },
+          {
+            "condition_sha256": "f868ba544b66e77620281e38d0a169a4577f4a6adfed3770d127e53d91daf5e3",
+            "old_average": 0.9979990000000001,
+            "new_average": 0.9979,
+            "old_bought": 3953.0547219999994,
+            "new_total_shares": 3953.0547
+          }
+        ]
+      },
+      {
+        "wallet_sha256": "2bfdf2886aa3b244d149e279f1a8c9280101478cfa6684cc079857d8fc77eefe",
+        "counts": {
+          "old_rows": 597,
+          "mapped_overlap": 590,
+          "missing_in_v2": 0,
+          "brier_same": 462,
+          "won_same": 584,
+          "legacy_return_same": 470,
+          "average_price_changed": 128,
+          "realized_pnl_changed": 265
+        },
+        "examples": [
+          {
+            "condition_sha256": "e850ea165ac3a42485b121018bf7eadd771de673d9f6f79e7bc878b6dbbc63a4",
+            "old_average": 0.6778940000000001,
+            "new_average": 0.6778,
+            "old_bought": 12000.0,
+            "new_total_shares": 12000.0
+          },
+          {
+            "condition_sha256": "9297d571bd2bff8377825a3f828fc4a5e2d45fcbd964715554a299a47e7479ae",
+            "old_average": 0.458791,
+            "new_average": 0.4587,
+            "old_bought": 32771.633632,
+            "new_total_shares": 32771.6336
+          },
+          {
+            "condition_sha256": "163353879c08e6daf671625ba49c0343f3fd14ab83e0f9fe6c583f0454f66a07",
+            "old_average": 0.53021,
+            "new_average": 0.5302,
+            "old_bought": 24939.925103,
+            "new_total_shares": 24939.9251
+          }
+        ]
+      },
+      {
+        "wallet_sha256": "4ce61a328121836e8abffa48dc2d025d381475b9d63b4089a65ad32b0cb09650",
+        "counts": {
+          "old_rows": 33,
+          "mapped_overlap": 33,
+          "missing_in_v2": 0,
+          "brier_same": 8,
+          "won_same": 33,
+          "legacy_return_same": 14,
+          "average_price_changed": 25,
+          "realized_pnl_changed": 31
+        },
+        "examples": [
+          {
+            "condition_sha256": "4d528c862980a5c1968355803999fa2ffec3dce80571a5383026aabaaf7db20a",
+            "old_average": 0.285668,
+            "new_average": 0.2856,
+            "old_bought": 455.14,
+            "new_total_shares": 455.14
+          },
+          {
+            "condition_sha256": "dd092e167c61fc92a8c3d0e4b51f913b4ac1bebd5a24e230101d7df9d5d3a046",
+            "old_average": 0.368837,
+            "new_average": 0.3688,
+            "old_bought": 2507.876824,
+            "new_total_shares": 2507.8768
+          },
+          {
+            "condition_sha256": "f214542f2fc78517bb3a8e90ac2643f4515ac0e7162a32c1580685b39ea9f0e5",
+            "old_average": 0.199005,
+            "new_average": 0.199,
+            "old_bought": 915.8599999999999,
+            "new_total_shares": 915.86
+          }
+        ]
+      },
+      {
+        "wallet_sha256": "6f3b34dbe7b021db8413d85295468280115bdd9b1ada00039d6fc9116aa8b9bc",
+        "counts": {
+          "old_rows": 5781,
+          "mapped_overlap": 5226,
+          "missing_in_v2": 316,
+          "brier_same": 2248,
+          "won_same": 5019,
+          "legacy_return_same": 2207,
+          "average_price_changed": 3012,
+          "realized_pnl_changed": 4200
+        },
+        "examples": [
+          {
+            "condition_sha256": "00be878aca19178cfba8a0bb5a825e164be29bb78444270129a45ff78ca69541",
+            "old_average": 0.002089,
+            "new_average": 0.002,
+            "old_bought": 69999.981,
+            "new_total_shares": 69999.981
+          },
+          {
+            "condition_sha256": "00be878aca19178cfba8a0bb5a825e164be29bb78444270129a45ff78ca69541",
+            "old_average": 0.993684,
+            "new_average": 0.9936,
+            "old_bought": 157993.92735,
+            "new_total_shares": 157993.9273
+          },
+          {
+            "condition_sha256": "abe01e4111c70c162629833c6ccdb86cf16edfa50733ac8943fbdf3a3ef2a466",
+            "old_average": 0.03996,
+            "new_average": 0.0399,
+            "old_bought": 65334.52,
+            "new_total_shares": 65334.52
+          }
+        ]
+      },
+      {
+        "wallet_sha256": "a618f6fae0ce0970607606ed477f235ea52b6e055960d8aed2adc32fbd26d25d",
+        "counts": {
+          "old_rows": 702,
+          "mapped_overlap": 597,
+          "missing_in_v2": 0,
+          "brier_same": 146,
+          "won_same": 591,
+          "legacy_return_same": 167,
+          "average_price_changed": 451,
+          "realized_pnl_changed": 506
+        },
+        "examples": [
+          {
+            "condition_sha256": "a63f0638cfeb29104559d5288bb44e4714ae0c5c61fc978632d9f7d7111f6f5d",
+            "old_average": 0.768444,
+            "new_average": 0.7684,
+            "old_bought": 4910.0,
+            "new_total_shares": 4910.0
+          },
+          {
+            "condition_sha256": "e9a3f08c697693aec6b7496cad8fc0d76e4b516f25cdbbee9cea858c3e19e2f2",
+            "old_average": 0.012122,
+            "new_average": 0.0121,
+            "old_bought": 73898.29,
+            "new_total_shares": 73898.29
+          },
+          {
+            "condition_sha256": "cdb1e7e11e299bfc46013be3ae986609f9a287d9cd8a9b6e7fcb677002de871b",
+            "old_average": 0.410887,
+            "new_average": 0.4108,
+            "old_bought": 1930.5,
+            "new_total_shares": 1930.5
+          }
+        ]
+      },
+      {
+        "wallet_sha256": "3e81f2cedb98c950add670510da8ad380996af791326d60bab02adeb1bee31c1",
+        "counts": {
+          "old_rows": 1618,
+          "mapped_overlap": 1618,
+          "missing_in_v2": 0,
+          "brier_same": 289,
+          "won_same": 1609,
+          "legacy_return_same": 1130,
+          "average_price_changed": 1331,
+          "realized_pnl_changed": 1515
+        },
+        "examples": [
+          {
+            "condition_sha256": "91bdd2303ffc437915ff73ca4114c18f7a4a2410abf263e370e19eb4ecb19f1f",
+            "old_average": 0.049527,
+            "new_average": 0.0495,
+            "old_bought": 8172.527165,
+            "new_total_shares": 8172.5271
+          },
+          {
+            "condition_sha256": "153416861495ad985ff25057ef6d80e564426bd8405c0779af749791d9db50c9",
+            "old_average": 0.032032,
+            "new_average": 0.032,
+            "old_bought": 20529.431404,
+            "new_total_shares": 20529.4314
+          },
+          {
+            "condition_sha256": "1f227529dd30b2a0d74acf1412c2249949c12b6fe224bed6b969eca0fa4e37c7",
+            "old_average": 0.02162,
+            "new_average": 0.0216,
+            "old_bought": 70646.519681,
+            "new_total_shares": 70646.5196
+          }
+        ]
+      },
+      {
+        "wallet_sha256": "338689e19e64614ab63e5094709de03840e5797a07d4ae3c001ac06967470622",
+        "counts": {
+          "old_rows": 2,
+          "mapped_overlap": 2,
+          "missing_in_v2": 0,
+          "brier_same": 0,
+          "won_same": 2,
+          "legacy_return_same": 1,
+          "average_price_changed": 2,
+          "realized_pnl_changed": 2
+        },
+        "examples": [
+          {
+            "condition_sha256": "7d3245971c304879221167fb6096720b0c5a3b1dea552059f992c4d6c5621039",
+            "old_average": 0.369143,
+            "new_average": 0.3691,
+            "old_bought": 59608.115131,
+            "new_total_shares": 59608.1151
+          },
+          {
+            "condition_sha256": "9a46f9eb4a35474bb0271bff6087041fd4b2e7d6b42ee604984440e86566457e",
+            "old_average": 0.049107,
+            "new_average": 0.0491,
+            "old_bought": 203631.780187,
+            "new_total_shares": 203631.7801
+          }
+        ]
+      },
+      {
+        "wallet_sha256": "7f1629db2132a1edabb70755572ace1e9605a9184e395b872cde1c723472172c",
+        "counts": {
+          "old_rows": 3,
+          "mapped_overlap": 3,
+          "missing_in_v2": 0,
+          "brier_same": 1,
+          "won_same": 3,
+          "legacy_return_same": 3,
+          "average_price_changed": 2,
+          "realized_pnl_changed": 2
+        },
+        "examples": [
+          {
+            "condition_sha256": "0ac728db1c4beb8b9e952569b8eb29792e3fa7a5b2a1a4e94e765aaf28792daa",
+            "old_average": 0.48967,
+            "new_average": 0.4896,
+            "old_bought": 2433547.963042,
+            "new_total_shares": 2433547.963
+          },
+          {
+            "condition_sha256": "3919c8bfc67b7284a26abb4894635cc8c4d6c2d9eabd8e58d308667c2f325183",
+            "old_average": 0.652185,
+            "new_average": 0.6521,
+            "old_bought": 6949024.7089,
+            "new_total_shares": 6949024.7089
+          }
+        ]
+      }
+    ],
+    "scope": "Overlap reconciliation, not an assertion that current v2 position economics equal earlier v1 captures.",
+    "exact_field_parity": false,
+    "decision": "Preserve frozen pre-July-22 scoring rows; append later common resolutions only. Current-v2 changes are measured and never retrofitted."
+  },
+  "benchmark": {
+    "schema_version": 1,
+    "status": "complete",
+    "requested_wallets": 20,
+    "completed_wallets": 20,
+    "elapsed_seconds": 58.526384338736534,
+    "workers": 4,
+    "requests": 230,
+    "trades": 16360,
+    "positions": 44384,
+    "raw_bytes": 6832413,
+    "finished_at": "2026-11-12T16:15:25+00:00"
+  },
+  "request_scope": "Sum of successful wallet-artifact acquisition requests, including reused benchmark captures; elapsed time is the final collector invocation.",
+  "accounting_comparability": "Current v2 and frozen v1 position fields do not match. The append preserves old scores and uses v2 only for later common resolutions. This is a measurement-version boundary, so temporal differences alone cannot establish skill decay or a change in genuine profitability.",
+  "captured_data": "Preserved normalized API rows, lifecycle variants, request parameters and successful native-response hashes; not an unchanged archive of every native HTTP response body."
+}

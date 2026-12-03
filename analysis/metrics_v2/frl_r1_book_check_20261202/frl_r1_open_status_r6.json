@@ -1,0 +1,31 @@
+{
+ "cannot_verify_by_book_status": {
+  "not_captured": 296,
+  "stale": 2
+ },
+ "exploratory": true,
+ "moves_from_r1": {
+  "cannot_verify->no_visible_ask_and_no_later_fill": 445,
+  "cannot_verify->open": 18
+ },
+ "n": 1470,
+ "open_and_no_proposal_before_entry": 153,
+ "open_status": {
+  "cannot_verify": 298,
+  "no_visible_ask_and_no_later_fill": 754,
+  "open": 418
+ },
+ "open_status_by_group": {
+  "G1": {
+   "cannot_verify": 287,
+   "no_visible_ask_and_no_later_fill": 750,
+   "open": 292
+  },
+  "G2": {
+   "cannot_verify": 11,
+   "no_visible_ask_and_no_later_fill": 4,
+   "open": 126
+  }
+ },
+ "variant": "R6@t_p"
+}

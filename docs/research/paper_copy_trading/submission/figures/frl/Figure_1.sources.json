@@ -1,0 +1,23 @@
+{
+  "figure": "Figure_1",
+  "producer": {
+    "path": "docs/research/paper_copy_trading/submission/figures/scripts/make_frl_figures.py",
+    "sha256": "03efa58c69b45fe0455fc014be6f39ca7cbce4d74ba2b7a07259b596432ba802"
+  },
+  "plotting_module": {
+    "path": "docs/research/paper_copy_trading/submission/figures/scripts/make_corrected_figures.py",
+    "sha256": "fee0053eb13f3fd1ef691dba60f9ec15341ba032d6d36e0186fcf5878c011107"
+  },
+  "scope": "FRL layout of the plotted values in make_corrected_figures.py. Inputs are read through the same loaders and integrity checks; only layout, type size, titles, and legends differ.",
+  "inputs": [],
+  "outputs": [
+    {
+      "path": "docs/research/paper_copy_trading/submission/figures/frl/Figure_1.pdf",
+      "sha256": "b9195ef1f5684d2a6a688ad84ff1c508c9cbd19b787c287693ce83232c41c50a"
+    },
+    {
+      "path": "docs/research/paper_copy_trading/submission/figures/frl/Figure_1.png",
+      "sha256": "2b2eeac4f91f9b66066fb7bf2592838add180c0b8e83e8897c590b66a94d7811"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "development_history": {
+    "final_pre_window_design_record": {
+      "committed_at": "2026-05-22T11:37:10-04:00",
+      "design_sha256": "def8ae186f91958cd59fdf104d240da755250bd82b7cb50fb55a26f8c16302f4"
+    },
+    "pool_and_initial_specification": {
+      "committed_at": "2026-05-08T07:50:53-04:00",
+      "locked_pool_blob_sha256": "f7d5e135efc24adac777f71ed3ce43a46711cab5133908b9963a27ce2da47518",
+      "specification_sha256": "117f193c4e0e3062542edaa844f3551edb37a7e340b11e78e3f65f18c079f2ba"
+    }
+  },
+  "final_run_cross_check": {
+    "n_source_wallets": 1054,
+    "run_id": "complete_wallets",
+    "source_summary_sha256": "57fcd1f3a5c04f9709e51023a549639d11ab9a6696b216c4ec05d5175410e8fb",
+    "summary_path": "analysis/metrics_v2/oos_condition_map_sqlite_60d/complete_wallets_summary.json"
+  },
+  "implementation_translation": {
+    "final_oos_implementation": "90 days of score prehistory loaded before the candidate window; zero candidate-window blackout",
+    "interpretation": "Both make 90 days of prior score history available on the first prospective candidate day, but the implementation parameter is not byte-identical to the pre-window design record.",
+    "pre_window_design": "90-day warmup before candidate evaluation"
+  },
+  "locked_universe": {
+    "current_private_file_sha256": "616835220b3fb3c7acbebd397e1b2ffee322611908ab0f126bea4bd58f4df69f",
+    "n_wallets": 1054,
+    "same_wallet_set_as_2026_05_08_blob": true,
+    "wallet_set_sha256": "9eff45e6ba5e391260bfa92d74ecdca717ad27ce693af941423314243809a4de",
+    "wallet_values_released_here": false
+  },
+  "policy_parameters": {
+    "bid_ask_premium": 0.01,
+    "delta_seconds": 3600,
+    "follow_cap_scope": "leader_market_side",
+    "k": 10,
+    "leader_metric": "brier",
+    "lookback_days": 90,
+    "max_follow_per_market": 1,
+    "min_resolved": 10,
+    "position_size": 100.0,
+    "resolution_mode": "condition_map",
+    "warmup_days": 0
+  },
+  "prospective_window": {
+    "end": "2026-07-21",
+    "start": "2026-05-23"
+  },
+  "schema_version": 1,
+  "status": "timestamped pre-window project history; not third-party preregistration"
+}

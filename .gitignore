@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+validation/
+/reproduced/
+/reproduced_r1/
+/replication/
+/inputs/
+/data/
+docs/research/paper_copy_trading/build/

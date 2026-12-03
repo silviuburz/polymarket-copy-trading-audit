@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-10-25T14:07:36+00:00",
+  "producer_sha256": "a83d7340fb183fd9aaa806381ea5f725a0fd7ed52637e0c7c46a88cf69af11d9",
+  "source_report_sha256": "aea631baa84be2d1bc7bc71f427b0d10ba2fc0cda7fd5dd714cf8139ed5cd3cd",
+  "evidence_sha256": "fe933d4ef3129352220cc5bffec8199c6544b6cf56d152b43d7b46dc17704556",
+  "scope": "Independent summary, cap-state and sample-selection calculation from candidate facts, not independent reconstruction of private raw records.",
+  "checks": [
+    {
+      "label": "evidence bytes",
+      "passed": true
+    },
+    {
+      "label": "specification",
+      "passed": true
+    },
+    {
+      "label": "frame sequence",
+      "passed": true
+    },
+    {
+      "label": "event order",
+      "passed": true
+    },
+    {
+      "label": "unique stored events",
+      "passed": true
+    },
+    {
+      "label": "candidate_count",
+      "passed": true
+    },
+    {
+      "label": "paired_known_candidate_count",
+      "passed": true
+    },
+    {
+      "label": "raw_action_unique",
+      "passed": true
+    },
+    {
+      "label": "wallet_clock_unique",
+      "passed": true
+    },
+    {
+      "label": "wallet_clock_multiple",
+      "passed": true
+    },
+    {
+      "label": "wallet_clock_no_matching_record",
+      "passed": true
+    },
+    {
+      "label": "wallet_clock_invalid",
+      "passed": true
+    },
+    {
+      "label": "reference_joins",
+      "passed": true
+    },
+    {
+      "label": "quote_coverage",
+      "passed": true
+    },
+    {
+      "label": "frozen_direct_clock_linkage",
+      "passed": true
+    },
+    {
+      "label": "record_decisions",
+      "passed": true
+    },
+    {
+      "label": "baseline_checks_on_wallet_representation",
+      "passed": true
+    },
+    {
+      "label": "full_frame_paths",
+      "passed": true
+    },
+    {
+      "label": "supported_frame_paths",
+      "passed": true
+    },
+    {
+      "label": "prespecified independent-reference selection",
+      "passed": true
+    }
+  ],
+  "n_checks": 20,
+  "n_failures": 0
+}

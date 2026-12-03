@@ -1,0 +1,307 @@
+{
+  "evidence_path": "analysis/metrics_v2/candidate_clock_20261025/candidate_clock_evidence_20261025.json.gz",
+  "evidence_sha256": "fe933d4ef3129352220cc5bffec8199c6544b6cf56d152b43d7b46dc17704556",
+  "sample": [
+    {
+      "conditionId": "0x178b29c0bb3a1c482f37f42e2420a1aa686b960ef0004e9ed07d7f46581779c9",
+      "group": "changed_decision",
+      "reference_payouts": [
+        1.0,
+        0.0
+      ],
+      "resolution_ts": 1782944455,
+      "sequence": 9431
+    },
+    {
+      "conditionId": "0x68f69b5563c4adb083c573c0876bb13f605fc9dfc2e6cfe5b1fa72f6b907cdf1",
+      "group": "changed_decision",
+      "reference_payouts": [
+        1.0,
+        0.0
+      ],
+      "resolution_ts": 1781688665,
+      "sequence": 5667
+    },
+    {
+      "conditionId": "0x88a946b27f8ad5e9aab3c83a6130d253c68145f552f36e1649eb7650b48867f0",
+      "group": "changed_decision",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1783878491,
+      "sequence": 12055
+    },
+    {
+      "conditionId": "0x4ba348328e4d4ddee9e6734c9a369b2e8138611651f9f6dc8f59dea51df6c734",
+      "group": "changed_decision",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1779852552,
+      "sequence": 9
+    },
+    {
+      "conditionId": "0x33202ea27cf7fbf8d387c6ef1e0eb956dc999ffb96385b6fe67b84ea4a364952",
+      "group": "changed_decision",
+      "reference_payouts": [
+        1.0,
+        0.0
+      ],
+      "resolution_ts": 1784351295,
+      "sequence": 13279
+    },
+    {
+      "conditionId": "0xbcda8ea36a5ead950d0d32de3f78b3b8b4a08a25ae1220e15dbd8918db8d114b",
+      "group": "changed_decision",
+      "reference_payouts": [
+        1.0,
+        0.0
+      ],
+      "resolution_ts": 1784586430,
+      "sequence": 14037
+    },
+    {
+      "conditionId": "0xb639e403521fda3f1ef742893c457b50cabbcba3dc75e7de07764f5974d2ea44",
+      "group": "changed_decision",
+      "reference_payouts": [
+        1.0,
+        0.0
+      ],
+      "resolution_ts": 1780241482,
+      "sequence": 1806
+    },
+    {
+      "conditionId": "0x5586a53b3d32bce7d80206ffef6984ccc8c71b1282928e10fd63ad50118825eb",
+      "group": "changed_decision",
+      "reference_payouts": [
+        1.0,
+        0.0
+      ],
+      "resolution_ts": 1779739972,
+      "sequence": 765
+    },
+    {
+      "conditionId": "0xbb5b3fce7f11080b5c5b1d89382558e694a5ce55634bec4106acf3405f7f1abf",
+      "group": "changed_decision",
+      "reference_payouts": [
+        1.0,
+        0.0
+      ],
+      "resolution_ts": 1784122393,
+      "sequence": 12631
+    },
+    {
+      "conditionId": "0xdf3c0c1f088bf654fcef79d97c38f3e7c6f2af103b8749f8a167a5c345811a98",
+      "group": "changed_decision",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1782447487,
+      "sequence": 8108
+    },
+    {
+      "conditionId": "0x795b5616417b60dfaf1bc9215b41cfee638148773008ee97b282677bfdc04e70",
+      "group": "ambiguous_reference",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1784235500,
+      "sequence": 13026
+    },
+    {
+      "conditionId": "0x65717e4d1ed313eadde4e313aa7f1c3b037c0699d360f00eda86c651cec6d47e",
+      "group": "ambiguous_reference",
+      "reference_payouts": [
+        1.0,
+        0.0
+      ],
+      "resolution_ts": 1784401123,
+      "sequence": 13481
+    },
+    {
+      "conditionId": "0x3e66acbd7b482476c056695f95adc973ae5dee9288a560ba70fd84dcc1880610",
+      "group": "ambiguous_reference",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1784488665,
+      "sequence": 13746
+    },
+    {
+      "conditionId": "0x2fb5ee8097100695e4ac5575abc6ea947ee79f8fc72713ce75a1360ba621bc32",
+      "group": "ambiguous_reference",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1784673823,
+      "sequence": 14379
+    },
+    {
+      "conditionId": "0x07f0377653e2bc66ae2a49b5f28104cff83aff07272d1e34e62841eca78c046a",
+      "group": "ambiguous_reference",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1784096833,
+      "sequence": 12412
+    },
+    {
+      "conditionId": "0xa0a728c4d4f9970c6fb0e3e22ae6fb0272934592e7a9205ae70a9ecee3e5db99",
+      "group": "ambiguous_reference",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1783981462,
+      "sequence": 12259
+    },
+    {
+      "conditionId": "0xd8079e043db4be1251175a4a09deacb397fcaa588d08bba6197c1bf7657a1468",
+      "group": "ambiguous_reference",
+      "reference_payouts": [
+        1.0,
+        0.0
+      ],
+      "resolution_ts": 1784437477,
+      "sequence": 13629
+    },
+    {
+      "conditionId": "0x077ca149e2f6920d4b04e12d97b6d1adf326dea61cda8ff4bfce55385eaecfe2",
+      "group": "ambiguous_reference",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1784324577,
+      "sequence": 13190
+    },
+    {
+      "conditionId": "0xdbdc32eda48cdc0aa1f17b8c1ad0118fad491ea220cf55583c0e60380fa1e84a",
+      "group": "ambiguous_reference",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1784477571,
+      "sequence": 13721
+    },
+    {
+      "conditionId": "0x102a22f3b024727cd5ed51ac8300dd77dc2946b4efdee414829eedb63fb768fd",
+      "group": "ambiguous_reference",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1784668213,
+      "sequence": 14364
+    },
+    {
+      "conditionId": "0x512ecbec419acd88779a37d9fc72750dad83ef783af7220ab5d55c7ff0310f13",
+      "group": "agreement",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1781038261,
+      "sequence": 3981
+    },
+    {
+      "conditionId": "0xe977301e7b59981318b9507bd1fdcc161956bc8d90c24d0b87ef0029b77cedf1",
+      "group": "agreement",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1783556831,
+      "sequence": 11349
+    },
+    {
+      "conditionId": "0x05486edb19c61ddbc715bf9d40e226b1d0967bf699e8b76459365649aa553469",
+      "group": "agreement",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1781664346,
+      "sequence": 5655
+    },
+    {
+      "conditionId": "0x4b8de180abd002ecebcc077fbed91fb1eeda794a29344bec6d9bb7ca180ecb9c",
+      "group": "agreement",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1781814424,
+      "sequence": 6153
+    },
+    {
+      "conditionId": "0x387b08c0df3ae77fef0a4edb8156743759d66e69d22c88fe6382fb2b4d43eaac",
+      "group": "agreement",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1780044228,
+      "sequence": 1326
+    },
+    {
+      "conditionId": "0x461bc595d1e169c8b7eb72f6a3f0658d5516de23a240a0838703518c30f4b592",
+      "group": "agreement",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1782113881,
+      "sequence": 7187
+    },
+    {
+      "conditionId": "0x826adcd9a39a9824c16e68456f4d7cdd6b986a54c30dd3264d1425edb6ccfc7b",
+      "group": "agreement",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1780992774,
+      "sequence": 3893
+    },
+    {
+      "conditionId": "0x739a94dc8db97d2d369440e927e2f332e4c9845f191dd9910155bb5d46af6c69",
+      "group": "agreement",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1784596362,
+      "sequence": 14176
+    },
+    {
+      "conditionId": "0x76cd6fbf2aaa261f2aa9fca5c3611ae89d072139764ab386854ee28644751518",
+      "group": "agreement",
+      "reference_payouts": [
+        1.0,
+        0.0
+      ],
+      "resolution_ts": 1783901504,
+      "sequence": 12126
+    },
+    {
+      "conditionId": "0xec80b5c8811e2bf3bf7634a6fa5e0e6fb7e6c03c7c611646a5b1f6c144e4075f",
+      "group": "agreement",
+      "reference_payouts": [
+        0.0,
+        1.0
+      ],
+      "resolution_ts": 1780297507,
+      "sequence": 2085
+    }
+  ],
+  "specification_sha256": "1495f5962212b1249023a81ed7fb46d4266cb9b365596b605057242c09ffa21b"
+}

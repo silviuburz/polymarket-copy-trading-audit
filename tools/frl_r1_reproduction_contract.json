@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "bundle_format": "copy-trading-frl-r1-facts-v1",
+  "manifest": "input_manifest.json",
+  "scope": "Offline numerical recomputation of the FRL revision checks (Appendix E, the Table 4 midrange row, and the related numbers in the text and the response) from the declared frozen inputs. It does not recollect data from the APIs, the PMXT archive, or the chain. The step from the raw sources to these inputs is pinned by the SHA-256 of every source file (source_lineage.json) and of every raw file that was not redistributed (raw_sources.json).",
+  "reference_dir": "analysis/metrics_v2/frl_r1_book_check_20261202",
+  "ignored_fields": ["/created_utc"],
+  "parameters": {
+    "book_records_30min": {"rules": ["R1", "R2", "R3", "R4"], "lookback_minutes": 30},
+    "book_records_6h": {"rules": ["R1", "R2", "R3", "R4", "R5", "R6"], "lookback_minutes": 360},
+    "open_status_variant": "R6@t_p"
+  },
+  "components": {
+    "inputs": {
+      "required_roles": ["follow_ledger", "candidate_evidence"],
+      "scope": "The frozen Days 1-60 follow ledger and candidate-clock evidence of the first release (frl-v1), byte-identical to the files that the revision scripts pin by SHA-256."
+    },
+    "order_book": {
+      "required_roles": ["book_manifest_30min", "book_manifest_6h", "pmxt_sha256sums"],
+      "scope": "PMXT v2 order-book rows of the target markets in the hours around each of the 1,470 copied trades: the 30-minute extraction (rules R1-R4) and the 6-hour extraction (rules R5-R6, amendment A7), with their hour manifests and the archive's published SHA-256 list."
+    },
+    "market_trades": {
+      "required_roles": [],
+      "scope": "The Data API v2 trade feed of each of the 1,457 markets of the copied trades, saved twice per market: all fill legs and taker legs only (deviation D2)."
+    },
+    "oracle": {
+      "required_roles": ["uma_proposals", "condition_resolutions"],
+      "scope": "Decoded Polygon events of the 1,457 conditions: UMA outcome proposals (with their transaction hashes) and the on-chain settlements of the Conditional Tokens contract."
+    },
+    "captures": {
+      "required_roles": ["capture_ranking_times", "capture_scoring_rows", "capture_prices", "capture_archives"],
+      "scope": "Capture check facts: the 60 Days 1-60 ranking times; every scoring row of the frozen v1 store (settlement time, wallet unit, Brier term, position key, scored average price); and every average price of a scored position in the 62 daily /positions capture archives (position key, capture time, price). Position keys are 64-bit BLAKE2b digests of wallet, condition, and token."
+    },
+    "v1_v2": {
+      "required_roles": ["v1v2_wallets", "v1v2_scored_positions"],
+      "scope": "v1 and v2 record facts by wallet index: the count and SHA-256 of the sorted BUY trade keys on the v1 dates in each source, and, for every position on a condition that settled in the scoring window, the v1 and v2 scoring fields (average price, bought shares, realized PnL, outcome), payout, and v2 status."
+    },
+    "reruns": {
+      "required_roles": ["rerun_index_v2_inputs", "rerun_index_rebuild_taker", "rerun_index_rebuild_all_legs"],
+      "scope": "One first-release fact set per rerun (v2 inputs; scores rebuilt from taker buys; scores rebuilt from all fill legs): score rows, buy times, calendar, the candidate trades of the selected unit-days, and the quote lookups recorded by the rerun's price client."
+    },
+    "midrange": {
+      "required_roles": ["midrange_index_historical", "midrange_index_prospective60", "midrange_index_prospective150"],
+      "scope": "Additions to the first-release facts of each arm for the midrange rule: the average price of each score row (by resolution_id), the unit-days that only the midrange rule selects with their buy trades, and the quote lookups recorded by the midrange run."
+    },
+    "book_validation": {
+      "required_roles": ["validation_raw_hours"],
+      "scope": "PMXT v2 rows of the hours drawn with the seed for the rebuild-accuracy check (each drawn hour and the six hours before it): every row of the sampled assets, and the two snapshot rows (time only) of every other asset with a snapshot pair, so that the seeded sample is drawn from the same set."
+    },
+    "receipts": {
+      "required_roles": ["receipt_rpc_replies"],
+      "scope": "The Polygon JSON-RPC replies (transaction receipts and block headers) that the receipt check of Section 3.2 read for its 20 seeded buyer legs."
+    },
+    "world_cup": {
+      "required_roles": ["world_cup_rows"],
+      "scope": "The per-trade rows of the World Cup order-book audit (2026-12-01; leader pseudonyms only) for the cross-check of Section 2.10."
+    }
+  },
+  "steps": {
+    "ledger_numbers": {
+      "components": ["inputs"],
+      "after": [],
+      "outputs": ["frl_r1_ledger_numbers.json"],
+      "paper": "Sections 2.1 and 3 (minor comments 2 and 3 of the response)"
+    },
+    "book_records": {
+      "components": ["inputs", "order_book"],
+      "after": [],
+      "outputs": ["frl_r1_book_check_records.json.gz", "frl_r1_book_check_records_6h.json.gz"],
+      "paper": "Per-trade order-book records behind Tables E.1 and E.2"
+    },
+    "book_summary": {
+      "components": [],
+      "after": ["book_records"],
+      "outputs": ["frl_r1_book_check_summary.json", "frl_r1_book_check_summary_6h.json", "frl_r1_book_check_consistency_6h.json"],
+      "paper": "Section 3; Tables E.1 and E.2"
+    },
+    "midpoint": {
+      "components": ["inputs", "order_book"],
+      "after": ["book_records"],
+      "outputs": ["frl_r1_midpoint_probe.json"],
+      "paper": "Appendix E: what the archived price measures (exploratory)"
+    },
+    "other_buyers": {
+      "components": ["inputs", "market_trades"],
+      "v1_roles": ["follows_prospective"],
+      "after": ["book_records"],
+      "outputs": ["frl_r1_other_buyers_records.json.gz", "frl_r1_other_buyers_summary.json"],
+      "paper": "Section 3; Table E.3"
+    },
+    "entry_timing": {
+      "components": ["inputs", "market_trades", "oracle"],
+      "after": ["book_records"],
+      "outputs": ["frl_r1_entry_timing_records.json.gz", "frl_r1_entry_timing_summary.json", "frl_r1_open_status_r6.json"],
+      "paper": "Section 3; Table E.4"
+    },
+    "captures": {
+      "components": ["captures"],
+      "after": [],
+      "outputs": ["frl_r1_capture_check.json"],
+      "paper": "Section 2.1; Table E.5, capture rows"
+    },
+    "v1v2": {
+      "components": ["v1_v2"],
+      "after": [],
+      "outputs": ["frl_r1_v1_v2_keys.json", "frl_r1_v1_v2_bands.json"],
+      "ignored": [{"pattern": "/positions_all", "reason": "Counts over all positions, also those that never enter a score; not reported, so their per-position facts are not distributed."}],
+      "paper": "Section 2.2; Table E.5, Data API rows"
+    },
+    "reruns": {
+      "components": ["reruns"],
+      "v1_roles": ["follows_prospective", "expansion_prospective60"],
+      "after": [],
+      "outputs": ["frl_r1_v1_v2_rerun.json", "frl_r1_rebuild_taker_rerun.json", "frl_r1_rebuild_all_legs_rerun.json",
+                  "frl_r1_rerun_leaders.json", "frl_r1_rerun_leaders_all_legs.json"],
+      "ignored": [{"pattern": "/case_id", "reason": "The case identifier hashes the fingerprints of the input files, which differ between the original stores and the fact files."},
+                  {"pattern": "/build", "reason": "Record of how the rebuilt store was made from the raw pull; it is input provenance (reruns/<name>/store_build.json), not a replay result."}],
+      "paper": "Sections 2.1 and 2.2; Table E.5, rebuild and v2 rows; response"
+    },
+    "midrange": {
+      "components": ["midrange"],
+      "v1_roles": ["follows_historical", "follows_prospective", "expansion_historical", "expansion_prospective60", "expansion_prospective150"],
+      "after": [],
+      "outputs": ["frl_r1_midrange_summary.json"],
+      "ignored": [{"pattern": "/updated_utc", "reason": "Run time stamp."},
+                  {"pattern": "/arms/*/quote_dependency_sha256", "reason": "Fingerprint of the quote source (the live price client then, the recorded lookups now)."},
+                  {"pattern": "/arms/*/*/case_id", "reason": "The case identifier hashes the fingerprints of the input files."},
+                  {"pattern": "/arms/*/*/evidence_sha256", "reason": "The evidence file records the same input fingerprints."}],
+      "paper": "Table 4, midrange row; Section 4.2"
+    },
+    "validation": {
+      "components": ["order_book", "book_validation"],
+      "after": [],
+      "outputs": ["rebuild_validation.json", "rebuild_validation_trade_prints.json", "rebuild_validation_6h.json"],
+      "paper": "Appendix E: rebuild accuracy (84.8%, 86.4%, 96.1%; amendment A8)"
+    },
+    "receipts": {
+      "components": ["inputs", "market_trades", "receipts"],
+      "v1_roles": ["follows_prospective"],
+      "after": ["book_records"],
+      "outputs": ["frl_r1_receipt_check.json"],
+      "paper": "Section 3 (feed legs match their on-chain receipts)"
+    },
+    "world_cup": {
+      "components": ["world_cup"],
+      "after": ["book_records"],
+      "outputs": ["frl_r1_world_cup_cross_check.json"],
+      "paper": "Response (cross-check with the World Cup audit)"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "n_days": 60,
+  "days_with_changed_top10_order_or_set": 47,
+  "mean_daily_top10_jaccard": 0.8479797979797981,
+  "min_daily_top10_jaccard": 0.6666666666666666,
+  "common_selected_buy_candidates": 14400,
+  "wallet_rank_selected_buy_candidates": 14766,
+  "candidate_intersection": 14343,
+  "candidate_union": 14823,
+  "candidate_only_common_rank": 57,
+  "candidate_only_wallet_rank": 423,
+  "candidate_jaccard": 0.9676178911151588,
+  "distinct_top10_wallets_common": 22,
+  "distinct_top10_wallets_wallet_clock": 18,
+  "end_to_end_wallet_clock_policy": {
+    "raw_accepted": 1546,
+    "direct_accepted": 1540,
+    "raw_mean_pct": 24.657264165588618,
+    "direct_mean_pct": 24.683712142857143,
+    "leaders": 13
+  },
+  "wallet_rank_common_admissibility_policy": {
+    "raw_accepted": 1570,
+    "direct_accepted": 1564,
+    "raw_mean_pct": 23.52766363057325,
+    "direct_mean_pct": 23.549372250639387,
+    "leaders": 13
+  }
+}

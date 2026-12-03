@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-01T01:13:30+00:00",
+  "producer": {
+    "path": "analysis/studies/d1_rebuild/l2_entry_book_audit.py",
+    "sha256": "6e9d4aa7697d995115f03dbd160cf4978733a6aa42e07c230c8cf63fb4b59d87"
+  },
+  "design": {
+    "pre_specified": "2026-11-30 (module docstring)",
+    "targets": {
+      "observation_t_p": "observation_ts",
+      "requested_entry_t_plus_delta": "entry_ts"
+    },
+    "variants": [
+      {
+        "rule": "both_clocks",
+        "lag_s": 60
+      },
+      {
+        "rule": "both_clocks",
+        "lag_s": 300
+      },
+      {
+        "rule": "capture_clock_only",
+        "lag_s": 60
+      }
+    ],
+    "primary": "observation_t_p|both_clocks|60s",
+    "stake_usd": 100.0
+  },
+  "inputs": {
+    "days_1_60_ledger": {
+      "path": "inputs/complete_wallets_ledger.json.gz",
+      "sha256": "3c7d95a4669819797056d629d336de311f29e6b5ab7743c3b43e9ba9b33a3843"
+    },
+    "candidate_evidence": {
+      "path": "inputs/candidate_clock_evidence_20261025.json.gz",
+      "sha256": "fe933d4ef3129352220cc5bffec8199c6544b6cf56d152b43d7b46dc17704556"
+    }
+  },
+  "corpus": {
+    "root": "/home/azureuser/polymarket/analysis/data/world_cup",
+    "files": 525159,
+    "listing_sha256": "57e4e6181e950600676fccf27a56caddbae5d5b446a8f3ec7e3ddd8791fe23e4",
+    "labels_trusted_from": "2026-06-17",
+    "file_selection": {
+      "_baseline/clob_scanned": 10642,
+      "daily_skipped_by_trusted_label": 1017629,
+      "daily_scanned": 488597,
+      "live_skipped_by_trusted_label": 99458,
+      "live_scanned": 25920
+    },
+    "scan_counts": {
+      "lines": 24412023,
+      "kept": 617,
+      "no_book_returned_near_target": 20
+    }
+  },
+  "funnel": {
+    "follows": 1470,
+    "with_token_snapshots_within_300s": 44,
+    "market_mismatch_snapshots": 0
+  },
+  "variants": {
+    "observation_t_p|both_clocks|60s": {
+      "aligned_follows": 26,
+      "leaders": 3,
+      "conditions": 26,
+      "with_any_ask": 8,
+      "best_ask_at_or_below_stub": {
+        "n": 26,
+        "count": 2,
+        "pct": 7.6923076923076925
+      },
+      "stub_fillable_100usd": {
+        "n": 26,
+        "count": 2,
+        "pct": 7.6923076923076925
+      },
+      "best_ask_at_or_below_leader_fill": {
+        "n": 26,
+        "count": 6,
+        "pct": 23.076923076923077
+      },
+      "median_ask_gap_vs_stub_cents": 4.424999999999995,
+      "fillable_100usd": 5,
+      "mean_return_pct_on_fillable": {
+        "public_price_stub": -35.98378,
+        "leader_price_floor": -39.93993993993993,
+        "visible_book_100usd": -39.93993993993993
+      }
+    },
+    "observation_t_p|both_clocks|300s": {
+      "aligned_follows": 34,
+      "leaders": 3,
+      "conditions": 34,
+      "with_any_ask": 10,
+      "best_ask_at_or_below_stub": {
+        "n": 34,
+        "count": 3,
+        "pct": 8.823529411764707
+      },
+      "stub_fillable_100usd": {
+        "n": 34,
+        "count": 2,
+        "pct": 5.882352941176471
+      },
+      "best_ask_at_or_below_leader_fill": {
+        "n": 34,
+        "count": 7,
+        "pct": 20.58823529411765
+      },
+      "median_ask_gap_vs_stub_cents": 1.3499999999999956,
+      "fillable_100usd": 7,
+      "mean_return_pct_on_fillable": {
+        "public_price_stub": -39.8514,
+        "leader_price_floor": -42.7999427999428,
+        "visible_book_100usd": -42.78561412829949
+      }
+    },
+    "observation_t_p|capture_clock_only|60s": {
+      "aligned_follows": 38,
+      "leaders": 3,
+      "conditions": 38,
+      "with_any_ask": 9,
+      "best_ask_at_or_below_stub": {
+        "n": 38,
+        "count": 3,
+        "pct": 7.894736842105263
+      },
+      "stub_fillable_100usd": {
+        "n": 38,
+        "count": 2,
+        "pct": 5.2631578947368425
+      },
+      "best_ask_at_or_below_leader_fill": {
+        "n": 38,
+        "count": 6,
+        "pct": 15.789473684210526
+      },
+      "median_ask_gap_vs_stub_cents": 1.9499999999999962,
+      "fillable_100usd": 6,
+      "mean_return_pct_on_fillable": {
+        "public_price_stub": -46.653150000000004,
+        "leader_price_floor": -49.949949949949946,
+        "visible_book_100usd": -49.949949949949946
+      }
+    },
+    "requested_entry_t_plus_delta|both_clocks|60s": {
+      "aligned_follows": 31,
+      "leaders": 3,
+      "conditions": 31,
+      "with_any_ask": 11,
+      "best_ask_at_or_below_stub": {
+        "n": 31,
+        "count": 3,
+        "pct": 9.67741935483871
+      },
+      "stub_fillable_100usd": {
+        "n": 31,
+        "count": 1,
+        "pct": 3.225806451612903
+      },
+      "best_ask_at_or_below_leader_fill": {
+        "n": 31,
+        "count": 7,
+        "pct": 22.580645161290324
+      },
+      "median_ask_gap_vs_stub_cents": 1.9499999999999962,
+      "fillable_100usd": 8,
+      "mean_return_pct_on_fillable": {
+        "public_price_stub": -34.4233125,
+        "leader_price_floor": -37.43743743743743,
+        "visible_book_100usd": -37.42489984974954
+      }
+    },
+    "requested_entry_t_plus_delta|both_clocks|300s": {
+      "aligned_follows": 37,
+      "leaders": 3,
+      "conditions": 37,
+      "with_any_ask": 12,
+      "best_ask_at_or_below_stub": {
+        "n": 37,
+        "count": 3,
+        "pct": 8.108108108108109
+      },
+      "stub_fillable_100usd": {
+        "n": 37,
+        "count": 1,
+        "pct": 2.7027027027027026
+      },
+      "best_ask_at_or_below_leader_fill": {
+        "n": 37,
+        "count": 8,
+        "pct": 21.62162162162162
+      },
+      "median_ask_gap_vs_stub_cents": 2.649999999999997,
+      "fillable_100usd": 8,
+      "mean_return_pct_on_fillable": {
+        "public_price_stub": -34.4233125,
+        "leader_price_floor": -37.43743743743743,
+        "visible_book_100usd": -37.42489984974954
+      }
+    },
+    "requested_entry_t_plus_delta|capture_clock_only|60s": {
+      "aligned_follows": 40,
+      "leaders": 3,
+      "conditions": 40,
+      "with_any_ask": 11,
+      "best_ask_at_or_below_stub": {
+        "n": 40,
+        "count": 3,
+        "pct": 7.5
+      },
+      "stub_fillable_100usd": {
+        "n": 40,
+        "count": 1,
+        "pct": 2.5
+      },
+      "best_ask_at_or_below_leader_fill": {
+        "n": 40,
+        "count": 7,
+        "pct": 17.5
+      },
+      "median_ask_gap_vs_stub_cents": 1.9499999999999962,
+      "fillable_100usd": 8,
+      "mean_return_pct_on_fillable": {
+        "public_price_stub": -34.4233125,
+        "leader_price_floor": -37.43743743743743,
+        "visible_book_100usd": -37.42489984974954
+      }
+    }
+  }
+}

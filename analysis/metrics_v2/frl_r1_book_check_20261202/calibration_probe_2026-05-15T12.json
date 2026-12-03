@@ -1,0 +1,33 @@
+{
+  "file": "polymarket_orderbook_2026-05-15T12.parquet",
+  "rows": 54434984,
+  "row_groups": 52,
+  "event_types": {
+    "price_change": 54279978,
+    "last_trade_price": 84940,
+    "book": 69445,
+    "tick_size_change": 621
+  },
+  "assets_any_event": 103766,
+  "assets_with_book": 52236,
+  "assets_with_trade": 5178,
+  "book_gap_seconds_q10_q25_q50_q75_q90_q99": [
+    0.225,
+    1.267,
+    129.41,
+    1037.389,
+    1205.424,
+    1672.003999999994
+  ],
+  "latest_book_age_at_random_times_of_traded_assets": {
+    "samples": 25890,
+    "share_with_any_earlier_book_in_hour": 0.24287369640787948,
+    "share_age_le_60s": 0.012862108922363847,
+    "share_age_le_300s": 0.05295480880648899,
+    "share_age_le_900s": 0.1385090768636539,
+    "median_age_s": 760.1575
+  },
+  "asks_json_example_prefix": "[[\"0.999\",\"7700\"],[\"0.997\",\"16000\"],[\"0.99\",\"250\"],[\"0.989\",\"1000\"],[\"0.984\",\"35.99\"],[\"0.98\",\"125\"],[\"0.979\",\"500\"],[\"0.978\",\"275\"],[\"0.96\",\"1600\"],[\"0.95\",\"20\"],[\"0.949\",\"250\"],[\"0.94\",\"600\"],[\"0.899\",\"600\"],[\"0.84\",\"100\"],[\"0.799\",\"200\"]",
+  "best_ask_null_share_on_book_rows": 1.0,
+  "seconds": 2.8
+}

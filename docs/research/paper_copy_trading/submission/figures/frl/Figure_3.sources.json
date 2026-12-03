@@ -1,0 +1,40 @@
+{
+  "figure": "Figure_3",
+  "producer": {
+    "path": "docs/research/paper_copy_trading/submission/figures/scripts/make_frl_figures.py",
+    "sha256": "03efa58c69b45fe0455fc014be6f39ca7cbce4d74ba2b7a07259b596432ba802"
+  },
+  "plotting_module": {
+    "path": "docs/research/paper_copy_trading/submission/figures/scripts/make_corrected_figures.py",
+    "sha256": "fee0053eb13f3fd1ef691dba60f9ec15341ba032d6d36e0186fcf5878c011107"
+  },
+  "scope": "FRL layout of the plotted values in make_corrected_figures.py. Inputs are read through the same loaders and integrity checks; only layout, type size, titles, and legends differ.",
+  "inputs": [
+    {
+      "path": "analysis/metrics_v2/condition_map_matched_pool_contrast_complete_random.json",
+      "sha256": "5fc1bce7f772d842fa0f10ea77854e276bdbf3a427a2e87f3ab1e0b3a328a988"
+    },
+    {
+      "path": "analysis/metrics_v2/condition_map_matched_pool_contrast_all_random.json",
+      "sha256": "45bc07d94d099f838d4ebe39374b4e9969428e15599269d4e55803ae29ac7eca"
+    },
+    {
+      "path": "analysis/metrics_v2/leader_price_floor_primary_20261119.json",
+      "sha256": "426adbdf8a26e9ce3dbb6467cd86d78056980a4dcba51591bc5d468bfa98bad2"
+    },
+    {
+      "path": "analysis/metrics_v2/persistence_reanalysis_20261114/wi210_persistence_style_audit.json",
+      "sha256": "ac4451af81ebfa6190c41c47dc36d0f7bd2047962b0fec8327e6f7a5ace0bebf"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "docs/research/paper_copy_trading/submission/figures/frl/Figure_3.pdf",
+      "sha256": "b54d75303940482ba3ba7118bbd219db9a15f6df012f3a436878bb1c5cff6512"
+    },
+    {
+      "path": "docs/research/paper_copy_trading/submission/figures/frl/Figure_3.png",
+      "sha256": "82e37d65d889d50c2086e11a6bc9aa94716aa946c88a490adfc1d53d68e906b5"
+    }
+  ]
+}

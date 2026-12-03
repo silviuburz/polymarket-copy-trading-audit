@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "rules": {
+    "baseline": "round(100 * (payout / (m + c) - 1), 4)",
+    "leader_fill_floor": "100 * (payout / max(m + c, p_leader) - 1); primary",
+    "leader_fill_floor_plus_premium": "100 * (payout / (max(m, p_leader) + c) - 1); conservative",
+    "premium_c": 0.01
+  },
+  "scope": "Table 4 (A1) 14,400-candidate clock comparison repriced under leader-price floors.",
+  "modes": {
+    "baseline": {
+      "full": {
+        "common": {
+          "accepted": 1476,
+          "priced_raw": 1476,
+          "direct_history": 1470,
+          "priced_direct": 1470,
+          "mean_pct": 20.51536002710027,
+          "direct_mean_pct": 20.526161700680273
+        },
+        "wallet": {
+          "accepted": 1451,
+          "priced_raw": 1451,
+          "direct_history": 1445,
+          "priced_direct": 1445,
+          "mean_pct": 21.650576154376292,
+          "direct_mean_pct": 21.6662784083045
+        }
+      },
+      "conditional": {
+        "common": {
+          "accepted": 1472,
+          "priced_raw": 1472,
+          "direct_history": 1466,
+          "priced_direct": 1466,
+          "mean_pct": 20.84284741847826,
+          "direct_mean_pct": 20.85501889495225
+        },
+        "wallet": {
+          "accepted": 1451,
+          "priced_raw": 1451,
+          "direct_history": 1445,
+          "priced_direct": 1445,
+          "mean_pct": 21.650576154376292,
+          "direct_mean_pct": 21.6662784083045
+        },
+        "overlap": {
+          "both": 1450,
+          "common_only": 22,
+          "wallet_only": 1,
+          "neither": 12921,
+          "mean_difference_wallet_minus_common_pp": 0.8077287358980314,
+          "direct_mean_difference_wallet_minus_common_pp": 0.8112595133522511
+        },
+        "composition": {
+          "both": {
+            "n": 1450,
+            "priced_n": 1450,
+            "mean_pct": 21.734473103448277,
+            "direct_n": 1444,
+            "priced_direct_n": 1444,
+            "direct_mean_pct": 21.750534833795015
+          },
+          "common_only": {
+            "n": 22,
+            "priced_n": 22,
+            "mean_pct": -37.92339090909091,
+            "direct_n": 22,
+            "priced_direct_n": 22,
+            "direct_mean_pct": -37.92339090909091
+          },
+          "wallet_only": {
+            "n": 1,
+            "priced_n": 1,
+            "mean_pct": -100.0,
+            "direct_n": 1,
+            "priced_direct_n": 1,
+            "direct_mean_pct": -100.0
+          }
+        }
+      }
+    },
+    "leader_fill_floor": {
+      "full": {
+        "common": {
+          "accepted": 1476,
+          "priced_raw": 1476,
+          "direct_history": 1470,
+          "priced_direct": 1470,
+          "mean_pct": -0.5473930505775773,
+          "direct_mean_pct": -0.5830144001374951
+        },
+        "wallet": {
+          "accepted": 1451,
+          "priced_raw": 1451,
+          "direct_history": 1445,
+          "priced_direct": 1445,
+          "mean_pct": 0.22599054925354267,
+          "direct_mean_pct": 0.19296419475244056
+        }
+      },
+      "conditional": {
+        "common": {
+          "accepted": 1472,
+          "priced_raw": 1472,
+          "direct_history": 1466,
+          "priced_direct": 1466,
+          "mean_pct": -0.2771414012584945,
+          "direct_mean_pct": -0.31175386644073516
+        },
+        "wallet": {
+          "accepted": 1451,
+          "priced_raw": 1451,
+          "direct_history": 1445,
+          "priced_direct": 1445,
+          "mean_pct": 0.22599054925354267,
+          "direct_mean_pct": 0.19296419475244056
+        },
+        "overlap": {
+          "both": 1450,
+          "common_only": 22,
+          "wallet_only": 1,
+          "neither": 12921,
+          "mean_difference_wallet_minus_common_pp": 0.5031319505120372,
+          "direct_mean_difference_wallet_minus_common_pp": 0.5047180611931757
+        },
+        "composition": {
+          "both": {
+            "n": 1450,
+            "priced_n": 1450,
+            "mean_pct": 0.2951119220461313,
+            "direct_n": 1444,
+            "priced_direct_n": 1444,
+            "direct_mean_pct": 0.26234990402858493
+          },
+          "common_only": {
+            "n": 22,
+            "priced_n": 22,
+            "mean_pct": -37.993837709972475,
+            "direct_n": 22,
+            "priced_direct_n": 22,
+            "direct_mean_pct": -37.993837709972475
+          },
+          "wallet_only": {
+            "n": 1,
+            "priced_n": 1,
+            "mean_pct": -100.0,
+            "direct_n": 1,
+            "priced_direct_n": 1,
+            "direct_mean_pct": -100.0
+          }
+        }
+      }
+    },
+    "leader_fill_floor_plus_premium": {
+      "full": {
+        "common": {
+          "accepted": 1476,
+          "priced_raw": 719,
+          "direct_history": 1470,
+          "priced_direct": 714,
+          "mean_pct": -2.003597643245727,
+          "direct_mean_pct": -2.0805521592794984
+        },
+        "wallet": {
+          "accepted": 1451,
+          "priced_raw": 694,
+          "direct_history": 1445,
+          "priced_direct": 689,
+          "mean_pct": -0.4361701352364285,
+          "direct_mean_pct": -0.5045422497619236
+        }
+      },
+      "conditional": {
+        "common": {
+          "accepted": 1472,
+          "priced_raw": 715,
+          "direct_history": 1466,
+          "priced_direct": 710,
+          "mean_pct": -1.4553660216694795,
+          "direct_mean_pct": -1.5288932982050165
+        },
+        "wallet": {
+          "accepted": 1451,
+          "priced_raw": 694,
+          "direct_history": 1445,
+          "priced_direct": 689,
+          "mean_pct": -0.4361701352364285,
+          "direct_mean_pct": -0.5045422497619236
+        },
+        "overlap": {
+          "both": 1450,
+          "common_only": 22,
+          "wallet_only": 1,
+          "neither": 12921,
+          "mean_difference_wallet_minus_common_pp": 1.019195886433051,
+          "direct_mean_difference_wallet_minus_common_pp": 1.0243510484430929
+        },
+        "composition": {
+          "both": {
+            "n": 1450,
+            "priced_n": 693,
+            "mean_pct": -0.29249938507082446,
+            "direct_n": 1444,
+            "priced_direct_n": 688,
+            "direct_mean_pct": -0.35992675884587993
+          },
+          "common_only": {
+            "n": 22,
+            "priced_n": 22,
+            "mean_pct": -38.08566507452711,
+            "direct_n": 22,
+            "priced_direct_n": 22,
+            "direct_mean_pct": -38.08566507452711
+          },
+          "wallet_only": {
+            "n": 1,
+            "priced_n": 1,
+            "mean_pct": -100.0,
+            "direct_n": 1,
+            "priced_direct_n": 1,
+            "direct_mean_pct": -100.0
+          }
+        }
+      }
+    }
+  }
+}

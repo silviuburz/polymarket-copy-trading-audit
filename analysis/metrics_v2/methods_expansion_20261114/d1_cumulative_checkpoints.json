@@ -1,0 +1,1842 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "scope": "Supplementary retrospective 30-day cumulative cutoffs of the unchanged baseline policy. Signal time defines inclusion; accepted follows are held to settlement using captured outcomes. Not as-of-cutoff liquidation, independent replications, or pre-specified tests.",
+  "cap_mode": "carried_from_arm_start",
+  "arms": {
+    "prospective60": [
+      {
+        "label": "cumulative_30d",
+        "start": 1779494400,
+        "end": 1782086399,
+        "calendar_days": 30,
+        "cap_mode": "carried_from_arm_start",
+        "parent_case_id": "9523302f614185fbe2cb9755",
+        "candidate_count": 7127,
+        "first_exit": {
+          "fill_out_of_bounds": 3620,
+          "accepted": 732,
+          "no_quote_in_archived_or_captured_search": 285,
+          "cap_suppressed": 397,
+          "settlement_proximity": 2065,
+          "no_quote_before_common_settlement": 25,
+          "missing_common_condition_status_1": 3
+        },
+        "raw_accepted": 732,
+        "price_sources": {
+          "history": 730,
+          "trades": 2
+        },
+        "full_support": {
+          "n": 730,
+          "leaders": 13,
+          "mean_pct": 17.438782602739725,
+          "ci95": [
+            12.063419913895203,
+            22.814145291584246
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.5616438356164384,
+          "top_2_share": 0.8575342465753425,
+          "effective_hhi": 2.4327556927122327,
+          "effective_entropy": 3.2405255835294224,
+          "equal_leader": {
+            "n": 13,
+            "leaders": 13,
+            "mean_pct": 10.709879148723903,
+            "ci95": [
+              -38.39278174319,
+              59.81254004063781
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 104,
+            "leaders": 11,
+            "mean_pct": 6.69886826923077,
+            "ci95": [
+              -18.46959329121092,
+              31.867329829672464
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 8,
+          "negative_leaders": 5,
+          "leader_sign_test_p": 0.5810546875
+        },
+        "interior": {
+          "n": 720,
+          "leaders": 12,
+          "mean_pct": 19.069876805555555,
+          "ci95": [
+            13.632458525572758,
+            24.507295085538352
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.5583333333333333,
+          "top_2_share": 0.8583333333333334,
+          "effective_hhi": 2.4390243902439024,
+          "effective_entropy": 3.216534939184172,
+          "equal_leader": {
+            "n": 12,
+            "leaders": 12,
+            "mean_pct": 21.60448315495933,
+            "ci95": [
+              -27.279199352000898,
+              70.48816566191955
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 102,
+            "leaders": 10,
+            "mean_pct": 8.79100294117647,
+            "ci95": [
+              -18.152512400629128,
+              35.73451828298207
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 9,
+          "negative_leaders": 3,
+          "leader_sign_test_p": 0.14599609375
+        },
+        "all_recorded_sources": {
+          "n": 732,
+          "leaders": 13,
+          "mean_pct": 17.51226557377049,
+          "ci95": [
+            12.205080386222066,
+            22.81945076131892
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.5614754098360656,
+          "top_2_share": 0.8565573770491803,
+          "effective_hhi": 2.436804191224623,
+          "effective_entropy": 3.2529706299203087,
+          "equal_leader": {
+            "n": 13,
+            "leaders": 13,
+            "mean_pct": 11.640948337388483,
+            "ci95": [
+              -37.358907796540194,
+              60.64080447131717
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 105,
+            "leaders": 11,
+            "mean_pct": 7.479518095238096,
+            "ci95": [
+              -17.661627981306257,
+              32.62066417178245
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 9,
+          "negative_leaders": 4,
+          "leader_sign_test_p": 0.266845703125
+        },
+        "observation_lag": {
+          "median_seconds": 1360.5,
+          "maximum_seconds": 3587
+        },
+        "selection_funnel": {
+          "mean_daily_eligible_wallets": 802.0333333333333,
+          "distinct_selected_leaders": 17,
+          "selected_leader_days": 300,
+          "selection_window_activity": {
+            "mean_resolved_positions": 2530.2633333333333,
+            "median_resolved_positions": 800.5,
+            "mean_prior_14d_buys": 237.31666666666666,
+            "median_prior_14d_buys": 13.5,
+            "mean_trailing_lookback_buys": 326.46666666666664,
+            "median_trailing_lookback_buys": 21.0
+          },
+          "forward_activity_survival": {
+            "pct_selected_leaders_with_any_forward_buy": 76.47058823529412,
+            "pct_selected_leader_days_with_buy": 52.333333333333336,
+            "pct_selected_leaders_with_accepted_follow": 76.47058823529412,
+            "mean_forward_candidate_buys_per_selected_leader": 419.2352941176471,
+            "median_forward_candidate_buys_per_selected_leader": 7
+          },
+          "left_truncated_lookback_days_in_arm": 0,
+          "selected_slots_with_left_truncated_14d_buy_history": 140,
+          "selected_slots_with_left_truncated_buy_lookback": 300,
+          "buy_counts_use_captured_tape_only": true,
+          "score_count_definition": "Rows with an observed value for the chosen metric; missing economic fields are not zero.",
+          "accepted_is_public_quote_stub_not_proven_executable": true
+        },
+        "parent_evidence_sha256": "95670c8261b616b48bfe03a45012ff5d238d4413dfafcc87480e72673753197b",
+        "policy_coverage_complete": true
+      },
+      {
+        "label": "cumulative_60d",
+        "start": 1779494400,
+        "end": 1784678399,
+        "calendar_days": 60,
+        "cap_mode": "carried_from_arm_start",
+        "parent_case_id": "9523302f614185fbe2cb9755",
+        "candidate_count": 14400,
+        "first_exit": {
+          "fill_out_of_bounds": 6806,
+          "accepted": 1476,
+          "no_quote_in_archived_or_captured_search": 418,
+          "cap_suppressed": 576,
+          "settlement_proximity": 5086,
+          "no_quote_before_common_settlement": 30,
+          "missing_common_condition_status_1": 8
+        },
+        "raw_accepted": 1476,
+        "price_sources": {
+          "history": 1470,
+          "trades": 6
+        },
+        "full_support": {
+          "n": 1470,
+          "leaders": 15,
+          "mean_pct": 20.526161700680273,
+          "ci95": [
+            10.552541090783548,
+            30.499782310576997
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.4605442176870748,
+          "top_2_share": 0.9040816326530612,
+          "effective_hhi": 2.431436177753974,
+          "effective_entropy": 3.048321073949509,
+          "equal_leader": {
+            "n": 15,
+            "leaders": 15,
+            "mean_pct": 11.810745266661652,
+            "ci95": [
+              -30.045709893199668,
+              53.66720042652297
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 141,
+            "leaders": 13,
+            "mean_pct": 8.881339716312057,
+            "ci95": [
+              -10.598122443753878,
+              28.36080187637799
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 11,
+          "negative_leaders": 4,
+          "leader_sign_test_p": 0.11846923828124999
+        },
+        "interior": {
+          "n": 1451,
+          "leaders": 14,
+          "mean_pct": 22.104381598897312,
+          "ci95": [
+            10.187621263946014,
+            34.02114193384861
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.4569262577532736,
+          "top_2_share": 0.9062715368711234,
+          "effective_hhi": 2.4204602022222605,
+          "effective_entropy": 3.011963103583655,
+          "equal_leader": {
+            "n": 14,
+            "leaders": 14,
+            "mean_pct": 24.363517958633164,
+            "ci95": [
+              -16.738702426400113,
+              65.46573834366644
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 136,
+            "leaders": 12,
+            "mean_pct": 12.884330147058824,
+            "ci95": [
+              -9.75275457986256,
+              35.521414873980206
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 12,
+          "negative_leaders": 2,
+          "leader_sign_test_p": 0.012939453125
+        },
+        "all_recorded_sources": {
+          "n": 1476,
+          "leaders": 15,
+          "mean_pct": 20.515359959349595,
+          "ci95": [
+            10.682126998387801,
+            30.34859292031139
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.462059620596206,
+          "top_2_share": 0.9037940379403795,
+          "effective_hhi": 2.432554109460558,
+          "effective_entropy": 3.050440906187093,
+          "equal_leader": {
+            "n": 15,
+            "leaders": 15,
+            "mean_pct": 11.951436123388795,
+            "ci95": [
+              -29.909026372118745,
+              53.811898618896336
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 142,
+            "leaders": 13,
+            "mean_pct": 9.443211267605633,
+            "ci95": [
+              -10.307329849531587,
+              29.193752384742854
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 11,
+          "negative_leaders": 4,
+          "leader_sign_test_p": 0.11846923828124999
+        },
+        "observation_lag": {
+          "median_seconds": 1472.5,
+          "maximum_seconds": 3597
+        },
+        "selection_funnel": {
+          "mean_daily_eligible_wallets": 789.7166666666667,
+          "distinct_selected_leaders": 22,
+          "selected_leader_days": 600,
+          "selection_window_activity": {
+            "mean_resolved_positions": 2534.7183333333332,
+            "median_resolved_positions": 718.0,
+            "mean_prior_14d_buys": 294.9433333333333,
+            "median_prior_14d_buys": 17.0,
+            "mean_trailing_lookback_buys": 707.77,
+            "median_trailing_lookback_buys": 31.0
+          },
+          "forward_activity_survival": {
+            "pct_selected_leaders_with_any_forward_buy": 72.72727272727273,
+            "pct_selected_leader_days_with_buy": 50.0,
+            "pct_selected_leaders_with_accepted_follow": 68.18181818181819,
+            "mean_forward_candidate_buys_per_selected_leader": 654.5454545454545,
+            "median_forward_candidate_buys_per_selected_leader": 6.0
+          },
+          "left_truncated_lookback_days_in_arm": 0,
+          "selected_slots_with_left_truncated_14d_buy_history": 140,
+          "selected_slots_with_left_truncated_buy_lookback": 600,
+          "buy_counts_use_captured_tape_only": true,
+          "score_count_definition": "Rows with an observed value for the chosen metric; missing economic fields are not zero.",
+          "accepted_is_public_quote_stub_not_proven_executable": true
+        },
+        "parent_evidence_sha256": "95670c8261b616b48bfe03a45012ff5d238d4413dfafcc87480e72673753197b",
+        "policy_coverage_complete": true
+      }
+    ],
+    "prospective150": [
+      {
+        "label": "cumulative_30d",
+        "start": 1779494400,
+        "end": 1782086399,
+        "calendar_days": 30,
+        "cap_mode": "carried_from_arm_start",
+        "parent_case_id": "cc47e6e3564eb4d674c81976",
+        "candidate_count": 7127,
+        "first_exit": {
+          "fill_out_of_bounds": 3620,
+          "accepted": 732,
+          "no_quote_in_archived_or_captured_search": 285,
+          "cap_suppressed": 397,
+          "settlement_proximity": 2065,
+          "no_quote_before_common_settlement": 25,
+          "missing_common_condition_status_1": 3
+        },
+        "raw_accepted": 732,
+        "price_sources": {
+          "history": 730,
+          "trades": 2
+        },
+        "full_support": {
+          "n": 730,
+          "leaders": 13,
+          "mean_pct": 17.438782602739725,
+          "ci95": [
+            12.063419913895203,
+            22.814145291584246
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.5616438356164384,
+          "top_2_share": 0.8575342465753425,
+          "effective_hhi": 2.4327556927122327,
+          "effective_entropy": 3.2405255835294224,
+          "equal_leader": {
+            "n": 13,
+            "leaders": 13,
+            "mean_pct": 10.709879148723903,
+            "ci95": [
+              -38.39278174319,
+              59.81254004063781
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 104,
+            "leaders": 11,
+            "mean_pct": 6.69886826923077,
+            "ci95": [
+              -18.46959329121092,
+              31.867329829672464
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 8,
+          "negative_leaders": 5,
+          "leader_sign_test_p": 0.5810546875
+        },
+        "interior": {
+          "n": 720,
+          "leaders": 12,
+          "mean_pct": 19.069876805555555,
+          "ci95": [
+            13.632458525572758,
+            24.507295085538352
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.5583333333333333,
+          "top_2_share": 0.8583333333333334,
+          "effective_hhi": 2.4390243902439024,
+          "effective_entropy": 3.216534939184172,
+          "equal_leader": {
+            "n": 12,
+            "leaders": 12,
+            "mean_pct": 21.60448315495933,
+            "ci95": [
+              -27.279199352000898,
+              70.48816566191955
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 102,
+            "leaders": 10,
+            "mean_pct": 8.79100294117647,
+            "ci95": [
+              -18.152512400629128,
+              35.73451828298207
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 9,
+          "negative_leaders": 3,
+          "leader_sign_test_p": 0.14599609375
+        },
+        "all_recorded_sources": {
+          "n": 732,
+          "leaders": 13,
+          "mean_pct": 17.51226557377049,
+          "ci95": [
+            12.205080386222066,
+            22.81945076131892
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.5614754098360656,
+          "top_2_share": 0.8565573770491803,
+          "effective_hhi": 2.436804191224623,
+          "effective_entropy": 3.2529706299203087,
+          "equal_leader": {
+            "n": 13,
+            "leaders": 13,
+            "mean_pct": 11.640948337388483,
+            "ci95": [
+              -37.358907796540194,
+              60.64080447131717
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 105,
+            "leaders": 11,
+            "mean_pct": 7.479518095238096,
+            "ci95": [
+              -17.661627981306257,
+              32.62066417178245
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 9,
+          "negative_leaders": 4,
+          "leader_sign_test_p": 0.266845703125
+        },
+        "observation_lag": {
+          "median_seconds": 1360.5,
+          "maximum_seconds": 3587
+        },
+        "selection_funnel": {
+          "mean_daily_eligible_wallets": 802.0333333333333,
+          "distinct_selected_leaders": 17,
+          "selected_leader_days": 300,
+          "selection_window_activity": {
+            "mean_resolved_positions": 2530.2633333333333,
+            "median_resolved_positions": 800.5,
+            "mean_prior_14d_buys": 237.31666666666666,
+            "median_prior_14d_buys": 13.5,
+            "mean_trailing_lookback_buys": 326.46666666666664,
+            "median_trailing_lookback_buys": 21.0
+          },
+          "forward_activity_survival": {
+            "pct_selected_leaders_with_any_forward_buy": 76.47058823529412,
+            "pct_selected_leader_days_with_buy": 52.333333333333336,
+            "pct_selected_leaders_with_accepted_follow": 76.47058823529412,
+            "mean_forward_candidate_buys_per_selected_leader": 419.2352941176471,
+            "median_forward_candidate_buys_per_selected_leader": 7
+          },
+          "left_truncated_lookback_days_in_arm": 0,
+          "selected_slots_with_left_truncated_14d_buy_history": 140,
+          "selected_slots_with_left_truncated_buy_lookback": 300,
+          "buy_counts_use_captured_tape_only": true,
+          "score_count_definition": "Rows with an observed value for the chosen metric; missing economic fields are not zero.",
+          "accepted_is_public_quote_stub_not_proven_executable": true
+        },
+        "parent_evidence_sha256": "43636c40455b9ff19791767ee2177a2596da46cca00750d79c2f57cbf8eb6bd3",
+        "policy_coverage_complete": true
+      },
+      {
+        "label": "cumulative_60d",
+        "start": 1779494400,
+        "end": 1784678399,
+        "calendar_days": 60,
+        "cap_mode": "carried_from_arm_start",
+        "parent_case_id": "cc47e6e3564eb4d674c81976",
+        "candidate_count": 14400,
+        "first_exit": {
+          "fill_out_of_bounds": 6806,
+          "accepted": 1476,
+          "no_quote_in_archived_or_captured_search": 418,
+          "cap_suppressed": 576,
+          "settlement_proximity": 5086,
+          "no_quote_before_common_settlement": 30,
+          "missing_common_condition_status_1": 8
+        },
+        "raw_accepted": 1476,
+        "price_sources": {
+          "history": 1470,
+          "trades": 6
+        },
+        "full_support": {
+          "n": 1470,
+          "leaders": 15,
+          "mean_pct": 20.526161700680273,
+          "ci95": [
+            10.552541090783548,
+            30.499782310576997
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.4605442176870748,
+          "top_2_share": 0.9040816326530612,
+          "effective_hhi": 2.431436177753974,
+          "effective_entropy": 3.048321073949509,
+          "equal_leader": {
+            "n": 15,
+            "leaders": 15,
+            "mean_pct": 11.810745266661652,
+            "ci95": [
+              -30.045709893199668,
+              53.66720042652297
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 141,
+            "leaders": 13,
+            "mean_pct": 8.881339716312057,
+            "ci95": [
+              -10.598122443753878,
+              28.36080187637799
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 11,
+          "negative_leaders": 4,
+          "leader_sign_test_p": 0.11846923828124999
+        },
+        "interior": {
+          "n": 1451,
+          "leaders": 14,
+          "mean_pct": 22.104381598897312,
+          "ci95": [
+            10.187621263946014,
+            34.02114193384861
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.4569262577532736,
+          "top_2_share": 0.9062715368711234,
+          "effective_hhi": 2.4204602022222605,
+          "effective_entropy": 3.011963103583655,
+          "equal_leader": {
+            "n": 14,
+            "leaders": 14,
+            "mean_pct": 24.363517958633164,
+            "ci95": [
+              -16.738702426400113,
+              65.46573834366644
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 136,
+            "leaders": 12,
+            "mean_pct": 12.884330147058824,
+            "ci95": [
+              -9.75275457986256,
+              35.521414873980206
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 12,
+          "negative_leaders": 2,
+          "leader_sign_test_p": 0.012939453125
+        },
+        "all_recorded_sources": {
+          "n": 1476,
+          "leaders": 15,
+          "mean_pct": 20.515359959349595,
+          "ci95": [
+            10.682126998387801,
+            30.34859292031139
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.462059620596206,
+          "top_2_share": 0.9037940379403795,
+          "effective_hhi": 2.432554109460558,
+          "effective_entropy": 3.050440906187093,
+          "equal_leader": {
+            "n": 15,
+            "leaders": 15,
+            "mean_pct": 11.951436123388795,
+            "ci95": [
+              -29.909026372118745,
+              53.811898618896336
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 142,
+            "leaders": 13,
+            "mean_pct": 9.443211267605633,
+            "ci95": [
+              -10.307329849531587,
+              29.193752384742854
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 11,
+          "negative_leaders": 4,
+          "leader_sign_test_p": 0.11846923828124999
+        },
+        "observation_lag": {
+          "median_seconds": 1472.5,
+          "maximum_seconds": 3597
+        },
+        "selection_funnel": {
+          "mean_daily_eligible_wallets": 789.7166666666667,
+          "distinct_selected_leaders": 22,
+          "selected_leader_days": 600,
+          "selection_window_activity": {
+            "mean_resolved_positions": 2534.7183333333332,
+            "median_resolved_positions": 718.0,
+            "mean_prior_14d_buys": 294.9433333333333,
+            "median_prior_14d_buys": 17.0,
+            "mean_trailing_lookback_buys": 707.77,
+            "median_trailing_lookback_buys": 31.0
+          },
+          "forward_activity_survival": {
+            "pct_selected_leaders_with_any_forward_buy": 72.72727272727273,
+            "pct_selected_leader_days_with_buy": 50.0,
+            "pct_selected_leaders_with_accepted_follow": 68.18181818181819,
+            "mean_forward_candidate_buys_per_selected_leader": 654.5454545454545,
+            "median_forward_candidate_buys_per_selected_leader": 6.0
+          },
+          "left_truncated_lookback_days_in_arm": 0,
+          "selected_slots_with_left_truncated_14d_buy_history": 140,
+          "selected_slots_with_left_truncated_buy_lookback": 600,
+          "buy_counts_use_captured_tape_only": true,
+          "score_count_definition": "Rows with an observed value for the chosen metric; missing economic fields are not zero.",
+          "accepted_is_public_quote_stub_not_proven_executable": true
+        },
+        "parent_evidence_sha256": "43636c40455b9ff19791767ee2177a2596da46cca00750d79c2f57cbf8eb6bd3",
+        "policy_coverage_complete": true
+      },
+      {
+        "label": "cumulative_90d",
+        "start": 1779494400,
+        "end": 1787270399,
+        "calendar_days": 90,
+        "cap_mode": "carried_from_arm_start",
+        "parent_case_id": "cc47e6e3564eb4d674c81976",
+        "candidate_count": 19468,
+        "first_exit": {
+          "fill_out_of_bounds": 9120,
+          "accepted": 1929,
+          "no_quote_in_archived_or_captured_search": 680,
+          "cap_suppressed": 685,
+          "settlement_proximity": 6998,
+          "no_quote_before_common_settlement": 45,
+          "missing_common_condition_status_1": 11
+        },
+        "raw_accepted": 1929,
+        "price_sources": {
+          "history": 1923,
+          "trades": 6
+        },
+        "full_support": {
+          "n": 1923,
+          "leaders": 15,
+          "mean_pct": 18.318854290171604,
+          "ci95": [
+            12.689799239741923,
+            23.947909340601285
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.5699427977119085,
+          "top_2_share": 0.9209568382735309,
+          "effective_hhi": 2.2239155497260343,
+          "effective_entropy": 2.8016591420297687,
+          "equal_leader": {
+            "n": 15,
+            "leaders": 15,
+            "mean_pct": 11.052429637109128,
+            "ci95": [
+              -30.76577876726472,
+              52.87063804148298
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 152,
+            "leaders": 13,
+            "mean_pct": 8.72905394736842,
+            "ci95": [
+              -9.30901317228708,
+              26.767121067023922
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 11,
+          "negative_leaders": 4,
+          "leader_sign_test_p": 0.11846923828124999
+        },
+        "interior": {
+          "n": 1891,
+          "leaders": 14,
+          "mean_pct": 20.3210771020624,
+          "ci95": [
+            12.970800263073144,
+            27.671353941051656
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.5668958223162348,
+          "top_2_share": 0.9238498149127445,
+          "effective_hhi": 2.2204469232808814,
+          "effective_entropy": 2.7684343416957216,
+          "equal_leader": {
+            "n": 14,
+            "leaders": 14,
+            "mean_pct": 25.044040634969992,
+            "ci95": [
+              -16.242594000690456,
+              66.33067527063044
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 144,
+            "leaders": 12,
+            "mean_pct": 14.769556944444446,
+            "ci95": [
+              -8.295850158240889,
+              37.83496404712978
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 12,
+          "negative_leaders": 2,
+          "leader_sign_test_p": 0.012939453125
+        },
+        "all_recorded_sources": {
+          "n": 1929,
+          "leaders": 15,
+          "mean_pct": 18.317454847071023,
+          "ci95": [
+            12.774734038769214,
+            23.86017565537283
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.5707620528771384,
+          "top_2_share": 0.9206842923794712,
+          "effective_hhi": 2.2230207059461713,
+          "effective_entropy": 2.802368220944821,
+          "equal_leader": {
+            "n": 15,
+            "leaders": 15,
+            "mean_pct": 11.168469758174181,
+            "ci95": [
+              -30.65282483472005,
+              52.989764351068416
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 153,
+            "leaders": 13,
+            "mean_pct": 9.251524836601307,
+            "ci95": [
+              -9.024517833972995,
+              27.52756750717561
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 11,
+          "negative_leaders": 4,
+          "leader_sign_test_p": 0.11846923828124999
+        },
+        "observation_lag": {
+          "median_seconds": 1559,
+          "maximum_seconds": 3738
+        },
+        "selection_funnel": {
+          "mean_daily_eligible_wallets": 765.2333333333333,
+          "distinct_selected_leaders": 29,
+          "selected_leader_days": 900,
+          "selection_window_activity": {
+            "mean_resolved_positions": 2513.418888888889,
+            "median_resolved_positions": 661.5,
+            "mean_prior_14d_buys": 288.7811111111111,
+            "median_prior_14d_buys": 10.0,
+            "mean_trailing_lookback_buys": 1047.0955555555556,
+            "median_trailing_lookback_buys": 67.5
+          },
+          "forward_activity_survival": {
+            "pct_selected_leaders_with_any_forward_buy": 65.51724137931035,
+            "pct_selected_leader_days_with_buy": 44.22222222222222,
+            "pct_selected_leaders_with_accepted_follow": 51.724137931034484,
+            "mean_forward_candidate_buys_per_selected_leader": 671.3103448275862,
+            "median_forward_candidate_buys_per_selected_leader": 4
+          },
+          "left_truncated_lookback_days_in_arm": 0,
+          "selected_slots_with_left_truncated_14d_buy_history": 140,
+          "selected_slots_with_left_truncated_buy_lookback": 900,
+          "buy_counts_use_captured_tape_only": true,
+          "score_count_definition": "Rows with an observed value for the chosen metric; missing economic fields are not zero.",
+          "accepted_is_public_quote_stub_not_proven_executable": true
+        },
+        "parent_evidence_sha256": "43636c40455b9ff19791767ee2177a2596da46cca00750d79c2f57cbf8eb6bd3",
+        "policy_coverage_complete": true
+      },
+      {
+        "label": "cumulative_120d",
+        "start": 1779494400,
+        "end": 1789862399,
+        "calendar_days": 120,
+        "cap_mode": "carried_from_arm_start",
+        "parent_case_id": "cc47e6e3564eb4d674c81976",
+        "candidate_count": 28491,
+        "first_exit": {
+          "fill_out_of_bounds": 12064,
+          "accepted": 2543,
+          "no_quote_in_archived_or_captured_search": 1182,
+          "cap_suppressed": 1123,
+          "settlement_proximity": 11445,
+          "no_quote_before_common_settlement": 79,
+          "missing_common_condition_status_1": 55
+        },
+        "raw_accepted": 2543,
+        "price_sources": {
+          "history": 2536,
+          "trades": 7
+        },
+        "full_support": {
+          "n": 2536,
+          "leaders": 17,
+          "mean_pct": 17.134623028391168,
+          "ci95": [
+            13.596885290981358,
+            20.672360765800978
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.6553627760252366,
+          "top_2_share": 0.9215299684542587,
+          "effective_hhi": 1.9935413596622011,
+          "effective_entropy": 2.6736859098305725,
+          "equal_leader": {
+            "n": 17,
+            "leaders": 17,
+            "mean_pct": 10.291988269637205,
+            "ci95": [
+              -25.791785750631075,
+              46.37576228990548
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 199,
+            "leaders": 15,
+            "mean_pct": 8.511981909547739,
+            "ci95": [
+              -7.021339356766381,
+              24.04530317586186
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 12,
+          "negative_leaders": 5,
+          "leader_sign_test_p": 0.143463134765625
+        },
+        "interior": {
+          "n": 2491,
+          "leaders": 16,
+          "mean_pct": 19.250663990365315,
+          "ci95": [
+            14.52363794814278,
+            23.97769003258785
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.6531513448414291,
+          "top_2_share": 0.9241268566840626,
+          "effective_hhi": 1.9949495160582502,
+          "effective_entropy": 2.6492598592903738,
+          "equal_leader": {
+            "n": 16,
+            "leaders": 16,
+            "mean_pct": 22.731929626315694,
+            "ci95": [
+              -12.482072599007513,
+              57.9459318516389
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 189,
+            "leaders": 14,
+            "mean_pct": 14.253356613756614,
+            "ci95": [
+              -4.055023238592005,
+              32.56173646610523
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 13,
+          "negative_leaders": 3,
+          "leader_sign_test_p": 0.021270751953125
+        },
+        "all_recorded_sources": {
+          "n": 2543,
+          "leaders": 17,
+          "mean_pct": 17.13001482500983,
+          "ci95": [
+            13.655474698277166,
+            20.604554951742497
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.6559182068423123,
+          "top_2_share": 0.9213527329925286,
+          "effective_hhi": 1.992152884591984,
+          "effective_entropy": 2.6730936195690775,
+          "equal_leader": {
+            "n": 17,
+            "leaders": 17,
+            "mean_pct": 10.360770884040939,
+            "ci95": [
+              -25.7271614675074,
+              46.44870323558928
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 200,
+            "leaders": 15,
+            "mean_pct": 8.9127575,
+            "ci95": [
+              -6.912449959935387,
+              24.737964959935386
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 12,
+          "negative_leaders": 5,
+          "leader_sign_test_p": 0.143463134765625
+        },
+        "observation_lag": {
+          "median_seconds": 1609.0,
+          "maximum_seconds": 3738
+        },
+        "selection_funnel": {
+          "mean_daily_eligible_wallets": 726.0166666666667,
+          "distinct_selected_leaders": 33,
+          "selected_leader_days": 1200,
+          "selection_window_activity": {
+            "mean_resolved_positions": 2528.515,
+            "median_resolved_positions": 711.0,
+            "mean_prior_14d_buys": 307.7891666666667,
+            "median_prior_14d_buys": 7.0,
+            "mean_trailing_lookback_buys": 1318.6708333333333,
+            "median_trailing_lookback_buys": 84.0
+          },
+          "forward_activity_survival": {
+            "pct_selected_leaders_with_any_forward_buy": 63.63636363636363,
+            "pct_selected_leader_days_with_buy": 43.166666666666664,
+            "pct_selected_leaders_with_accepted_follow": 51.515151515151516,
+            "mean_forward_candidate_buys_per_selected_leader": 863.3636363636364,
+            "median_forward_candidate_buys_per_selected_leader": 5
+          },
+          "left_truncated_lookback_days_in_arm": 0,
+          "selected_slots_with_left_truncated_14d_buy_history": 140,
+          "selected_slots_with_left_truncated_buy_lookback": 900,
+          "buy_counts_use_captured_tape_only": true,
+          "score_count_definition": "Rows with an observed value for the chosen metric; missing economic fields are not zero.",
+          "accepted_is_public_quote_stub_not_proven_executable": true
+        },
+        "parent_evidence_sha256": "43636c40455b9ff19791767ee2177a2596da46cca00750d79c2f57cbf8eb6bd3",
+        "policy_coverage_complete": true
+      },
+      {
+        "label": "cumulative_150d",
+        "start": 1779494400,
+        "end": 1792454399,
+        "calendar_days": 150,
+        "cap_mode": "carried_from_arm_start",
+        "parent_case_id": "cc47e6e3564eb4d674c81976",
+        "candidate_count": 36753,
+        "first_exit": {
+          "fill_out_of_bounds": 14884,
+          "accepted": 3256,
+          "no_quote_in_archived_or_captured_search": 1633,
+          "cap_suppressed": 1565,
+          "settlement_proximity": 15211,
+          "no_quote_before_common_settlement": 96,
+          "missing_common_condition_status_1": 108
+        },
+        "raw_accepted": 3256,
+        "price_sources": {
+          "history": 3246,
+          "trades": 10
+        },
+        "full_support": {
+          "n": 3246,
+          "leaders": 19,
+          "mean_pct": 15.522860874922983,
+          "ci95": [
+            12.769029465163726,
+            18.27669228468224
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.7070240295748613,
+          "top_2_share": 0.9149722735674676,
+          "effective_hhi": 1.8357726053278705,
+          "effective_entropy": 2.576257949362288,
+          "equal_leader": {
+            "n": 19,
+            "leaders": 19,
+            "mean_pct": -4.008025237538663,
+            "ci95": [
+              -39.93834243747021,
+              31.922291962392887
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 276,
+            "leaders": 17,
+            "mean_pct": 4.172857971014492,
+            "ci95": [
+              -8.449874697549985,
+              16.79559063957897
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 9,
+          "negative_leaders": 10,
+          "leader_sign_test_p": 1.0
+        },
+        "interior": {
+          "n": 3171,
+          "leaders": 18,
+          "mean_pct": 18.255189656259855,
+          "ci95": [
+            14.92484247976167,
+            21.58553683275804
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.706717123935667,
+          "top_2_share": 0.9195837275307475,
+          "effective_hhi": 1.8307724072159288,
+          "effective_entropy": 2.5349764894587716,
+          "equal_leader": {
+            "n": 18,
+            "leaders": 18,
+            "mean_pct": 7.619023767601735,
+            "ci95": [
+              -29.04558154664652,
+              44.283629081849995
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 255,
+            "leaders": 16,
+            "mean_pct": 12.751799215686274,
+            "ci95": [
+              -3.0560964207653267,
+              28.559694852137874
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 12,
+          "negative_leaders": 6,
+          "leader_sign_test_p": 0.237884521484375
+        },
+        "all_recorded_sources": {
+          "n": 3256,
+          "leaders": 19,
+          "mean_pct": 15.47799087837838,
+          "ci95": [
+            12.807128023846932,
+            18.148853732909828
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.7076167076167076,
+          "top_2_share": 0.9149262899262899,
+          "effective_hhi": 1.833809016743364,
+          "effective_entropy": 2.573949428790412,
+          "equal_leader": {
+            "n": 19,
+            "leaders": 19,
+            "mean_pct": -3.975913589901541,
+            "ci95": [
+              -39.909957683068185,
+              31.9581305032651
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 277,
+            "leaders": 17,
+            "mean_pct": 4.477891335740072,
+            "ci95": [
+              -8.393320361829701,
+              17.349103033309845
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 9,
+          "negative_leaders": 10,
+          "leader_sign_test_p": 1.0
+        },
+        "observation_lag": {
+          "median_seconds": 1777.5,
+          "maximum_seconds": 5828
+        },
+        "selection_funnel": {
+          "mean_daily_eligible_wallets": 685.92,
+          "distinct_selected_leaders": 38,
+          "selected_leader_days": 1500,
+          "selection_window_activity": {
+            "mean_resolved_positions": 2611.6046666666666,
+            "median_resolved_positions": 855.0,
+            "mean_prior_14d_buys": 322.70866666666666,
+            "median_prior_14d_buys": 13.0,
+            "mean_trailing_lookback_buys": 1515.82,
+            "median_trailing_lookback_buys": 276.0
+          },
+          "forward_activity_survival": {
+            "pct_selected_leaders_with_any_forward_buy": 63.1578947368421,
+            "pct_selected_leader_days_with_buy": 43.93333333333333,
+            "pct_selected_leaders_with_accepted_follow": 50.0,
+            "mean_forward_candidate_buys_per_selected_leader": 967.1842105263158,
+            "median_forward_candidate_buys_per_selected_leader": 4.5
+          },
+          "left_truncated_lookback_days_in_arm": 0,
+          "selected_slots_with_left_truncated_14d_buy_history": 140,
+          "selected_slots_with_left_truncated_buy_lookback": 900,
+          "buy_counts_use_captured_tape_only": true,
+          "score_count_definition": "Rows with an observed value for the chosen metric; missing economic fields are not zero.",
+          "accepted_is_public_quote_stub_not_proven_executable": true
+        },
+        "parent_evidence_sha256": "43636c40455b9ff19791767ee2177a2596da46cca00750d79c2f57cbf8eb6bd3",
+        "policy_coverage_complete": true
+      }
+    ],
+    "prospective120": [
+      {
+        "label": "cumulative_30d",
+        "start": 1779494400,
+        "end": 1782086399,
+        "calendar_days": 30,
+        "cap_mode": "carried_from_arm_start",
+        "parent_case_id": "347cfdd9a08be2c153353feb",
+        "candidate_count": 7127,
+        "first_exit": {
+          "fill_out_of_bounds": 3620,
+          "accepted": 732,
+          "no_quote_in_archived_or_captured_search": 285,
+          "cap_suppressed": 397,
+          "settlement_proximity": 2065,
+          "no_quote_before_common_settlement": 25,
+          "missing_common_condition_status_1": 3
+        },
+        "raw_accepted": 732,
+        "price_sources": {
+          "history": 730,
+          "trades": 2
+        },
+        "full_support": {
+          "n": 730,
+          "leaders": 13,
+          "mean_pct": 17.438782602739725,
+          "ci95": [
+            12.063419913895203,
+            22.814145291584246
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.5616438356164384,
+          "top_2_share": 0.8575342465753425,
+          "effective_hhi": 2.4327556927122327,
+          "effective_entropy": 3.2405255835294224,
+          "equal_leader": {
+            "n": 13,
+            "leaders": 13,
+            "mean_pct": 10.709879148723903,
+            "ci95": [
+              -38.39278174319,
+              59.81254004063781
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 104,
+            "leaders": 11,
+            "mean_pct": 6.69886826923077,
+            "ci95": [
+              -18.46959329121092,
+              31.867329829672464
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 8,
+          "negative_leaders": 5,
+          "leader_sign_test_p": 0.5810546875
+        },
+        "interior": {
+          "n": 720,
+          "leaders": 12,
+          "mean_pct": 19.069876805555555,
+          "ci95": [
+            13.632458525572758,
+            24.507295085538352
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.5583333333333333,
+          "top_2_share": 0.8583333333333334,
+          "effective_hhi": 2.4390243902439024,
+          "effective_entropy": 3.216534939184172,
+          "equal_leader": {
+            "n": 12,
+            "leaders": 12,
+            "mean_pct": 21.60448315495933,
+            "ci95": [
+              -27.279199352000898,
+              70.48816566191955
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 102,
+            "leaders": 10,
+            "mean_pct": 8.79100294117647,
+            "ci95": [
+              -18.152512400629128,
+              35.73451828298207
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 9,
+          "negative_leaders": 3,
+          "leader_sign_test_p": 0.14599609375
+        },
+        "all_recorded_sources": {
+          "n": 732,
+          "leaders": 13,
+          "mean_pct": 17.51226557377049,
+          "ci95": [
+            12.205080386222066,
+            22.81945076131892
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.5614754098360656,
+          "top_2_share": 0.8565573770491803,
+          "effective_hhi": 2.436804191224623,
+          "effective_entropy": 3.2529706299203087,
+          "equal_leader": {
+            "n": 13,
+            "leaders": 13,
+            "mean_pct": 11.640948337388483,
+            "ci95": [
+              -37.358907796540194,
+              60.64080447131717
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 105,
+            "leaders": 11,
+            "mean_pct": 7.479518095238096,
+            "ci95": [
+              -17.661627981306257,
+              32.62066417178245
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 9,
+          "negative_leaders": 4,
+          "leader_sign_test_p": 0.266845703125
+        },
+        "observation_lag": {
+          "median_seconds": 1360.5,
+          "maximum_seconds": 3587
+        },
+        "selection_funnel": {
+          "mean_daily_eligible_wallets": 802.0333333333333,
+          "distinct_selected_leaders": 17,
+          "selected_leader_days": 300,
+          "selection_window_activity": {
+            "mean_resolved_positions": 2530.2633333333333,
+            "median_resolved_positions": 800.5,
+            "mean_prior_14d_buys": 237.31666666666666,
+            "median_prior_14d_buys": 13.5,
+            "mean_trailing_lookback_buys": 326.46666666666664,
+            "median_trailing_lookback_buys": 21.0
+          },
+          "forward_activity_survival": {
+            "pct_selected_leaders_with_any_forward_buy": 76.47058823529412,
+            "pct_selected_leader_days_with_buy": 52.333333333333336,
+            "pct_selected_leaders_with_accepted_follow": 76.47058823529412,
+            "mean_forward_candidate_buys_per_selected_leader": 419.2352941176471,
+            "median_forward_candidate_buys_per_selected_leader": 7
+          },
+          "left_truncated_lookback_days_in_arm": 0,
+          "selected_slots_with_left_truncated_14d_buy_history": 140,
+          "selected_slots_with_left_truncated_buy_lookback": 300,
+          "buy_counts_use_captured_tape_only": true,
+          "score_count_definition": "Rows with an observed value for the chosen metric; missing economic fields are not zero.",
+          "accepted_is_public_quote_stub_not_proven_executable": true
+        },
+        "parent_evidence_sha256": "7d9815ea75c22112acc797abaa324f68d62a4e9960858e942edb9c54bffdc11d",
+        "policy_coverage_complete": true
+      },
+      {
+        "label": "cumulative_60d",
+        "start": 1779494400,
+        "end": 1784678399,
+        "calendar_days": 60,
+        "cap_mode": "carried_from_arm_start",
+        "parent_case_id": "347cfdd9a08be2c153353feb",
+        "candidate_count": 14400,
+        "first_exit": {
+          "fill_out_of_bounds": 6806,
+          "accepted": 1476,
+          "no_quote_in_archived_or_captured_search": 418,
+          "cap_suppressed": 576,
+          "settlement_proximity": 5086,
+          "no_quote_before_common_settlement": 30,
+          "missing_common_condition_status_1": 8
+        },
+        "raw_accepted": 1476,
+        "price_sources": {
+          "history": 1470,
+          "trades": 6
+        },
+        "full_support": {
+          "n": 1470,
+          "leaders": 15,
+          "mean_pct": 20.526161700680273,
+          "ci95": [
+            10.552541090783548,
+            30.499782310576997
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.4605442176870748,
+          "top_2_share": 0.9040816326530612,
+          "effective_hhi": 2.431436177753974,
+          "effective_entropy": 3.048321073949509,
+          "equal_leader": {
+            "n": 15,
+            "leaders": 15,
+            "mean_pct": 11.810745266661652,
+            "ci95": [
+              -30.045709893199668,
+              53.66720042652297
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 141,
+            "leaders": 13,
+            "mean_pct": 8.881339716312057,
+            "ci95": [
+              -10.598122443753878,
+              28.36080187637799
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 11,
+          "negative_leaders": 4,
+          "leader_sign_test_p": 0.11846923828124999
+        },
+        "interior": {
+          "n": 1451,
+          "leaders": 14,
+          "mean_pct": 22.104381598897312,
+          "ci95": [
+            10.187621263946014,
+            34.02114193384861
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.4569262577532736,
+          "top_2_share": 0.9062715368711234,
+          "effective_hhi": 2.4204602022222605,
+          "effective_entropy": 3.011963103583655,
+          "equal_leader": {
+            "n": 14,
+            "leaders": 14,
+            "mean_pct": 24.363517958633164,
+            "ci95": [
+              -16.738702426400113,
+              65.46573834366644
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 136,
+            "leaders": 12,
+            "mean_pct": 12.884330147058824,
+            "ci95": [
+              -9.75275457986256,
+              35.521414873980206
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 12,
+          "negative_leaders": 2,
+          "leader_sign_test_p": 0.012939453125
+        },
+        "all_recorded_sources": {
+          "n": 1476,
+          "leaders": 15,
+          "mean_pct": 20.515359959349595,
+          "ci95": [
+            10.682126998387801,
+            30.34859292031139
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.462059620596206,
+          "top_2_share": 0.9037940379403795,
+          "effective_hhi": 2.432554109460558,
+          "effective_entropy": 3.050440906187093,
+          "equal_leader": {
+            "n": 15,
+            "leaders": 15,
+            "mean_pct": 11.951436123388795,
+            "ci95": [
+              -29.909026372118745,
+              53.811898618896336
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 142,
+            "leaders": 13,
+            "mean_pct": 9.443211267605633,
+            "ci95": [
+              -10.307329849531587,
+              29.193752384742854
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 11,
+          "negative_leaders": 4,
+          "leader_sign_test_p": 0.11846923828124999
+        },
+        "observation_lag": {
+          "median_seconds": 1472.5,
+          "maximum_seconds": 3597
+        },
+        "selection_funnel": {
+          "mean_daily_eligible_wallets": 789.7166666666667,
+          "distinct_selected_leaders": 22,
+          "selected_leader_days": 600,
+          "selection_window_activity": {
+            "mean_resolved_positions": 2534.7183333333332,
+            "median_resolved_positions": 718.0,
+            "mean_prior_14d_buys": 294.9433333333333,
+            "median_prior_14d_buys": 17.0,
+            "mean_trailing_lookback_buys": 707.77,
+            "median_trailing_lookback_buys": 31.0
+          },
+          "forward_activity_survival": {
+            "pct_selected_leaders_with_any_forward_buy": 72.72727272727273,
+            "pct_selected_leader_days_with_buy": 50.0,
+            "pct_selected_leaders_with_accepted_follow": 68.18181818181819,
+            "mean_forward_candidate_buys_per_selected_leader": 654.5454545454545,
+            "median_forward_candidate_buys_per_selected_leader": 6.0
+          },
+          "left_truncated_lookback_days_in_arm": 0,
+          "selected_slots_with_left_truncated_14d_buy_history": 140,
+          "selected_slots_with_left_truncated_buy_lookback": 600,
+          "buy_counts_use_captured_tape_only": true,
+          "score_count_definition": "Rows with an observed value for the chosen metric; missing economic fields are not zero.",
+          "accepted_is_public_quote_stub_not_proven_executable": true
+        },
+        "parent_evidence_sha256": "7d9815ea75c22112acc797abaa324f68d62a4e9960858e942edb9c54bffdc11d",
+        "policy_coverage_complete": true
+      },
+      {
+        "label": "cumulative_90d",
+        "start": 1779494400,
+        "end": 1787270399,
+        "calendar_days": 90,
+        "cap_mode": "carried_from_arm_start",
+        "parent_case_id": "347cfdd9a08be2c153353feb",
+        "candidate_count": 19468,
+        "first_exit": {
+          "fill_out_of_bounds": 9120,
+          "accepted": 1929,
+          "no_quote_in_archived_or_captured_search": 680,
+          "cap_suppressed": 685,
+          "settlement_proximity": 6998,
+          "no_quote_before_common_settlement": 45,
+          "missing_common_condition_status_1": 11
+        },
+        "raw_accepted": 1929,
+        "price_sources": {
+          "history": 1923,
+          "trades": 6
+        },
+        "full_support": {
+          "n": 1923,
+          "leaders": 15,
+          "mean_pct": 18.318854290171604,
+          "ci95": [
+            12.689799239741923,
+            23.947909340601285
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.5699427977119085,
+          "top_2_share": 0.9209568382735309,
+          "effective_hhi": 2.2239155497260343,
+          "effective_entropy": 2.8016591420297687,
+          "equal_leader": {
+            "n": 15,
+            "leaders": 15,
+            "mean_pct": 11.052429637109128,
+            "ci95": [
+              -30.76577876726472,
+              52.87063804148298
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 152,
+            "leaders": 13,
+            "mean_pct": 8.72905394736842,
+            "ci95": [
+              -9.30901317228708,
+              26.767121067023922
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 11,
+          "negative_leaders": 4,
+          "leader_sign_test_p": 0.11846923828124999
+        },
+        "interior": {
+          "n": 1891,
+          "leaders": 14,
+          "mean_pct": 20.3210771020624,
+          "ci95": [
+            12.970800263073144,
+            27.671353941051656
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.5668958223162348,
+          "top_2_share": 0.9238498149127445,
+          "effective_hhi": 2.2204469232808814,
+          "effective_entropy": 2.7684343416957216,
+          "equal_leader": {
+            "n": 14,
+            "leaders": 14,
+            "mean_pct": 25.044040634969992,
+            "ci95": [
+              -16.242594000690456,
+              66.33067527063044
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 144,
+            "leaders": 12,
+            "mean_pct": 14.769556944444446,
+            "ci95": [
+              -8.295850158240889,
+              37.83496404712978
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 12,
+          "negative_leaders": 2,
+          "leader_sign_test_p": 0.012939453125
+        },
+        "all_recorded_sources": {
+          "n": 1929,
+          "leaders": 15,
+          "mean_pct": 18.317454847071023,
+          "ci95": [
+            12.774734038769214,
+            23.86017565537283
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.5707620528771384,
+          "top_2_share": 0.9206842923794712,
+          "effective_hhi": 2.2230207059461713,
+          "effective_entropy": 2.802368220944821,
+          "equal_leader": {
+            "n": 15,
+            "leaders": 15,
+            "mean_pct": 11.168469758174181,
+            "ci95": [
+              -30.65282483472005,
+              52.989764351068416
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 153,
+            "leaders": 13,
+            "mean_pct": 9.251524836601307,
+            "ci95": [
+              -9.024517833972995,
+              27.52756750717561
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 11,
+          "negative_leaders": 4,
+          "leader_sign_test_p": 0.11846923828124999
+        },
+        "observation_lag": {
+          "median_seconds": 1559,
+          "maximum_seconds": 3738
+        },
+        "selection_funnel": {
+          "mean_daily_eligible_wallets": 765.2333333333333,
+          "distinct_selected_leaders": 29,
+          "selected_leader_days": 900,
+          "selection_window_activity": {
+            "mean_resolved_positions": 2513.418888888889,
+            "median_resolved_positions": 661.5,
+            "mean_prior_14d_buys": 288.7811111111111,
+            "median_prior_14d_buys": 10.0,
+            "mean_trailing_lookback_buys": 1047.0955555555556,
+            "median_trailing_lookback_buys": 67.5
+          },
+          "forward_activity_survival": {
+            "pct_selected_leaders_with_any_forward_buy": 65.51724137931035,
+            "pct_selected_leader_days_with_buy": 44.22222222222222,
+            "pct_selected_leaders_with_accepted_follow": 51.724137931034484,
+            "mean_forward_candidate_buys_per_selected_leader": 671.3103448275862,
+            "median_forward_candidate_buys_per_selected_leader": 4
+          },
+          "left_truncated_lookback_days_in_arm": 0,
+          "selected_slots_with_left_truncated_14d_buy_history": 140,
+          "selected_slots_with_left_truncated_buy_lookback": 900,
+          "buy_counts_use_captured_tape_only": true,
+          "score_count_definition": "Rows with an observed value for the chosen metric; missing economic fields are not zero.",
+          "accepted_is_public_quote_stub_not_proven_executable": true
+        },
+        "parent_evidence_sha256": "7d9815ea75c22112acc797abaa324f68d62a4e9960858e942edb9c54bffdc11d",
+        "policy_coverage_complete": true
+      },
+      {
+        "label": "cumulative_120d",
+        "start": 1779494400,
+        "end": 1789862399,
+        "calendar_days": 120,
+        "cap_mode": "carried_from_arm_start",
+        "parent_case_id": "347cfdd9a08be2c153353feb",
+        "candidate_count": 28491,
+        "first_exit": {
+          "fill_out_of_bounds": 12064,
+          "accepted": 2543,
+          "no_quote_in_archived_or_captured_search": 1182,
+          "cap_suppressed": 1123,
+          "settlement_proximity": 11445,
+          "no_quote_before_common_settlement": 79,
+          "missing_common_condition_status_1": 55
+        },
+        "raw_accepted": 2543,
+        "price_sources": {
+          "history": 2536,
+          "trades": 7
+        },
+        "full_support": {
+          "n": 2536,
+          "leaders": 17,
+          "mean_pct": 17.134623028391168,
+          "ci95": [
+            13.596885290981358,
+            20.672360765800978
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.6553627760252366,
+          "top_2_share": 0.9215299684542587,
+          "effective_hhi": 1.9935413596622011,
+          "effective_entropy": 2.6736859098305725,
+          "equal_leader": {
+            "n": 17,
+            "leaders": 17,
+            "mean_pct": 10.291988269637205,
+            "ci95": [
+              -25.791785750631075,
+              46.37576228990548
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 199,
+            "leaders": 15,
+            "mean_pct": 8.511981909547739,
+            "ci95": [
+              -7.021339356766381,
+              24.04530317586186
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 12,
+          "negative_leaders": 5,
+          "leader_sign_test_p": 0.143463134765625
+        },
+        "interior": {
+          "n": 2491,
+          "leaders": 16,
+          "mean_pct": 19.250663990365315,
+          "ci95": [
+            14.52363794814278,
+            23.97769003258785
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.6531513448414291,
+          "top_2_share": 0.9241268566840626,
+          "effective_hhi": 1.9949495160582502,
+          "effective_entropy": 2.6492598592903738,
+          "equal_leader": {
+            "n": 16,
+            "leaders": 16,
+            "mean_pct": 22.731929626315694,
+            "ci95": [
+              -12.482072599007513,
+              57.9459318516389
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 189,
+            "leaders": 14,
+            "mean_pct": 14.253356613756614,
+            "ci95": [
+              -4.055023238592005,
+              32.56173646610523
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 13,
+          "negative_leaders": 3,
+          "leader_sign_test_p": 0.021270751953125
+        },
+        "all_recorded_sources": {
+          "n": 2543,
+          "leaders": 17,
+          "mean_pct": 17.13001482500983,
+          "ci95": [
+            13.655474698277166,
+            20.604554951742497
+          ],
+          "interval_status": "nominal_independent_leader_working_interval",
+          "top_1_share": 0.6559182068423123,
+          "top_2_share": 0.9213527329925286,
+          "effective_hhi": 1.992152884591984,
+          "effective_entropy": 2.6730936195690775,
+          "equal_leader": {
+            "n": 17,
+            "leaders": 17,
+            "mean_pct": 10.360770884040939,
+            "ci95": [
+              -25.7271614675074,
+              46.44870323558928
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "drop_top_two": {
+            "n": 200,
+            "leaders": 15,
+            "mean_pct": 8.9127575,
+            "ci95": [
+              -6.912449959935387,
+              24.737964959935386
+            ],
+            "interval_status": "nominal_independent_leader_working_interval"
+          },
+          "positive_leaders": 12,
+          "negative_leaders": 5,
+          "leader_sign_test_p": 0.143463134765625
+        },
+        "observation_lag": {
+          "median_seconds": 1609.0,
+          "maximum_seconds": 3738
+        },
+        "selection_funnel": {
+          "mean_daily_eligible_wallets": 726.0166666666667,
+          "distinct_selected_leaders": 33,
+          "selected_leader_days": 1200,
+          "selection_window_activity": {
+            "mean_resolved_positions": 2528.515,
+            "median_resolved_positions": 711.0,
+            "mean_prior_14d_buys": 307.7891666666667,
+            "median_prior_14d_buys": 7.0,
+            "mean_trailing_lookback_buys": 1318.6708333333333,
+            "median_trailing_lookback_buys": 84.0
+          },
+          "forward_activity_survival": {
+            "pct_selected_leaders_with_any_forward_buy": 63.63636363636363,
+            "pct_selected_leader_days_with_buy": 43.166666666666664,
+            "pct_selected_leaders_with_accepted_follow": 51.515151515151516,
+            "mean_forward_candidate_buys_per_selected_leader": 863.3636363636364,
+            "median_forward_candidate_buys_per_selected_leader": 5
+          },
+          "left_truncated_lookback_days_in_arm": 0,
+          "selected_slots_with_left_truncated_14d_buy_history": 140,
+          "selected_slots_with_left_truncated_buy_lookback": 900,
+          "buy_counts_use_captured_tape_only": true,
+          "score_count_definition": "Rows with an observed value for the chosen metric; missing economic fields are not zero.",
+          "accepted_is_public_quote_stub_not_proven_executable": true
+        },
+        "parent_evidence_sha256": "7d9815ea75c22112acc797abaa324f68d62a4e9960858e942edb9c54bffdc11d",
+        "policy_coverage_complete": true
+      }
+    ]
+  },
+  "producer_sha256": "c83cb2768ddddc8808407d8d7dda9a4b5241c2c79ca3f81c2211475ceb65df08",
+  "view_producer_sha256": "9eca6e321b6afb7008910e9812caa4d140b70d07a712ebcb8dc72c91177d6441"
+}

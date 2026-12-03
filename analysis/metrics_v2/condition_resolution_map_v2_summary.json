@@ -1,0 +1,63 @@
+{
+  "artifact": "analysis/data/condition_resolution_map_v2.json.gz",
+  "clock_sources": {
+    "None": 15290,
+    "gamma_closed_time": 23,
+    "polygon_condition_resolution": 978068
+  },
+  "clock_validation_statuses": {
+    "None": 912880,
+    "chain_only": 53,
+    "exact_match": 64477,
+    "mismatch": 1038,
+    "missing": 14933
+  },
+  "exclusion_reasons": {
+    "missing common condition-resolution timestamp": 14933,
+    "missing one-hot binary outcome vector": 2681,
+    "missing unambiguous outcome labels by index": 54
+  },
+  "label_validation_statuses": {
+    "None": 912880,
+    "exact_match": 40441,
+    "gamma_only": 25072,
+    "missing": 14965,
+    "normalized_match": 23
+  },
+  "outcome_sources": {
+    "None": 18448,
+    "gamma_outcome_prices": 23,
+    "polygon_condition_resolution": 974910
+  },
+  "polygon_rpc_calls": 921,
+  "question_id_matches": {
+    "None": 927893,
+    "True": 65488
+  },
+  "record_coverage": 1.0,
+  "records": 993381,
+  "requested_conditions": 993381,
+  "resolver_comparison_statuses": {
+    "None": 912880,
+    "direct_match": 23280,
+    "expected_neg_risk_role_difference": 15655,
+    "not_comparable": 41566
+  },
+  "source_inventory": [
+    {
+      "closed_positions_rows": 4793202,
+      "directory": "analysis/data/oos_trade_tape_v2/2026-05-23_to_2026-07-21/wallets",
+      "files_loaded": 1054,
+      "files_selected": 1054,
+      "invalid_condition_ids": 2922,
+      "trades_rows": 8418384,
+      "unique_conditions": 919490
+    }
+  ],
+  "state_db": "analysis/data/condition_resolution_map_v2.sqlite",
+  "updated_at": "2026-07-23T10:38:06+00:00",
+  "usable_conditions": 974842,
+  "usable_coverage": 0.981337,
+  "with_gamma_market": 65536,
+  "with_polygon_resolution": 65568
+}
