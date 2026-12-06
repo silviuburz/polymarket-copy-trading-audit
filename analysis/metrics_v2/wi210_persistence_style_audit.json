@@ -1,0 +1,139 @@
+{
+  "condition_records": 929306,
+  "condition_resolution_source": "analysis/data/condition_resolution_map_v2.sqlite",
+  "generated_at": "2026-07-13T01:11:37+00:00",
+  "metric_definitions": {
+    "clock": "condition-level resolution timestamp; wallet timestamp ignored",
+    "midrange": "raw Brier restricted to avgPrice in [0.15,0.85]",
+    "outcome": "condition-side terminal outcome from the common map",
+    "price_time_residual": "position Brier minus pool mean in calendar-month x 0.05 avgPrice bin",
+    "raw": "mean (avgPrice-outcome)^2"
+  },
+  "min_positions_per_half": 20,
+  "n_bootstrap": 5000,
+  "pools": [
+    {
+      "elapsed_seconds": 187.412,
+      "metrics": {
+        "midrange": {
+          "split_half_spearman": {
+            "bootstrap_ci95": [
+              0.137962,
+              0.407231
+            ],
+            "bootstrap_n": 5000,
+            "n": 224,
+            "rho": 0.278263
+          },
+          "top_decile_test": {
+            "difference_top_minus_remaining": -0.016067,
+            "n": 224,
+            "n_top_decile": 23,
+            "remaining_second_half_mean": 0.196784,
+            "top_decile_second_half_mean": 0.180717
+          }
+        },
+        "price_time_residual": {
+          "split_half_spearman": {
+            "bootstrap_ci95": [
+              0.163958,
+              0.405479
+            ],
+            "bootstrap_n": 5000,
+            "n": 262,
+            "rho": 0.28781
+          },
+          "top_decile_test": {
+            "difference_top_minus_remaining": -0.016331,
+            "n": 262,
+            "n_top_decile": 27,
+            "remaining_second_half_mean": 0.014992,
+            "top_decile_second_half_mean": -0.00134
+          }
+        },
+        "raw": {
+          "split_half_spearman": {
+            "bootstrap_ci95": [
+              0.545552,
+              0.716113
+            ],
+            "bootstrap_n": 5000,
+            "n": 262,
+            "rho": 0.637647
+          },
+          "top_decile_test": {
+            "difference_top_minus_remaining": -0.06292,
+            "n": 262,
+            "n_top_decile": 27,
+            "remaining_second_half_mean": 0.121668,
+            "top_decile_second_half_mean": 0.058748
+          }
+        }
+      },
+      "n_price_time_strata": 1342,
+      "pool": "leaderboard",
+      "positions_missing_mapped_clock_or_outcome": 32000,
+      "positions_seen": 2864804,
+      "resolved_positions": 2832804,
+      "wallets_seen": 1054
+    },
+    {
+      "elapsed_seconds": 64.837,
+      "metrics": {
+        "midrange": {
+          "split_half_spearman": {
+            "bootstrap_ci95": [
+              -0.30086,
+              0.80814
+            ],
+            "bootstrap_n": 5000,
+            "n": 13,
+            "rho": 0.39011
+          },
+          "top_decile_test": {
+            "n": 13,
+            "n_top_decile": 0
+          }
+        },
+        "price_time_residual": {
+          "split_half_spearman": {
+            "bootstrap_ci95": [
+              -0.133929,
+              0.676786
+            ],
+            "bootstrap_n": 5000,
+            "n": 19,
+            "rho": 0.340351
+          },
+          "top_decile_test": {
+            "n": 19,
+            "n_top_decile": 0
+          }
+        },
+        "raw": {
+          "split_half_spearman": {
+            "bootstrap_ci95": [
+              0.442478,
+              0.930851
+            ],
+            "bootstrap_n": 5000,
+            "n": 19,
+            "rho": 0.775439
+          },
+          "top_decile_test": {
+            "n": 19,
+            "n_top_decile": 0
+          }
+        }
+      },
+      "n_price_time_strata": 508,
+      "pool": "random",
+      "positions_missing_mapped_clock_or_outcome": 11613,
+      "positions_seen": 1762991,
+      "resolved_positions": 1751378,
+      "wallets_seen": 1350
+    }
+  ],
+  "split_date": "2025-07-01",
+  "split_ts": 1751328000
+}

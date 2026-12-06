@@ -1,0 +1,80 @@
+{
+ "prespecification_commit": "18755d8",
+ "section": "5.1",
+ "created_utc": "2026-12-03T04:19:49.213657+00:00",
+ "case_id": "e7ceeb0b120e081faa43be3a",
+ "first_exit": {
+  "fill_out_of_bounds": 6836,
+  "no_quote_in_archived_or_captured_search": 423,
+  "accepted": 1422,
+  "cap_suppressed": 388,
+  "settlement_proximity": 5009,
+  "no_quote_before_common_settlement": 30,
+  "missing_common_condition_status_1": 8
+ },
+ "daily_top_ten_jaccard": {
+  "days": 60,
+  "mean": 0.6451048951048951,
+  "minimum": 0.5384615384615384,
+  "days_identical": 0
+ },
+ "distinct_selected_wallets": {
+  "v1": 22,
+  "new": 20
+ },
+ "accepted_follows": {
+  "v1": 1470,
+  "new": 1417,
+  "both": 1391,
+  "v1_only": 79,
+  "new_only": 26
+ },
+ "stub": {
+  "n": 1417,
+  "leaders": 12,
+  "mean_pct": 20.747824982357095,
+  "ci95": [
+   10.125672946737991,
+   31.369977017976197
+  ],
+  "effective_hhi": 2.2678555494940524
+ },
+ "stub_equal_leader_pct": 13.747185101152205,
+ "floor": {
+  "n": 1417,
+  "leaders": 12,
+  "mean_pct": -1.0052848375960826,
+  "ci95": [
+   -3.579657431742511,
+   1.5690877565503458
+  ]
+ },
+ "floor_equal_leader_pct": 6.677429239477916,
+ "build": {
+  "prespecification_commit": "18755d8",
+  "section": "5.1",
+  "mode": "all_legs",
+  "created_utc": "2026-12-03T04:17:19.771609+00:00",
+  "wallet_sources": {
+   "v2_repull": 1052,
+   "no_v2_record": 2
+  },
+  "counts": {
+   "buys_used": 134016247,
+   "positions_status_3_or_outside_window": 1023857,
+   "scoring_rows": 4299229,
+   "positions_status_1_or_outside_window": 96991,
+   "buys_at_or_after_settlement": 263862,
+   "positions_status_0_or_outside_window": 48307,
+   "scoring_rows_first_entered_before_pull_window": 6113,
+   "scoring_rows_without_v2_position": 108
+  },
+  "pull_window_start": 1763942400,
+  "overlay": {
+   "v1_rows": 3,
+   "mapped": 1,
+   "unmatched": 2,
+   "path": "STRICT_CLOCK_RECONCILIATION_rebuild.json"
+  }
+ }
+}

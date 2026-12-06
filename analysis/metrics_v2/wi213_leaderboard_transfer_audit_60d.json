@@ -1,0 +1,438 @@
+{
+  "accounting": {
+    "rows": [
+      {
+        "accounting": {
+          "adding_transfers_improves_fit": false,
+          "closed_position_history_complete": true,
+          "closed_realized_pnl_usd": 703.66218,
+          "eligible_stable_and_complete": true,
+          "endpoint_snapshot_aligned": false,
+          "leaderboard_pnl_after": 43.610741,
+          "leaderboard_pnl_before": 43.610741,
+          "leaderboard_pnl_midpoint": 43.610741,
+          "leaderboard_snapshot_move_usd": 0.0,
+          "open_cash_pnl_usd": -610.049,
+          "position_account_pnl_usd": 93.61318,
+          "position_identity_matches": false,
+          "position_only_error_usd": -50.002439,
+          "position_plus_all_transfers_error_usd": -50.002439,
+          "position_plus_rebate_error_usd": -50.002439,
+          "public_generic_reward_usdc": 0.0,
+          "public_maker_rebate_usdc": 0.0,
+          "snapshot_stable": true,
+          "transfer_exclusion_evidence": false,
+          "transfer_history_complete_within_public_500_row_limit": true,
+          "usable_for_transfer_inclusion_test": false
+        },
+        "alias": "prospective-low-history-01",
+        "closed_collection": {
+          "complete_lifetime_range": true,
+          "direction_overlap_rows": 50,
+          "missing_middle_history": false,
+          "requests_made": 4
+        },
+        "finished_at": "2026-07-23T11:28:22+00:00",
+        "follow_count": 8,
+        "fresh_counts": {
+          "closed_positions": 138,
+          "generic_reward_events": 0,
+          "maker_rebate_events": 0,
+          "open_positions": 8
+        },
+        "n_closed_positions_at_oos_collection": 138,
+        "oos_artifact_complete": true,
+        "public_transfer_coverage": {
+          "generic_reward_condition_ids_nonempty": 0,
+          "generic_reward_saturated": false,
+          "maker_rebate_condition_ids_nonempty": 0,
+          "maker_rebate_saturated": false
+        },
+        "selection": "prospective followed leader with at most 500 closed positions at OOS collection",
+        "started_at": "2026-07-23T11:28:19+00:00"
+      },
+      {
+        "accounting": {
+          "adding_transfers_improves_fit": false,
+          "closed_position_history_complete": true,
+          "closed_realized_pnl_usd": 191452.380361,
+          "eligible_stable_and_complete": true,
+          "endpoint_snapshot_aligned": true,
+          "leaderboard_pnl_after": 191319.062023,
+          "leaderboard_pnl_before": 191319.062023,
+          "leaderboard_pnl_midpoint": 191319.062023,
+          "leaderboard_snapshot_move_usd": 0.0,
+          "open_cash_pnl_usd": -133.32,
+          "position_account_pnl_usd": 191319.060361,
+          "position_identity_matches": true,
+          "position_only_error_usd": 0.001662,
+          "position_plus_all_transfers_error_usd": -5122.832038,
+          "position_plus_rebate_error_usd": -1004.036038,
+          "public_generic_reward_usdc": 4118.796,
+          "public_maker_rebate_usdc": 1004.0377,
+          "snapshot_stable": true,
+          "transfer_exclusion_evidence": true,
+          "transfer_history_complete_within_public_500_row_limit": true,
+          "usable_for_transfer_inclusion_test": true
+        },
+        "alias": "prospective-low-history-02",
+        "closed_collection": {
+          "complete_lifetime_range": true,
+          "direction_overlap_rows": 50,
+          "missing_middle_history": false,
+          "requests_made": 3
+        },
+        "finished_at": "2026-07-23T11:28:24+00:00",
+        "follow_count": 6,
+        "fresh_counts": {
+          "closed_positions": 54,
+          "generic_reward_events": 3,
+          "maker_rebate_events": 24,
+          "open_positions": 1
+        },
+        "n_closed_positions_at_oos_collection": 54,
+        "oos_artifact_complete": true,
+        "public_transfer_coverage": {
+          "generic_reward_condition_ids_nonempty": 0,
+          "generic_reward_saturated": false,
+          "maker_rebate_condition_ids_nonempty": 0,
+          "maker_rebate_saturated": false
+        },
+        "selection": "prospective followed leader with at most 500 closed positions at OOS collection",
+        "started_at": "2026-07-23T11:28:22+00:00"
+      },
+      {
+        "accounting": {
+          "adding_transfers_improves_fit": false,
+          "closed_position_history_complete": true,
+          "closed_realized_pnl_usd": 161376.007893,
+          "eligible_stable_and_complete": true,
+          "endpoint_snapshot_aligned": false,
+          "leaderboard_pnl_after": 159942.698794,
+          "leaderboard_pnl_before": 159942.698794,
+          "leaderboard_pnl_midpoint": 159942.698794,
+          "leaderboard_snapshot_move_usd": 0.0,
+          "open_cash_pnl_usd": -1409.3534,
+          "position_account_pnl_usd": 159966.654493,
+          "position_identity_matches": false,
+          "position_only_error_usd": -23.955699,
+          "position_plus_all_transfers_error_usd": -1324.080499,
+          "position_plus_rebate_error_usd": -372.492999,
+          "public_generic_reward_usdc": 951.5875,
+          "public_maker_rebate_usdc": 348.5373,
+          "snapshot_stable": true,
+          "transfer_exclusion_evidence": false,
+          "transfer_history_complete_within_public_500_row_limit": true,
+          "usable_for_transfer_inclusion_test": false
+        },
+        "alias": "prospective-low-history-03",
+        "closed_collection": {
+          "complete_lifetime_range": true,
+          "direction_overlap_rows": 50,
+          "missing_middle_history": false,
+          "requests_made": 8
+        },
+        "finished_at": "2026-07-23T11:28:28+00:00",
+        "follow_count": 3,
+        "fresh_counts": {
+          "closed_positions": 322,
+          "generic_reward_events": 90,
+          "maker_rebate_events": 11,
+          "open_positions": 5
+        },
+        "n_closed_positions_at_oos_collection": 322,
+        "oos_artifact_complete": true,
+        "public_transfer_coverage": {
+          "generic_reward_condition_ids_nonempty": 0,
+          "generic_reward_saturated": false,
+          "maker_rebate_condition_ids_nonempty": 0,
+          "maker_rebate_saturated": false
+        },
+        "selection": "prospective followed leader with at most 500 closed positions at OOS collection",
+        "started_at": "2026-07-23T11:28:24+00:00"
+      },
+      {
+        "accounting": {
+          "adding_transfers_improves_fit": false,
+          "closed_position_history_complete": true,
+          "closed_realized_pnl_usd": 211568.55643,
+          "eligible_stable_and_complete": true,
+          "endpoint_snapshot_aligned": true,
+          "leaderboard_pnl_after": 211400.935033,
+          "leaderboard_pnl_before": 211400.935033,
+          "leaderboard_pnl_midpoint": 211400.935033,
+          "leaderboard_snapshot_move_usd": 0.0,
+          "open_cash_pnl_usd": -167.6227,
+          "position_account_pnl_usd": 211400.93373,
+          "position_identity_matches": true,
+          "position_only_error_usd": 0.001303,
+          "position_plus_all_transfers_error_usd": -332.526097,
+          "position_plus_rebate_error_usd": -328.774497,
+          "public_generic_reward_usdc": 3.7516,
+          "public_maker_rebate_usdc": 328.7758,
+          "snapshot_stable": true,
+          "transfer_exclusion_evidence": true,
+          "transfer_history_complete_within_public_500_row_limit": true,
+          "usable_for_transfer_inclusion_test": true
+        },
+        "alias": "prospective-low-history-04",
+        "closed_collection": {
+          "complete_lifetime_range": true,
+          "direction_overlap_rows": 50,
+          "missing_middle_history": false,
+          "requests_made": 3
+        },
+        "finished_at": "2026-07-23T11:28:30+00:00",
+        "follow_count": 3,
+        "fresh_counts": {
+          "closed_positions": 54,
+          "generic_reward_events": 3,
+          "maker_rebate_events": 9,
+          "open_positions": 1
+        },
+        "n_closed_positions_at_oos_collection": 54,
+        "oos_artifact_complete": true,
+        "public_transfer_coverage": {
+          "generic_reward_condition_ids_nonempty": 0,
+          "generic_reward_saturated": false,
+          "maker_rebate_condition_ids_nonempty": 0,
+          "maker_rebate_saturated": false
+        },
+        "selection": "prospective followed leader with at most 500 closed positions at OOS collection",
+        "started_at": "2026-07-23T11:28:28+00:00"
+      },
+      {
+        "accounting": {
+          "adding_transfers_improves_fit": false,
+          "closed_position_history_complete": true,
+          "closed_realized_pnl_usd": 153708.808585,
+          "eligible_stable_and_complete": true,
+          "endpoint_snapshot_aligned": false,
+          "leaderboard_pnl_after": 139707.192394,
+          "leaderboard_pnl_before": 139707.192394,
+          "leaderboard_pnl_midpoint": 139707.192394,
+          "leaderboard_snapshot_move_usd": 0.0,
+          "open_cash_pnl_usd": -10902.3223,
+          "position_account_pnl_usd": 142806.486285,
+          "position_identity_matches": false,
+          "position_only_error_usd": -3099.293891,
+          "position_plus_all_transfers_error_usd": -5244.368291,
+          "position_plus_rebate_error_usd": -3919.025691,
+          "public_generic_reward_usdc": 1325.3426,
+          "public_maker_rebate_usdc": 819.7318,
+          "snapshot_stable": true,
+          "transfer_exclusion_evidence": false,
+          "transfer_history_complete_within_public_500_row_limit": true,
+          "usable_for_transfer_inclusion_test": false
+        },
+        "alias": "prospective-low-history-05",
+        "closed_collection": {
+          "complete_lifetime_range": true,
+          "direction_overlap_rows": 50,
+          "missing_middle_history": false,
+          "requests_made": 3
+        },
+        "finished_at": "2026-07-23T11:28:32+00:00",
+        "follow_count": 2,
+        "fresh_counts": {
+          "closed_positions": 88,
+          "generic_reward_events": 81,
+          "maker_rebate_events": 52,
+          "open_positions": 12
+        },
+        "n_closed_positions_at_oos_collection": 88,
+        "oos_artifact_complete": true,
+        "public_transfer_coverage": {
+          "generic_reward_condition_ids_nonempty": 0,
+          "generic_reward_saturated": false,
+          "maker_rebate_condition_ids_nonempty": 0,
+          "maker_rebate_saturated": false
+        },
+        "selection": "prospective followed leader with at most 500 closed positions at OOS collection",
+        "started_at": "2026-07-23T11:28:30+00:00"
+      },
+      {
+        "accounting": {
+          "adding_transfers_improves_fit": false,
+          "closed_position_history_complete": true,
+          "closed_realized_pnl_usd": 22493.598263,
+          "eligible_stable_and_complete": true,
+          "endpoint_snapshot_aligned": true,
+          "leaderboard_pnl_after": 22827.734565,
+          "leaderboard_pnl_before": 22827.734565,
+          "leaderboard_pnl_midpoint": 22827.734565,
+          "leaderboard_snapshot_move_usd": 0.0,
+          "open_cash_pnl_usd": 334.1391,
+          "position_account_pnl_usd": 22827.737363,
+          "position_identity_matches": true,
+          "position_only_error_usd": -0.002798,
+          "position_plus_all_transfers_error_usd": -309.463398,
+          "position_plus_rebate_error_usd": -300.929498,
+          "public_generic_reward_usdc": 8.5339,
+          "public_maker_rebate_usdc": 300.9267,
+          "snapshot_stable": true,
+          "transfer_exclusion_evidence": true,
+          "transfer_history_complete_within_public_500_row_limit": true,
+          "usable_for_transfer_inclusion_test": true
+        },
+        "alias": "prospective-low-history-06",
+        "closed_collection": {
+          "complete_lifetime_range": true,
+          "direction_overlap_rows": 50,
+          "missing_middle_history": false,
+          "requests_made": 4
+        },
+        "finished_at": "2026-07-23T11:28:34+00:00",
+        "follow_count": 2,
+        "fresh_counts": {
+          "closed_positions": 100,
+          "generic_reward_events": 1,
+          "maker_rebate_events": 27,
+          "open_positions": 1
+        },
+        "n_closed_positions_at_oos_collection": 100,
+        "oos_artifact_complete": true,
+        "public_transfer_coverage": {
+          "generic_reward_condition_ids_nonempty": 0,
+          "generic_reward_saturated": false,
+          "maker_rebate_condition_ids_nonempty": 0,
+          "maker_rebate_saturated": false
+        },
+        "selection": "prospective followed leader with at most 500 closed positions at OOS collection",
+        "started_at": "2026-07-23T11:28:32+00:00"
+      },
+      {
+        "accounting": {
+          "adding_transfers_improves_fit": false,
+          "closed_position_history_complete": true,
+          "closed_realized_pnl_usd": 192180.957237,
+          "eligible_stable_and_complete": true,
+          "endpoint_snapshot_aligned": true,
+          "leaderboard_pnl_after": 191429.531614,
+          "leaderboard_pnl_before": 191429.531614,
+          "leaderboard_pnl_midpoint": 191429.531614,
+          "leaderboard_snapshot_move_usd": 0.0,
+          "open_cash_pnl_usd": -751.4266,
+          "position_account_pnl_usd": 191429.530637,
+          "position_identity_matches": true,
+          "position_only_error_usd": 0.000977,
+          "position_plus_all_transfers_error_usd": -214.992623,
+          "position_plus_rebate_error_usd": -93.832523,
+          "public_generic_reward_usdc": 121.1601,
+          "public_maker_rebate_usdc": 93.8335,
+          "snapshot_stable": true,
+          "transfer_exclusion_evidence": true,
+          "transfer_history_complete_within_public_500_row_limit": true,
+          "usable_for_transfer_inclusion_test": true
+        },
+        "alias": "self-labeled-maker-diagnostic",
+        "closed_collection": {
+          "complete_lifetime_range": true,
+          "direction_overlap_rows": 50,
+          "missing_middle_history": false,
+          "requests_made": 3
+        },
+        "finished_at": "2026-07-23T11:28:36+00:00",
+        "follow_count": 0,
+        "fresh_counts": {
+          "closed_positions": 73,
+          "generic_reward_events": 13,
+          "maker_rebate_events": 10,
+          "open_positions": 3
+        },
+        "n_closed_positions_at_oos_collection": null,
+        "oos_artifact_complete": null,
+        "public_transfer_coverage": {
+          "generic_reward_condition_ids_nonempty": 0,
+          "generic_reward_saturated": false,
+          "maker_rebate_condition_ids_nonempty": 0,
+          "maker_rebate_saturated": false
+        },
+        "selection": "public candidate-pool wallet whose username self-labels market making",
+        "started_at": "2026-07-23T11:28:34+00:00"
+      }
+    ],
+    "selection": {
+      "max_closed_positions_at_oos_collection": 500,
+      "n_selected_rows": 7
+    },
+    "summary": {
+      "interpretation": "Every endpoint-aligned transfer-bearing row identifies transfer exclusion; asynchronous endpoint mismatches are inconclusive, and adding transfers improves no transfer-bearing row.",
+      "max_abs_position_only_error_among_aligned_rows_usd": 0.002798,
+      "n_attempted": 7,
+      "n_eligible_stable_and_complete": 7,
+      "n_endpoint_snapshot_aligned": 4,
+      "n_inconclusive_endpoint_mismatches": 3,
+      "n_rows_where_adding_transfers_improves_fit": 0,
+      "n_transfer_bearing_rows": 6,
+      "n_transfer_exclusion_evidence": 4,
+      "n_usable_transfer_inclusion_tests": 4
+    }
+  },
+  "design": {
+    "accounting_sample": "complete low-history prospective leaders plus one self-labeled maker diagnostic",
+    "accounting_tolerance_usd": 0.02,
+    "causal_scope": "accounting and prevalence, not a causal effect of transfers on copy returns",
+    "generic_reward_semantics": "public activity label only; subtype unavailable",
+    "leaderboard": "OVERALL / ALL / PNL, user-filtered immediately before and after position collection",
+    "position_identity": "sum(closed realizedPnl) + sum(open cashPnl)",
+    "snapshot_stability_usd": 0.02,
+    "transfer_types": [
+      "MAKER_REBATE",
+      "REWARD"
+    ],
+    "wallet_disclosure": "row aliases only; addresses are not emitted"
+  },
+  "generated_at": "2026-07-23T11:28:44+00:00",
+  "limitations": [
+    "The accounting audit establishes current platform field semantics; it does not reconstruct May 2 ranks.",
+    "The public activity endpoint returns at most 500 rows per type and generic REWARD rows lack subtype and market identifiers.",
+    "Maker-rebate prevalence identifies mixed business models, not causation and not misconduct.",
+    "The accounting sample is deliberately restricted to wallets whose fresh closed-position histories can be collected completely during a stable leaderboard snapshot."
+  ],
+  "prospective_arm": {
+    "activity_prevalence": {
+      "MAKER_REBATE": {
+        "follow_events_from_recipient_leaders": 809,
+        "leaders_with_events": 12,
+        "max_recipient_usdc": 800.2009,
+        "median_recipient_usdc": 228.64885,
+        "n_events": 287,
+        "public_activity_label": "maker rebate",
+        "share_of_follow_events_from_recipient_leaders": 0.55034014,
+        "share_of_leaders": 0.8,
+        "total_usdc": 3283.8985,
+        "wallets_saturated_at_500_rows": 0,
+        "wallets_with_potentially_truncated_arm_window": 0
+      },
+      "REWARD": {
+        "follow_events_from_recipient_leaders": 727,
+        "leaders_with_events": 7,
+        "max_recipient_usdc": 2492.4811,
+        "median_recipient_usdc": 299.6656,
+        "n_events": 192,
+        "public_activity_label": "generic reward; subtype unavailable",
+        "share_of_follow_events_from_recipient_leaders": 0.49455782,
+        "share_of_leaders": 0.46666667,
+        "total_usdc": 3857.1725,
+        "wallets_saturated_at_500_rows": 1,
+        "wallets_with_potentially_truncated_arm_window": 0
+      }
+    },
+    "n_follow_events": 1470,
+    "n_followed_leaders": 15,
+    "window": {
+      "end_ts": 1784656824,
+      "end_utc": "2026-07-21T18:00:24+00:00",
+      "start_ts": 1779496218,
+      "start_utc": "2026-05-23T00:30:18+00:00"
+    }
+  },
+  "sources": {
+    "candidate_pool": "analysis/data/leaderboard/unique_wallets.json",
+    "candidate_pool_sha256": "8c032ba58d51b001f14607eaa43a64c7de8e7eea4b247f7e01d01fc72b981f58",
+    "event_store": "analysis/data/oos_event_store_60d_v1.sqlite",
+    "oos_ledger": "analysis/metrics_v2/oos_condition_map_sqlite_60d/complete_wallets_ledger.json.gz",
+    "oos_ledger_sha256": "3c7d95a4669819797056d629d336de311f29e6b5ab7743c3b43e9ba9b33a3843"
+  }
+}

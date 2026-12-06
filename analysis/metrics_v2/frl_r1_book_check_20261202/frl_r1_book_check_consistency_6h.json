@@ -1,0 +1,42 @@
+{
+ "R1@t_p": {
+  "book_outcome_mismatches": 0,
+  "label_moves": {},
+  "passed": true
+ },
+ "R1@t_plus_delta": {
+  "book_outcome_mismatches": 0,
+  "label_moves": {},
+  "passed": true
+ },
+ "R2@t_p": {
+  "book_outcome_mismatches": 0,
+  "label_moves": {},
+  "passed": true
+ },
+ "R2@t_plus_delta": {
+  "book_outcome_mismatches": 0,
+  "label_moves": {},
+  "passed": true
+ },
+ "R3@t_p": {
+  "book_outcome_mismatches": 0,
+  "label_moves": {},
+  "passed": true
+ },
+ "R3@t_plus_delta": {
+  "book_outcome_mismatches": 0,
+  "label_moves": {},
+  "passed": true
+ },
+ "R4@t_p": {
+  "book_outcome_mismatches": 0,
+  "label_moves": {},
+  "passed": true
+ },
+ "R4@t_plus_delta": {
+  "book_outcome_mismatches": 0,
+  "label_moves": {},
+  "passed": true
+ }
+}

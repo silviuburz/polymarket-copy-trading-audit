@@ -1,0 +1,47 @@
+{
+ "exploratory": true,
+ "summary": {
+  "all": {
+   "books": 499,
+   "cases": {
+    "two_sided": 137,
+    "no_ask": 353,
+    "no_bid": 9
+   },
+   "two_sided_m_matches_mid": 122,
+   "no_ask_m_matches_bid": 0,
+   "no_ask_m_matches_bid_to_one_mid": 331,
+   "no_ask_median_m": 0.9,
+   "no_ask_median_best_bid": 0.8,
+   "no_ask_median_leader_price": 0.99
+  },
+  "G1": {
+   "books": 426,
+   "cases": {
+    "no_ask": 350,
+    "two_sided": 68,
+    "no_bid": 8
+   },
+   "two_sided_m_matches_mid": 59,
+   "no_ask_m_matches_bid": 0,
+   "no_ask_m_matches_bid_to_one_mid": 328,
+   "no_ask_median_m": 0.9,
+   "no_ask_median_best_bid": 0.8,
+   "no_ask_median_leader_price": 0.99
+  },
+  "G2": {
+   "books": 73,
+   "cases": {
+    "two_sided": 69,
+    "no_ask": 3,
+    "no_bid": 1
+   },
+   "two_sided_m_matches_mid": 63,
+   "no_ask_m_matches_bid": 0,
+   "no_ask_m_matches_bid_to_one_mid": 3,
+   "no_ask_median_m": 0.901,
+   "no_ask_median_best_bid": 0.802,
+   "no_ask_median_leader_price": 0.999
+  }
+ }
+}

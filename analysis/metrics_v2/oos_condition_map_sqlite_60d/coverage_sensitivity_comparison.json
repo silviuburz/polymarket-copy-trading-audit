@@ -1,0 +1,241 @@
+{
+  "changed_field_counts": {
+    "cumvol_at_T_shares": 58,
+    "cumvol_at_T_usd_notional": 58
+  },
+  "common_events_with_changed_rows": 58,
+  "difference_samples": {
+    "changed_common": [
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0xfb3249f54c9bf1db7e3badd2811127f26edb47c6de8aa11a074f7038734ab102",
+        "leader_wallet": "wallet-e6ff1ac4d335c34aff99c6dc",
+        "outcome_side": "No",
+        "trade_ts": 1779514791
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0x4ba348328e4d4ddee9e6734c9a369b2e8138611651f9f6dc8f59dea51df6c734",
+        "leader_wallet": "wallet-22aad4fa212818d39fcae304",
+        "outcome_side": "No",
+        "trade_ts": 1779527492
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0x947b87e55b5e49c440b573119da6dbfea274afb507f5ce67e1d6a7bd5a24f13d",
+        "leader_wallet": "wallet-e105193b4d9d82c21e3111ee",
+        "outcome_side": "Yes",
+        "trade_ts": 1779554797
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0x4427dedc230f6916f470a7a1e1c90ec0d3c512aef11d90cf54aa1fee6c52a612",
+        "leader_wallet": "wallet-e105193b4d9d82c21e3111ee",
+        "outcome_side": "No",
+        "trade_ts": 1779554804
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0xde04b189b3f19eaccda02529a3ea67abfc46bff5c0c8fc42d8a2d0ed7b8f0d41",
+        "leader_wallet": "wallet-9c5f33271803f6958a072010",
+        "outcome_side": "Yes",
+        "trade_ts": 1779643487
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0xde04b189b3f19eaccda02529a3ea67abfc46bff5c0c8fc42d8a2d0ed7b8f0d41",
+        "leader_wallet": "wallet-a960d1fe7a757f29469b4e16",
+        "outcome_side": "Yes",
+        "trade_ts": 1779781646
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0x421824b40d9426018db1248942022c5432b719d58bf55c34026f71a54cf66c54",
+        "leader_wallet": "wallet-8cfd344a0cbe552e1a6df957",
+        "outcome_side": "No",
+        "trade_ts": 1779838912
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0xfdbb2e0c74a2b37349d40e99299e07667df5790f58c4a23d8cd57c5a277172a9",
+        "leader_wallet": "wallet-8cfd344a0cbe552e1a6df957",
+        "outcome_side": "No",
+        "trade_ts": 1779867640
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0xf7e1b9de694363c29b353372aa2191268f5618390db74c47f76a5107e8bed2b7",
+        "leader_wallet": "wallet-8c152d1ce266927d7c4220e0",
+        "outcome_side": "No",
+        "trade_ts": 1779936519
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0x05995dc22e8891bab05b9fd7a123d9a8c1101c52da69cf01fc3cfdfb7b816b62",
+        "leader_wallet": "wallet-8cfd344a0cbe552e1a6df957",
+        "outcome_side": "Yes",
+        "trade_ts": 1779953623
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0xd39905267d79b715f078279ef41f311b791c6e2c7361fea38011492b632212ef",
+        "leader_wallet": "wallet-0e23b657dc4af24cb85674cb",
+        "outcome_side": "No",
+        "trade_ts": 1779977778
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0x85120e97f63e535efe879e988f1b402650ff52181d37122cbd74412f60a8dc14",
+        "leader_wallet": "wallet-28f40240038f979f9ae4f042",
+        "outcome_side": "Yes",
+        "trade_ts": 1780151524
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0xb639e403521fda3f1ef742893c457b50cabbcba3dc75e7de07764f5974d2ea44",
+        "leader_wallet": "wallet-8cfd344a0cbe552e1a6df957",
+        "outcome_side": "No",
+        "trade_ts": 1780205382
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0xab5b7646fe20d4f447601653934fe9def3610ec986b50d2279b368d176d91598",
+        "leader_wallet": "wallet-8cfd344a0cbe552e1a6df957",
+        "outcome_side": "Yes",
+        "trade_ts": 1780205432
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0x5e417d7c9db310af7670e8ff3140e1cceb420ef482456b1e882df5811a396214",
+        "leader_wallet": "wallet-8c152d1ce266927d7c4220e0",
+        "outcome_side": "Yes",
+        "trade_ts": 1780364892
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0x9352c559e9648ab4cab236087b64ca85c5b7123a4c7d9d7d4efde4a39c18056f",
+        "leader_wallet": "wallet-0e23b657dc4af24cb85674cb",
+        "outcome_side": "No",
+        "trade_ts": 1780668645
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0xed3b2351b882d9578c218f50c59ccd615c954cb305cba342249d763567cfc9bd",
+        "leader_wallet": "wallet-737255cdf0c93e125bc4444e",
+        "outcome_side": "Yes",
+        "trade_ts": 1780669137
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0x3ea2c610405d109589aefcd6cc2199ceddbe124ccf78fef20ec473834eb196a1",
+        "leader_wallet": "wallet-e105193b4d9d82c21e3111ee",
+        "outcome_side": "No",
+        "trade_ts": 1780674289
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0x78aeffff83031b4880183033b44fc7d554c20425f61a54d8e5f5778d9deb5338",
+        "leader_wallet": "wallet-e105193b4d9d82c21e3111ee",
+        "outcome_side": "9z",
+        "trade_ts": 1780826760
+      },
+      {
+        "changed_fields": [
+          "cumvol_at_T_shares",
+          "cumvol_at_T_usd_notional"
+        ],
+        "conditionId": "0xdb67fa55b929f018837b427e14192529f2e4d9257cb0a9227a7c516411eefcb8",
+        "leader_wallet": "wallet-e105193b4d9d82c21e3111ee",
+        "outcome_side": "Dplus KIA",
+        "trade_ts": 1780829241
+      }
+    ],
+    "only_primary": [],
+    "only_sensitivity": []
+  },
+  "event_key": [
+    "trade_ts",
+    "leader_wallet",
+    "conditionId",
+    "outcome_side"
+  ],
+  "exact_match": false,
+  "generated_at": "2026-07-23T11:14:38+00:00",
+  "only_primary": 0,
+  "only_sensitivity": 0,
+  "params_equal": true,
+  "primary": {
+    "duplicate_rows": 0,
+    "path": "analysis/metrics_v2/oos_condition_map_sqlite_60d/complete_wallets_ledger.json.gz",
+    "rows": 1476,
+    "run_id": "complete_wallets",
+    "sha256": "3c7d95a4669819797056d629d336de311f29e6b5ab7743c3b43e9ba9b33a3843",
+    "unique_events": 1476
+  },
+  "sensitivity": {
+    "duplicate_rows": 0,
+    "path": "analysis/metrics_v2/oos_condition_map_sqlite_60d/all_wallets_sensitivity_ledger.json.gz",
+    "rows": 1476,
+    "run_id": "all_wallets_sensitivity",
+    "sha256": "884e82e8b3ae17cfd00920906dff6a13f831e48d9bd1b613db65e6a01dfce957",
+    "unique_events": 1476
+  },
+  "shared_events": 1476
+}

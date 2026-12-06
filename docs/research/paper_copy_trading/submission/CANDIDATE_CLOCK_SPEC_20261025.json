@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "audit_id": "candidate-clock-20261025",
+  "analysis_status": "Post-review secondary analysis on an already inspected corpus; not a new holdout or original preregistration.",
+  "frame": {
+    "arm": "prospective",
+    "start": "2026-05-23",
+    "end": "2026-07-21",
+    "complete_wallets_only": true,
+    "selection": "BUY rows of the daily top-ten wallets before cap, settlement and quote rejection in the frozen normalized event store.",
+    "expected_selected_buy_candidates": 14400,
+    "expected_frozen_raw_accepts": 1476,
+    "expected_frozen_direct_history_accepts": 1470,
+    "order": "trade timestamp then stored event_id; first processed complete-wallet trade fixes each UTC day's ranking.",
+    "boundary": "Records discarded before the normalized event store are outside this frame."
+  },
+  "policy": {
+    "top_k": 10,
+    "lookback_days": 90,
+    "minimum_resolved": 10,
+    "delay_seconds": 3600,
+    "premium": 0.01,
+    "position_size": 100,
+    "follow_key": ["leader", "condition", "outcome label"],
+    "maximum_accepted_per_key": 1,
+    "ranking": "Frozen common-settlement score stream, strictly prior resolutions, unmodified raw average-position-price squared gap, original wallet-string tie-break.",
+    "clock_change": "Only post-ranking action/observation admissibility changes. Payouts, ranks, candidates and price observations do not change."
+  },
+  "clock_linkage": {
+    "wallet_key": ["wallet", "conditionId", "outcome label"],
+    "wallet_proxy": "Unique positive integer closed-position timestamp in the captured raw records.",
+    "multiple_or_invalid_values": "Unclassified, never replaced by minimum, maximum, first observed or settlement time.",
+    "trade_identity": "Match raw timestamp, condition, exact asset, outcome label, BUY side, leader price and size; require one side/index identity.",
+    "reference": "Frozen usable condition record, one common clock, one-hot binary payout and consistent label/index join; compare with stored clock and payout."
+  },
+  "price_lookup": {
+    "live_requests": false,
+    "primary": "Original exact-token prices-history lookup: day-aligned windows, at most six days per window, complete seven-day search after target, timestamp deduplication and first eligible observation.",
+    "fallback": "Only after complete archived primary history yields no point: exact-asset trades in the archived condition query, then exact-asset query.",
+    "cache_roots": ["definitive offline execution snapshot", "original project cache"],
+    "priority": "Listed order; duplicate keys must have identical decoded JSON content or the audit fails.",
+    "missing_cache": "Unavailable evidence, not an empty endpoint response. No settlement-price, accepted-ledger-price or fresh API substitution.",
+    "coverage": "Report candidate-level quote status and all required cache keys/hashes; never extrapolate a full-policy mean from a supported subset."
+  },
+  "comparisons": {
+    "record_checks": "Without cap state, evaluate timestamp-only, local-schema and full-reference requirements on the same wallet-clock representation. Separately evaluate common-clock and wallet-clock admissibility with shared raw join and price requirements.",
+    "reference_disagreement": "Distinguish a different but temporally admissible reported clock from actual changed temporal decisions.",
+    "full_frame_paths": "Maintain a separate cap state for each clock. Unknown earlier acceptance makes later acceptance indeterminate until the key is certainly consumed; record that uncertainty.",
+    "supported_frame_paths": "Use only candidates with known decisions under both clocks, in original order and with separate cap states. These are explicitly conditional paths, not full policy reruns.",
+    "return_formula": "100 * (payout / (observed_price + premium) - 1), with original four-decimal event-return serialization.",
+    "summaries": [
+      "complete candidate and raw-linkage accounting",
+      "timestamp/local-schema passes and reference disagreements",
+      "clock and quote missingness",
+      "record-level decision table",
+      "full-frame path statuses and frozen-ledger reconciliation",
+      "supported-frame accepted-set overlap and conditional means",
+      "common-event versus one-path-only composition"
+    ],
+    "inference": "Descriptive fixed-data comparison only; no new profitability, population error-rate or causal claim."
+  },
+  "independent_reference_sample": {
+    "unit": "distinct condition",
+    "groups_in_priority_order": ["changed_decision", "ambiguous_reference", "agreement"],
+    "group_rule": "A condition takes the highest-priority group among its candidates; changed means both record decisions known and unequal, ambiguous means either decision unknown.",
+    "per_group_maximum": 10,
+    "maximum_total": 30,
+    "condition_order": "SHA-256 of candidate-clock-20261025|conditionId",
+    "within_condition_record": "First candidate in frozen frame order",
+    "short_groups": "Keep smaller sample; no reallocation.",
+    "verification": "Public ConditionResolution event block time and indexed binary payout; unknown or failed requests remain explicitly unclassified. No author-cache result is assumed to be chain truth."
+  },
+  "stopping_rule": "One candidate-frame audit; retain null/small outcomes, all missingness and any implementation deviations. Do not change periods, errors or filters to increase an effect or a blind ranking."
+}

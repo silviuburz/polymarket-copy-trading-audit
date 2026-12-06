@@ -1,0 +1,643 @@
+{
+  "common_leader_rows": [
+    {
+      "historical": {
+        "event_share": 0.037825,
+        "first_entry_ts": 1769303754,
+        "last_entry_ts": 1777761026,
+        "mean_fill": 0.891955,
+        "mean_return_pct": 15.337172,
+        "median_return_pct": 9.2896,
+        "n": 144,
+        "wallet": "wallet-214cdce11e08dc0adf937c16",
+        "win_rate": 1.0
+      },
+      "oos": {
+        "event_share": 0.443537,
+        "first_entry_ts": 1779502131,
+        "last_entry_ts": 1784660424,
+        "mean_fill": 0.899104,
+        "mean_return_pct": 14.964948,
+        "median_return_pct": 9.2299,
+        "n": 652,
+        "wallet": "wallet-214cdce11e08dc0adf937c16",
+        "win_rate": 1.0
+      },
+      "return_change_oos_minus_historical_pp": -0.372224,
+      "wallet": "wallet-214cdce11e08dc0adf937c16"
+    },
+    {
+      "historical": {
+        "event_share": 0.004991,
+        "first_entry_ts": 1752427277,
+        "last_entry_ts": 1775849059,
+        "mean_fill": 0.513,
+        "mean_return_pct": -29.236447,
+        "median_return_pct": 0.6543,
+        "n": 19,
+        "wallet": "wallet-28f40240038f979f9ae4f042",
+        "win_rate": 0.526316
+      },
+      "oos": {
+        "event_share": 0.00068,
+        "first_entry_ts": 1780155124,
+        "last_entry_ts": 1780155124,
+        "mean_fill": 0.0135,
+        "mean_return_pct": -100.0,
+        "median_return_pct": -100.0,
+        "n": 1,
+        "wallet": "wallet-28f40240038f979f9ae4f042",
+        "win_rate": 0.0
+      },
+      "return_change_oos_minus_historical_pp": -70.763553,
+      "wallet": "wallet-28f40240038f979f9ae4f042"
+    },
+    {
+      "historical": {
+        "event_share": 0.029419,
+        "first_entry_ts": 1745347581,
+        "last_entry_ts": 1775313187,
+        "mean_fill": 0.609223,
+        "mean_return_pct": -18.375205,
+        "median_return_pct": 1.4713,
+        "n": 112,
+        "wallet": "wallet-c2fce1e256ef0491e6b2ec1a",
+        "win_rate": 0.633929
+      },
+      "oos": {
+        "event_share": 0.004082,
+        "first_entry_ts": 1780435846,
+        "last_entry_ts": 1780445165,
+        "mean_fill": 0.927,
+        "mean_return_pct": 10.264033,
+        "median_return_pct": 2.5668,
+        "n": 6,
+        "wallet": "wallet-c2fce1e256ef0491e6b2ec1a",
+        "win_rate": 1.0
+      },
+      "return_change_oos_minus_historical_pp": 28.639238,
+      "wallet": "wallet-c2fce1e256ef0491e6b2ec1a"
+    },
+    {
+      "historical": {
+        "event_share": 0.007092,
+        "first_entry_ts": 1750116814,
+        "last_entry_ts": 1750633025,
+        "mean_fill": 0.610296,
+        "mean_return_pct": -41.654507,
+        "median_return_pct": -100.0,
+        "n": 27,
+        "wallet": "wallet-22aad4fa212818d39fcae304",
+        "win_rate": 0.481481
+      },
+      "oos": {
+        "event_share": 0.002041,
+        "first_entry_ts": 1779500395,
+        "last_entry_ts": 1779927344,
+        "mean_fill": 0.856667,
+        "mean_return_pct": -13.6281,
+        "median_return_pct": 11.7318,
+        "n": 3,
+        "wallet": "wallet-22aad4fa212818d39fcae304",
+        "win_rate": 0.666667
+      },
+      "return_change_oos_minus_historical_pp": 28.026407,
+      "wallet": "wallet-22aad4fa212818d39fcae304"
+    },
+    {
+      "historical": {
+        "event_share": 0.004991,
+        "first_entry_ts": 1770923855,
+        "last_entry_ts": 1777527810,
+        "mean_fill": 0.789079,
+        "mean_return_pct": -14.630816,
+        "median_return_pct": 4.1667,
+        "n": 19,
+        "wallet": "wallet-8cfd344a0cbe552e1a6df957",
+        "win_rate": 0.789474
+      },
+      "oos": {
+        "event_share": 0.004762,
+        "first_entry_ts": 1779842512,
+        "last_entry_ts": 1784552745,
+        "mean_fill": 0.522786,
+        "mean_return_pct": -51.7763,
+        "median_return_pct": -100.0,
+        "n": 7,
+        "wallet": "wallet-8cfd344a0cbe552e1a6df957",
+        "win_rate": 0.428571
+      },
+      "return_change_oos_minus_historical_pp": -37.145484,
+      "wallet": "wallet-8cfd344a0cbe552e1a6df957"
+    },
+    {
+      "historical": {
+        "event_share": 0.032046,
+        "first_entry_ts": 1748873333,
+        "last_entry_ts": 1764198377,
+        "mean_fill": 0.857168,
+        "mean_return_pct": -7.383134,
+        "median_return_pct": 1.8849,
+        "n": 122,
+        "wallet": "wallet-595598dad47ecd63ab7c0773",
+        "win_rate": 0.860656
+      },
+      "oos": {
+        "event_share": 0.002721,
+        "first_entry_ts": 1783123784,
+        "last_entry_ts": 1784284851,
+        "mean_fill": 0.347625,
+        "mean_return_pct": 6.757875,
+        "median_return_pct": -25.37315,
+        "n": 4,
+        "wallet": "wallet-595598dad47ecd63ab7c0773",
+        "win_rate": 0.5
+      },
+      "return_change_oos_minus_historical_pp": 14.141009,
+      "wallet": "wallet-595598dad47ecd63ab7c0773"
+    },
+    {
+      "historical": {
+        "event_share": 0.007618,
+        "first_entry_ts": 1775390287,
+        "last_entry_ts": 1775435567,
+        "mean_fill": 0.841466,
+        "mean_return_pct": 24.971297,
+        "median_return_pct": 6.9519,
+        "n": 29,
+        "wallet": "wallet-e105193b4d9d82c21e3111ee",
+        "win_rate": 1.0
+      },
+      "oos": {
+        "event_share": 0.460544,
+        "first_entry_ts": 1779529703,
+        "last_entry_ts": 1784512452,
+        "mean_fill": 0.781376,
+        "mean_return_pct": 28.307301,
+        "median_return_pct": 9.8901,
+        "n": 677,
+        "wallet": "wallet-e105193b4d9d82c21e3111ee",
+        "win_rate": 0.966027
+      },
+      "return_change_oos_minus_historical_pp": 3.336004,
+      "wallet": "wallet-e105193b4d9d82c21e3111ee"
+    },
+    {
+      "historical": {
+        "event_share": 0.086157,
+        "first_entry_ts": 1775696503,
+        "last_entry_ts": 1777590016,
+        "mean_fill": 0.948404,
+        "mean_return_pct": -0.226422,
+        "median_return_pct": 1.0356,
+        "n": 328,
+        "wallet": "wallet-8c152d1ce266927d7c4220e0",
+        "win_rate": 0.966463
+      },
+      "oos": {
+        "event_share": 0.043537,
+        "first_entry_ts": 1779499818,
+        "last_entry_ts": 1780435173,
+        "mean_fill": 0.984633,
+        "mean_return_pct": 1.795125,
+        "median_return_pct": 0.5025,
+        "n": 64,
+        "wallet": "wallet-8c152d1ce266927d7c4220e0",
+        "win_rate": 1.0
+      },
+      "return_change_oos_minus_historical_pp": 2.021547,
+      "wallet": "wallet-8c152d1ce266927d7c4220e0"
+    },
+    {
+      "historical": {
+        "event_share": 0.001313,
+        "first_entry_ts": 1776477620,
+        "last_entry_ts": 1777189182,
+        "mean_fill": 0.8236,
+        "mean_return_pct": -16.88534,
+        "median_return_pct": 2.2495,
+        "n": 5,
+        "wallet": "wallet-0e23b657dc4af24cb85674cb",
+        "win_rate": 0.8
+      },
+      "oos": {
+        "event_share": 0.002041,
+        "first_entry_ts": 1779772267,
+        "last_entry_ts": 1780672245,
+        "mean_fill": 0.972333,
+        "mean_return_pct": 2.890333,
+        "median_return_pct": 1.6777,
+        "n": 3,
+        "wallet": "wallet-0e23b657dc4af24cb85674cb",
+        "win_rate": 1.0
+      },
+      "return_change_oos_minus_historical_pp": 19.775673,
+      "wallet": "wallet-0e23b657dc4af24cb85674cb"
+    },
+    {
+      "historical": {
+        "event_share": 0.004203,
+        "first_entry_ts": 1768041676,
+        "last_entry_ts": 1777546838,
+        "mean_fill": 0.968031,
+        "mean_return_pct": 3.502475,
+        "median_return_pct": 1.7564,
+        "n": 16,
+        "wallet": "wallet-a960d1fe7a757f29469b4e16",
+        "win_rate": 1.0
+      },
+      "oos": {
+        "event_share": 0.001361,
+        "first_entry_ts": 1779705394,
+        "last_entry_ts": 1779785246,
+        "mean_fill": 0.98675,
+        "mean_return_pct": 1.34355,
+        "median_return_pct": 1.34355,
+        "n": 2,
+        "wallet": "wallet-a960d1fe7a757f29469b4e16",
+        "win_rate": 1.0
+      },
+      "return_change_oos_minus_historical_pp": -2.158925,
+      "wallet": "wallet-a960d1fe7a757f29469b4e16"
+    }
+  ],
+  "counts": {
+    "common_leaders": 10,
+    "historical_events": 3807,
+    "historical_leaders": 95,
+    "oos_events": 1470,
+    "oos_leaders": 15
+  },
+  "definitions": {
+    "event_share": "leader follow count divided by all oracle_history follows in that arm",
+    "leader_return": "unweighted mean follower return within leader and arm",
+    "rank_correlation": "Spearman across leaders observed in both arms",
+    "sample": "oracle_history follow rows in each controlling complete-wallet ledger"
+  },
+  "generated_at": "2026-07-23T11:14:41+00:00",
+  "rank_correlations": [
+    {
+      "min_events_per_arm": 1,
+      "n": 10,
+      "rho": 0.612121
+    },
+    {
+      "min_events_per_arm": 5,
+      "n": 5,
+      "rho": 0.7
+    },
+    {
+      "min_events_per_arm": 10,
+      "n": 3,
+      "rho": 1.0
+    }
+  ],
+  "sources": {
+    "historical": "analysis/metrics_v2/historical_condition_map_sqlite/complete_wallets_ledger.json.gz",
+    "historical_sha256": "712de87f582dacfec082e80aaa8576ac64b09e276b4d7c8695e3c3a2c6a5c2a8",
+    "oos": "analysis/metrics_v2/oos_condition_map_sqlite_60d/complete_wallets_ledger.json.gz",
+    "oos_sha256": "3c7d95a4669819797056d629d336de311f29e6b5ab7743c3b43e9ba9b33a3843"
+  },
+  "top_oos_leaders": [
+    {
+      "historical": {
+        "event_share": 0.007618,
+        "first_entry_ts": 1775390287,
+        "last_entry_ts": 1775435567,
+        "mean_fill": 0.841466,
+        "mean_return_pct": 24.971297,
+        "median_return_pct": 6.9519,
+        "n": 29,
+        "wallet": "wallet-e105193b4d9d82c21e3111ee",
+        "win_rate": 1.0
+      },
+      "oos": {
+        "event_share": 0.460544,
+        "first_entry_ts": 1779529703,
+        "last_entry_ts": 1784512452,
+        "mean_fill": 0.781376,
+        "mean_return_pct": 28.307301,
+        "median_return_pct": 9.8901,
+        "n": 677,
+        "wallet": "wallet-e105193b4d9d82c21e3111ee",
+        "win_rate": 0.966027
+      },
+      "oos_rank_by_follow_count": 1,
+      "wallet": "wallet-e105193b4d9d82c21e3111ee"
+    },
+    {
+      "historical": {
+        "event_share": 0.037825,
+        "first_entry_ts": 1769303754,
+        "last_entry_ts": 1777761026,
+        "mean_fill": 0.891955,
+        "mean_return_pct": 15.337172,
+        "median_return_pct": 9.2896,
+        "n": 144,
+        "wallet": "wallet-214cdce11e08dc0adf937c16",
+        "win_rate": 1.0
+      },
+      "oos": {
+        "event_share": 0.443537,
+        "first_entry_ts": 1779502131,
+        "last_entry_ts": 1784660424,
+        "mean_fill": 0.899104,
+        "mean_return_pct": 14.964948,
+        "median_return_pct": 9.2299,
+        "n": 652,
+        "wallet": "wallet-214cdce11e08dc0adf937c16",
+        "win_rate": 1.0
+      },
+      "oos_rank_by_follow_count": 2,
+      "wallet": "wallet-214cdce11e08dc0adf937c16"
+    },
+    {
+      "historical": {
+        "event_share": 0.086157,
+        "first_entry_ts": 1775696503,
+        "last_entry_ts": 1777590016,
+        "mean_fill": 0.948404,
+        "mean_return_pct": -0.226422,
+        "median_return_pct": 1.0356,
+        "n": 328,
+        "wallet": "wallet-8c152d1ce266927d7c4220e0",
+        "win_rate": 0.966463
+      },
+      "oos": {
+        "event_share": 0.043537,
+        "first_entry_ts": 1779499818,
+        "last_entry_ts": 1780435173,
+        "mean_fill": 0.984633,
+        "mean_return_pct": 1.795125,
+        "median_return_pct": 0.5025,
+        "n": 64,
+        "wallet": "wallet-8c152d1ce266927d7c4220e0",
+        "win_rate": 1.0
+      },
+      "oos_rank_by_follow_count": 3,
+      "wallet": "wallet-8c152d1ce266927d7c4220e0"
+    },
+    {
+      "historical": null,
+      "oos": {
+        "event_share": 0.021088,
+        "first_entry_ts": 1781054113,
+        "last_entry_ts": 1784343466,
+        "mean_fill": 0.650806,
+        "mean_return_pct": 15.364697,
+        "median_return_pct": 9.7695,
+        "n": 31,
+        "wallet": "wallet-737255cdf0c93e125bc4444e",
+        "win_rate": 0.806452
+      },
+      "oos_rank_by_follow_count": 4,
+      "wallet": "wallet-737255cdf0c93e125bc4444e"
+    },
+    {
+      "historical": null,
+      "oos": {
+        "event_share": 0.005442,
+        "first_entry_ts": 1783319764,
+        "last_entry_ts": 1783971505,
+        "mean_fill": 0.665563,
+        "mean_return_pct": 11.580575,
+        "median_return_pct": 19.294,
+        "n": 8,
+        "wallet": "wallet-18e0df9ec1bfbd2e15027138",
+        "win_rate": 0.75
+      },
+      "oos_rank_by_follow_count": 5,
+      "wallet": "wallet-18e0df9ec1bfbd2e15027138"
+    },
+    {
+      "historical": {
+        "event_share": 0.004991,
+        "first_entry_ts": 1770923855,
+        "last_entry_ts": 1777527810,
+        "mean_fill": 0.789079,
+        "mean_return_pct": -14.630816,
+        "median_return_pct": 4.1667,
+        "n": 19,
+        "wallet": "wallet-8cfd344a0cbe552e1a6df957",
+        "win_rate": 0.789474
+      },
+      "oos": {
+        "event_share": 0.004762,
+        "first_entry_ts": 1779842512,
+        "last_entry_ts": 1784552745,
+        "mean_fill": 0.522786,
+        "mean_return_pct": -51.7763,
+        "median_return_pct": -100.0,
+        "n": 7,
+        "wallet": "wallet-8cfd344a0cbe552e1a6df957",
+        "win_rate": 0.428571
+      },
+      "oos_rank_by_follow_count": 6,
+      "wallet": "wallet-8cfd344a0cbe552e1a6df957"
+    },
+    {
+      "historical": {
+        "event_share": 0.029419,
+        "first_entry_ts": 1745347581,
+        "last_entry_ts": 1775313187,
+        "mean_fill": 0.609223,
+        "mean_return_pct": -18.375205,
+        "median_return_pct": 1.4713,
+        "n": 112,
+        "wallet": "wallet-c2fce1e256ef0491e6b2ec1a",
+        "win_rate": 0.633929
+      },
+      "oos": {
+        "event_share": 0.004082,
+        "first_entry_ts": 1780435846,
+        "last_entry_ts": 1780445165,
+        "mean_fill": 0.927,
+        "mean_return_pct": 10.264033,
+        "median_return_pct": 2.5668,
+        "n": 6,
+        "wallet": "wallet-c2fce1e256ef0491e6b2ec1a",
+        "win_rate": 1.0
+      },
+      "oos_rank_by_follow_count": 7,
+      "wallet": "wallet-c2fce1e256ef0491e6b2ec1a"
+    },
+    {
+      "historical": null,
+      "oos": {
+        "event_share": 0.004082,
+        "first_entry_ts": 1779647087,
+        "last_entry_ts": 1781674547,
+        "mean_fill": 0.793167,
+        "mean_return_pct": -11.617133,
+        "median_return_pct": 1.72965,
+        "n": 6,
+        "wallet": "wallet-9c5f33271803f6958a072010",
+        "win_rate": 0.833333
+      },
+      "oos_rank_by_follow_count": 8,
+      "wallet": "wallet-9c5f33271803f6958a072010"
+    },
+    {
+      "historical": {
+        "event_share": 0.032046,
+        "first_entry_ts": 1748873333,
+        "last_entry_ts": 1764198377,
+        "mean_fill": 0.857168,
+        "mean_return_pct": -7.383134,
+        "median_return_pct": 1.8849,
+        "n": 122,
+        "wallet": "wallet-595598dad47ecd63ab7c0773",
+        "win_rate": 0.860656
+      },
+      "oos": {
+        "event_share": 0.002721,
+        "first_entry_ts": 1783123784,
+        "last_entry_ts": 1784284851,
+        "mean_fill": 0.347625,
+        "mean_return_pct": 6.757875,
+        "median_return_pct": -25.37315,
+        "n": 4,
+        "wallet": "wallet-595598dad47ecd63ab7c0773",
+        "win_rate": 0.5
+      },
+      "oos_rank_by_follow_count": 9,
+      "wallet": "wallet-595598dad47ecd63ab7c0773"
+    },
+    {
+      "historical": null,
+      "oos": {
+        "event_share": 0.002721,
+        "first_entry_ts": 1781058976,
+        "last_entry_ts": 1781623165,
+        "mean_fill": 0.337625,
+        "mean_return_pct": 259.824775,
+        "median_return_pct": 194.11765,
+        "n": 4,
+        "wallet": "wallet-a74d8aa4c3085b3d399085d4",
+        "win_rate": 0.5
+      },
+      "oos_rank_by_follow_count": 10,
+      "wallet": "wallet-a74d8aa4c3085b3d399085d4"
+    },
+    {
+      "historical": {
+        "event_share": 0.007092,
+        "first_entry_ts": 1750116814,
+        "last_entry_ts": 1750633025,
+        "mean_fill": 0.610296,
+        "mean_return_pct": -41.654507,
+        "median_return_pct": -100.0,
+        "n": 27,
+        "wallet": "wallet-22aad4fa212818d39fcae304",
+        "win_rate": 0.481481
+      },
+      "oos": {
+        "event_share": 0.002041,
+        "first_entry_ts": 1779500395,
+        "last_entry_ts": 1779927344,
+        "mean_fill": 0.856667,
+        "mean_return_pct": -13.6281,
+        "median_return_pct": 11.7318,
+        "n": 3,
+        "wallet": "wallet-22aad4fa212818d39fcae304",
+        "win_rate": 0.666667
+      },
+      "oos_rank_by_follow_count": 11,
+      "wallet": "wallet-22aad4fa212818d39fcae304"
+    },
+    {
+      "historical": {
+        "event_share": 0.001313,
+        "first_entry_ts": 1776477620,
+        "last_entry_ts": 1777189182,
+        "mean_fill": 0.8236,
+        "mean_return_pct": -16.88534,
+        "median_return_pct": 2.2495,
+        "n": 5,
+        "wallet": "wallet-0e23b657dc4af24cb85674cb",
+        "win_rate": 0.8
+      },
+      "oos": {
+        "event_share": 0.002041,
+        "first_entry_ts": 1779772267,
+        "last_entry_ts": 1780672245,
+        "mean_fill": 0.972333,
+        "mean_return_pct": 2.890333,
+        "median_return_pct": 1.6777,
+        "n": 3,
+        "wallet": "wallet-0e23b657dc4af24cb85674cb",
+        "win_rate": 1.0
+      },
+      "oos_rank_by_follow_count": 12,
+      "wallet": "wallet-0e23b657dc4af24cb85674cb"
+    },
+    {
+      "historical": null,
+      "oos": {
+        "event_share": 0.001361,
+        "first_entry_ts": 1779518391,
+        "last_entry_ts": 1780113001,
+        "mean_fill": 0.98925,
+        "mean_return_pct": 1.0895,
+        "median_return_pct": 1.0895,
+        "n": 2,
+        "wallet": "wallet-e6ff1ac4d335c34aff99c6dc",
+        "win_rate": 1.0
+      },
+      "oos_rank_by_follow_count": 13,
+      "wallet": "wallet-e6ff1ac4d335c34aff99c6dc"
+    },
+    {
+      "historical": {
+        "event_share": 0.004203,
+        "first_entry_ts": 1768041676,
+        "last_entry_ts": 1777546838,
+        "mean_fill": 0.968031,
+        "mean_return_pct": 3.502475,
+        "median_return_pct": 1.7564,
+        "n": 16,
+        "wallet": "wallet-a960d1fe7a757f29469b4e16",
+        "win_rate": 1.0
+      },
+      "oos": {
+        "event_share": 0.001361,
+        "first_entry_ts": 1779705394,
+        "last_entry_ts": 1779785246,
+        "mean_fill": 0.98675,
+        "mean_return_pct": 1.34355,
+        "median_return_pct": 1.34355,
+        "n": 2,
+        "wallet": "wallet-a960d1fe7a757f29469b4e16",
+        "win_rate": 1.0
+      },
+      "oos_rank_by_follow_count": 14,
+      "wallet": "wallet-a960d1fe7a757f29469b4e16"
+    },
+    {
+      "historical": {
+        "event_share": 0.004991,
+        "first_entry_ts": 1752427277,
+        "last_entry_ts": 1775849059,
+        "mean_fill": 0.513,
+        "mean_return_pct": -29.236447,
+        "median_return_pct": 0.6543,
+        "n": 19,
+        "wallet": "wallet-28f40240038f979f9ae4f042",
+        "win_rate": 0.526316
+      },
+      "oos": {
+        "event_share": 0.00068,
+        "first_entry_ts": 1780155124,
+        "last_entry_ts": 1780155124,
+        "mean_fill": 0.0135,
+        "mean_return_pct": -100.0,
+        "median_return_pct": -100.0,
+        "n": 1,
+        "wallet": "wallet-28f40240038f979f9ae4f042",
+        "win_rate": 0.0
+      },
+      "oos_rank_by_follow_count": 15,
+      "wallet": "wallet-28f40240038f979f9ae4f042"
+    }
+  ]
+}

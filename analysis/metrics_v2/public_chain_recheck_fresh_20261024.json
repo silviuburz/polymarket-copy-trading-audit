@@ -1,0 +1,819 @@
+{
+  "all_match": true,
+  "checks": [
+    {
+      "block_time_matches": true,
+      "block_ts": 1782905800,
+      "matching_roles": [
+        "order_owner"
+      ],
+      "matching_wallet_legs": 1,
+      "panel_event": 1,
+      "raw_side": "BUY",
+      "raw_ts": 1782905800,
+      "receipt_sha256": "e4da0d5ad69fb07fa318364c7f6fb53edb04ae40e2c5fea3a8d1580baa9995a2",
+      "receipt_success": true,
+      "reference": {
+        "asset": "81005809087211346530155382602286083107871596108619947231495902942951584847488",
+        "conditionId": "0x74a28ee1275085cbb70aa7b004e8a2d75197528b06b18e066807bb29db337889",
+        "outcome_index": 1,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "resolution_ts": 1782913088,
+        "side": "BUY",
+        "trade_ts": 1782905800,
+        "transaction_hash": "0xa1bca71dcf946bc77f3f0c1023025d761381c3726575933a7d4363cdf2e252a2",
+        "wallet_sha256": "3f88bb0d83e8546e739235019bbb87be4668cad3500c19f3dad2c4efb0d99738"
+      },
+      "settlement": {
+        "chain_resolution_ts": 1782913088,
+        "clock_matches": true,
+        "event_sha256": "3aae91aa41dc206e9b399b207671bafac0ad52da4ca5d79ef9a0b4fab552688e",
+        "payouts": [
+          0.0,
+          1.0
+        ],
+        "payouts_match": true,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "reported_resolution_ts": 1782913088
+      },
+      "token_derivation": [
+        {
+          "derived_token_sha256": "623dbaaa5bd3d90348db0958ed54caa17685df95b6f62c88d7c1b2c1a898eea8",
+          "outcome_index": 1,
+          "parameter_block": "0x5552943",
+          "raw_token_sha256": "623dbaaa5bd3d90348db0958ed54caa17685df95b6f62c88d7c1b2c1a898eea8",
+          "token_matches": true
+        }
+      ],
+      "token_derivation_matches": true,
+      "wallet_token_side_matches": true
+    },
+    {
+      "block_time_matches": true,
+      "block_ts": 1780151524,
+      "matching_roles": [
+        "order_owner"
+      ],
+      "matching_wallet_legs": 1,
+      "panel_event": 2,
+      "raw_side": "BUY",
+      "raw_ts": 1780151524,
+      "receipt_sha256": "7e90e79664ef65a4b248405d9bedb573e7899fdd9693079329eaa4173048cc3c",
+      "receipt_success": true,
+      "reference": {
+        "asset": "65301247888361902942547674692591263358092589570525436203501002000734077684145",
+        "conditionId": "0x85120e97f63e535efe879e988f1b402650ff52181d37122cbd74412f60a8dc14",
+        "outcome_index": 0,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "resolution_ts": 1780180696,
+        "side": "BUY",
+        "trade_ts": 1780151524,
+        "transaction_hash": "0x437605e39dba07c3a102c1cacf8a7e6c893ee59f7b3a356d38e4468dc65297e6",
+        "wallet_sha256": "7ca493d4b8b4e6b789f0c790c849a1869f22951a4534e32b33d5f083cd6164df"
+      },
+      "settlement": {
+        "chain_resolution_ts": 1780180696,
+        "clock_matches": true,
+        "event_sha256": "850b8dfa72af752d686eb0c8172e8c191574aa3630694ec11c185a00427d0af9",
+        "payouts": [
+          0.0,
+          1.0
+        ],
+        "payouts_match": true,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "reported_resolution_ts": 1780180696
+      },
+      "token_derivation": [
+        {
+          "derived_token_sha256": "19f791968fb5fdeb27306e6bced4a431f6184bae929a6ae6883d3bb710d243aa",
+          "outcome_index": 0,
+          "parameter_block": "0x539a50f",
+          "raw_token_sha256": "19f791968fb5fdeb27306e6bced4a431f6184bae929a6ae6883d3bb710d243aa",
+          "token_matches": true
+        }
+      ],
+      "token_derivation_matches": true,
+      "wallet_token_side_matches": true
+    },
+    {
+      "block_time_matches": true,
+      "block_ts": 1780432477,
+      "matching_roles": [
+        "order_owner"
+      ],
+      "matching_wallet_legs": 1,
+      "panel_event": 3,
+      "raw_side": "BUY",
+      "raw_ts": 1780432477,
+      "receipt_sha256": "4f5ac142e323dda435ee804334e7a0be66bf8451ca6ecea7a3e4a5a4c9c6fba2",
+      "receipt_success": true,
+      "reference": {
+        "asset": "83401477101296419704728729388701443759553156960566874135950908853299646513334",
+        "conditionId": "0x7b1d69efa5182613c00f389186ae99b518e8f7b13825dd5501cdda9619b9449e",
+        "outcome_index": 1,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "resolution_ts": 1780606857,
+        "side": "BUY",
+        "trade_ts": 1780432477,
+        "transaction_hash": "0xf70b82e7e3f7a0151c4194e5f209653b83941369a77f27306a8334ba1412aa34",
+        "wallet_sha256": "ef6601c4c70934f4424337a05c15b9a56b35a56b61a8f8d688e8b48cda4478ec"
+      },
+      "settlement": {
+        "chain_resolution_ts": 1780606857,
+        "clock_matches": true,
+        "event_sha256": "81b591c81f8195a217cb42222d134f28fe3e66fe292531cebcbf8df07e59b703",
+        "payouts": [
+          0.0,
+          1.0
+        ],
+        "payouts_match": true,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "reported_resolution_ts": 1780606857
+      },
+      "token_derivation": [
+        {
+          "derived_token_sha256": "03271012c7d89bf04255b7631649c627625b48fb6188db70f7ab1e41686399b8",
+          "outcome_index": 1,
+          "parameter_block": "0x53c1830",
+          "raw_token_sha256": "03271012c7d89bf04255b7631649c627625b48fb6188db70f7ab1e41686399b8",
+          "token_matches": true
+        }
+      ],
+      "token_derivation_matches": true,
+      "wallet_token_side_matches": true
+    },
+    {
+      "block_time_matches": true,
+      "block_ts": 1780894008,
+      "matching_roles": [
+        "order_owner"
+      ],
+      "matching_wallet_legs": 1,
+      "panel_event": 4,
+      "raw_side": "BUY",
+      "raw_ts": 1780894008,
+      "receipt_sha256": "763a5dd16c76d19abebae2b3cf9485fd57a8f4e0dba62d3e57e16a8dadbf2309",
+      "receipt_success": true,
+      "reference": {
+        "asset": "95949957895141858444199258452803633110472396604599808168788254125381075552218",
+        "conditionId": "0x9352c559e9648ab4cab236087b64ca85c5b7123a4c7d9d7d4efde4a39c18056f",
+        "outcome_index": 1,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "resolution_ts": 1782885850,
+        "side": "BUY",
+        "trade_ts": 1780894008,
+        "transaction_hash": "0xaf65b4c2f519d6e3ce87aea8f41029bf23ff8b385ad4787593f87733f94b33f6",
+        "wallet_sha256": "494396429105a5053949f616a9fdfa817c9489d8b7ccfb57ff126b1b54fd3f6f"
+      },
+      "settlement": {
+        "chain_resolution_ts": 1782885850,
+        "clock_matches": true,
+        "event_sha256": "48c29fe868a44a7364ffd14b3af9a8cd1556e8fd5f36e6f56353599a0566b0cd",
+        "payouts": [
+          0.0,
+          1.0
+        ],
+        "payouts_match": true,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "reported_resolution_ts": 1782885850
+      },
+      "token_derivation": [
+        {
+          "derived_token_sha256": "ae9620bd671acee107458bceb925c0fab0262f90f7c58c473c65971e1a61e527",
+          "outcome_index": 1,
+          "parameter_block": "0x540b23f",
+          "raw_token_sha256": "ae9620bd671acee107458bceb925c0fab0262f90f7c58c473c65971e1a61e527",
+          "token_matches": true
+        }
+      ],
+      "token_derivation_matches": true,
+      "wallet_token_side_matches": true
+    },
+    {
+      "block_time_matches": true,
+      "block_ts": 1779496795,
+      "matching_roles": [
+        "order_owner"
+      ],
+      "matching_wallet_legs": 1,
+      "panel_event": 5,
+      "raw_side": "BUY",
+      "raw_ts": 1779496795,
+      "receipt_sha256": "c69b482f986ee99a1ae630219144d43a375cd11c19704ae7f4628a30c3f9f447",
+      "receipt_success": true,
+      "reference": {
+        "asset": "28593215534345447362156321620838626774652503878031452558083665828202001699551",
+        "conditionId": "0x4ba348328e4d4ddee9e6734c9a369b2e8138611651f9f6dc8f59dea51df6c734",
+        "outcome_index": 0,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "resolution_ts": 1779852552,
+        "side": "BUY",
+        "trade_ts": 1779496795,
+        "transaction_hash": "0x248bcb92c6e07597918f9c210aae6973d04f3724d3eed94accecb4cb884b416d",
+        "wallet_sha256": "afca79fb3a58d6bdfa3e3e30d4b289c7683fdb6a92ae19ba0934a6c4c587f514"
+      },
+      "settlement": {
+        "chain_resolution_ts": 1779852552,
+        "clock_matches": true,
+        "event_sha256": "e7c97cd9eade0a3d2890ccfe0de48320da451393b96deb62fd5bda42c9b45ef4",
+        "payouts": [
+          0.0,
+          1.0
+        ],
+        "payouts_match": true,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "reported_resolution_ts": 1779852552
+      },
+      "token_derivation": [
+        {
+          "derived_token_sha256": "58bb6f27fd4394e044099569cb4c8fe5bec25bd4a40d36f499dc4e06dbc13600",
+          "outcome_index": 0,
+          "parameter_block": "0x533efa4",
+          "raw_token_sha256": "58bb6f27fd4394e044099569cb4c8fe5bec25bd4a40d36f499dc4e06dbc13600",
+          "token_matches": true
+        }
+      ],
+      "token_derivation_matches": true,
+      "wallet_token_side_matches": true
+    },
+    {
+      "block_time_matches": true,
+      "block_ts": 1784063030,
+      "matching_roles": [
+        "order_owner"
+      ],
+      "matching_wallet_legs": 1,
+      "panel_event": 6,
+      "raw_side": "BUY",
+      "raw_ts": 1784063030,
+      "receipt_sha256": "705a61b5c0839aa043dcd61f434f754f48d6adc97e466b4b0fbdf02582cb79cb",
+      "receipt_success": true,
+      "reference": {
+        "asset": "86743855719131429463804709454789135367621954300541811794451069060256624218363",
+        "conditionId": "0x86c93cac762667fb4c3cc52fb59dd8604facb0f7db1f29e4301fdfdcfeb12c13",
+        "outcome_index": 1,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "resolution_ts": 1784071379,
+        "side": "BUY",
+        "trade_ts": 1784063030,
+        "transaction_hash": "0xb22523746ae08bd0d07837bc58471b128dcba88dea84b5f7f63975b3b50c724e",
+        "wallet_sha256": "46e49aa8098e8988b9157905991df3810e34df6587aa47763623912a422a8181"
+      },
+      "settlement": {
+        "chain_resolution_ts": 1784071379,
+        "clock_matches": true,
+        "event_sha256": "3f72fde4a95f2035d3cce27687d70297767971fd125eb5d33c8edda600faae48",
+        "payouts": [
+          0.0,
+          1.0
+        ],
+        "payouts_match": true,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "reported_resolution_ts": 1784071379
+      },
+      "token_derivation": [
+        {
+          "derived_token_sha256": "72c2075966e772259a1ed171a8d01ef07fb3d274e08170713a599452d8c2baab",
+          "outcome_index": 1,
+          "parameter_block": "0x560eee2",
+          "raw_token_sha256": "72c2075966e772259a1ed171a8d01ef07fb3d274e08170713a599452d8c2baab",
+          "token_matches": true
+        }
+      ],
+      "token_derivation_matches": true,
+      "wallet_token_side_matches": true
+    },
+    {
+      "block_time_matches": true,
+      "block_ts": 1780205382,
+      "matching_roles": [
+        "order_owner"
+      ],
+      "matching_wallet_legs": 1,
+      "panel_event": 7,
+      "raw_side": "BUY",
+      "raw_ts": 1780205382,
+      "receipt_sha256": "bd370742a7cbb2229be16dd66b5795e91ce793229034374dfab9b8f6204ccc78",
+      "receipt_success": true,
+      "reference": {
+        "asset": "56780446191643061308299842919099288927123634601131118625167640159569339579815",
+        "conditionId": "0xb639e403521fda3f1ef742893c457b50cabbcba3dc75e7de07764f5974d2ea44",
+        "outcome_index": 1,
+        "reference_payouts": [
+          1.0,
+          0.0
+        ],
+        "resolution_ts": 1780241482,
+        "side": "BUY",
+        "trade_ts": 1780205382,
+        "transaction_hash": "0xb14e243d99da878f1c590d19de0d2150ceec64a2ae12f241e103694c7b9c2855",
+        "wallet_sha256": "998eb8ba58aef86ec246da04fdcb473e37d045a4e5bd4c65c0921318f1f28c49"
+      },
+      "settlement": {
+        "chain_resolution_ts": 1780241482,
+        "clock_matches": true,
+        "event_sha256": "833094af66d8991b078b42610d11c71bda0c439c40a07487a3a89aa93b38c545",
+        "payouts": [
+          1.0,
+          0.0
+        ],
+        "payouts_match": true,
+        "reference_payouts": [
+          1.0,
+          0.0
+        ],
+        "reported_resolution_ts": 1780241482
+      },
+      "token_derivation": [
+        {
+          "derived_token_sha256": "5b6812915b980e9bc53eccbfc3f9d69a43b5fd845a46b2471533b63cf299c375",
+          "outcome_index": 1,
+          "parameter_block": "0x53a1d47",
+          "raw_token_sha256": "5b6812915b980e9bc53eccbfc3f9d69a43b5fd845a46b2471533b63cf299c375",
+          "token_matches": true
+        }
+      ],
+      "token_derivation_matches": true,
+      "wallet_token_side_matches": true
+    },
+    {
+      "block_time_matches": true,
+      "block_ts": 1784280240,
+      "matching_roles": [
+        "order_owner"
+      ],
+      "matching_wallet_legs": 1,
+      "panel_event": 8,
+      "raw_side": "BUY",
+      "raw_ts": 1784280240,
+      "receipt_sha256": "38ab2f3aafb0d13b037f69e0b6c1c9c475f55a46e83cc49b3f554629093fa8ff",
+      "receipt_success": true,
+      "reference": {
+        "asset": "94642308814349687376127108798293528393308312010272541926299013328988903109915",
+        "conditionId": "0xc9d07078ed9e56d49331399793ef2b79ddc32661c8278b2f1a74b75480124c1c",
+        "outcome_index": 1,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "resolution_ts": 1784507535,
+        "side": "BUY",
+        "trade_ts": 1784280240,
+        "transaction_hash": "0xd6b9338287e497aa54f1e1a99b4591df9af4747fd9e75026d7a191b327a5af5b",
+        "wallet_sha256": "1824caa8da5452b38ffdf19d9162d919fea6d2496ae95646acb5d2291c905f4e"
+      },
+      "settlement": {
+        "chain_resolution_ts": 1784507535,
+        "clock_matches": true,
+        "event_sha256": "c1a185133a7c11ccb02d7fba94b2376f8a6ed83f9503266ce304292d9ca14d45",
+        "payouts": [
+          0.0,
+          1.0
+        ],
+        "payouts_match": true,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "reported_resolution_ts": 1784507535
+      },
+      "token_derivation": [
+        {
+          "derived_token_sha256": "c71ecdf5afac1228e52f9366a609147a857fa41c88439cf5b35795e05fb7f079",
+          "outcome_index": 1,
+          "parameter_block": "0x5632487",
+          "raw_token_sha256": "c71ecdf5afac1228e52f9366a609147a857fa41c88439cf5b35795e05fb7f079",
+          "token_matches": true
+        }
+      ],
+      "token_derivation_matches": true,
+      "wallet_token_side_matches": true
+    },
+    {
+      "block_time_matches": true,
+      "block_ts": 1782758995,
+      "matching_roles": [
+        "order_owner"
+      ],
+      "matching_wallet_legs": 1,
+      "panel_event": 9,
+      "raw_side": "BUY",
+      "raw_ts": 1782758995,
+      "receipt_sha256": "4c6acfbdb5d102a8abd26fb7e85457d18af6f990226a4a938e04a916395c34e7",
+      "receipt_success": true,
+      "reference": {
+        "asset": "42261289824287316140022943716535776854671763808111395683340351582436501348242",
+        "conditionId": "0xdbfad9167132ef1d6cbe77390863f56a7e98c2840bc625b84991cd2ed874464e",
+        "outcome_index": 1,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "resolution_ts": 1782772430,
+        "side": "BUY",
+        "trade_ts": 1782758995,
+        "transaction_hash": "0x03c551b4d14f3568603363692d0d8186f4d91a7ea915ed1c2dcf584325cee1a1",
+        "wallet_sha256": "dd319995fbbfbec16c483dbe5f460da0366780e997d15962e88886a32087ad32"
+      },
+      "settlement": {
+        "chain_resolution_ts": 1782772430,
+        "clock_matches": true,
+        "event_sha256": "b103719276afbcefbfb363a8e8e56cbb9b6c9610df41681f0629f934744ef851",
+        "payouts": [
+          0.0,
+          1.0
+        ],
+        "payouts_match": true,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "reported_resolution_ts": 1782772430
+      },
+      "token_derivation": [
+        {
+          "derived_token_sha256": "9bc1cc707eeb07d1040ecc6d7d79ba4da563f2bf1ab284db26b0bea49d172ba3",
+          "outcome_index": 1,
+          "parameter_block": "0x553aaf5",
+          "raw_token_sha256": "9bc1cc707eeb07d1040ecc6d7d79ba4da563f2bf1ab284db26b0bea49d172ba3",
+          "token_matches": true
+        }
+      ],
+      "token_derivation_matches": true,
+      "wallet_token_side_matches": true
+    },
+    {
+      "block_time_matches": true,
+      "block_ts": 1779496218,
+      "matching_roles": [
+        "order_owner"
+      ],
+      "matching_wallet_legs": 1,
+      "panel_event": 10,
+      "raw_side": "BUY",
+      "raw_ts": 1779496218,
+      "receipt_sha256": "512281d5979f11b5e3157e13278c332061a9a4edea96401a09af2aec0f8676c5",
+      "receipt_success": true,
+      "reference": {
+        "asset": "29514377810122871426463894204978744727065654359949028128222428195804101907173",
+        "conditionId": "0xfd6e7d18b284122f90cb984619ae131c81443acac46d814a633b94cdf5b3e4a0",
+        "outcome_index": 1,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "resolution_ts": 1779673752,
+        "side": "BUY",
+        "trade_ts": 1779496218,
+        "transaction_hash": "0x5ca10454a2e9e2ec4d92ed7f03211466b452b8d25c0e6dd910c8bb25a54bbfbf",
+        "wallet_sha256": "3b5abb2cf94e988e17cc2e26aacc8da047c15a6aafaf056e5b4ec5f47332f8cd"
+      },
+      "settlement": {
+        "chain_resolution_ts": 1779673752,
+        "clock_matches": true,
+        "event_sha256": "8056108199ea40fee9f04ddc550f02bdafe2ee83456da9a1a144dc9b342f0eaa",
+        "payouts": [
+          0.0,
+          1.0
+        ],
+        "payouts_match": true,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "reported_resolution_ts": 1779673752
+      },
+      "token_derivation": [
+        {
+          "derived_token_sha256": "6a80229370e526a270109ada8f7278b6385bf3ef3d44ed3783c3fab49637e4e8",
+          "outcome_index": 1,
+          "parameter_block": "0x533ee5a",
+          "raw_token_sha256": "6a80229370e526a270109ada8f7278b6385bf3ef3d44ed3783c3fab49637e4e8",
+          "token_matches": true
+        }
+      ],
+      "token_derivation_matches": true,
+      "wallet_token_side_matches": true
+    },
+    {
+      "block_time_matches": true,
+      "block_ts": 1779514791,
+      "matching_roles": [
+        "order_owner"
+      ],
+      "matching_wallet_legs": 1,
+      "panel_event": 11,
+      "raw_side": "BUY",
+      "raw_ts": 1779514791,
+      "receipt_sha256": "2169d618f5b0a0486480a892e1b2aa17cfccfe39966f2b1c8eeb961ab08edb53",
+      "receipt_success": true,
+      "reference": {
+        "asset": "109492456105864585973939041963374787628921979419483600020682871889122714303074",
+        "conditionId": "0xfb3249f54c9bf1db7e3badd2811127f26edb47c6de8aa11a074f7038734ab102",
+        "outcome_index": 1,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "resolution_ts": 1779685479,
+        "side": "BUY",
+        "trade_ts": 1779514791,
+        "transaction_hash": "0xcb6cc0f19482fb2ef917aa9a75a3460428e19449051d40e12ccef1bd15c6cc23",
+        "wallet_sha256": "f83f9449b39aa2fcd25d9745b6fd7ef441198af49560194808dc3779299655d4"
+      },
+      "settlement": {
+        "chain_resolution_ts": 1779685479,
+        "clock_matches": true,
+        "event_sha256": "1595ea6ae79184a8b3c2b42a50a6572d34de645dd09022be9af10d0458448ca9",
+        "payouts": [
+          0.0,
+          1.0
+        ],
+        "payouts_match": true,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "reported_resolution_ts": 1779685479
+      },
+      "token_derivation": [
+        {
+          "derived_token_sha256": "dc3324aa6d93d8f89c1072736d2fef04be374ce23662d4b8956d5e3ecee88d94",
+          "outcome_index": 1,
+          "parameter_block": "0x53417cf",
+          "raw_token_sha256": "dc3324aa6d93d8f89c1072736d2fef04be374ce23662d4b8956d5e3ecee88d94",
+          "token_matches": true
+        }
+      ],
+      "token_derivation_matches": true,
+      "wallet_token_side_matches": true
+    },
+    {
+      "block_time_matches": true,
+      "block_ts": 1780668645,
+      "matching_roles": [
+        "order_owner"
+      ],
+      "matching_wallet_legs": 1,
+      "panel_event": 12,
+      "raw_side": "BUY",
+      "raw_ts": 1780668645,
+      "receipt_sha256": "e28aefb02595e1e9fb10d79f0da634f73fbab7a351bb73185f5521a4f5d7e990",
+      "receipt_success": true,
+      "reference": {
+        "asset": "95949957895141858444199258452803633110472396604599808168788254125381075552218",
+        "conditionId": "0x9352c559e9648ab4cab236087b64ca85c5b7123a4c7d9d7d4efde4a39c18056f",
+        "outcome_index": 1,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "resolution_ts": 1782885850,
+        "side": "BUY",
+        "trade_ts": 1780668645,
+        "transaction_hash": "0x2858a4806cb41a12f6ba5023a7879676d8ad300859746e0d9c861e6f623b79aa",
+        "wallet_sha256": "c2bd4102b701b53b2e940a68b341199a9bfebab1fe30f8590aa58f02213ac821"
+      },
+      "settlement": {
+        "chain_resolution_ts": 1782885850,
+        "clock_matches": true,
+        "event_sha256": "48c29fe868a44a7364ffd14b3af9a8cd1556e8fd5f36e6f56353599a0566b0cd",
+        "payouts": [
+          0.0,
+          1.0
+        ],
+        "payouts_match": true,
+        "reference_payouts": [
+          0.0,
+          1.0
+        ],
+        "reported_resolution_ts": 1782885850
+      },
+      "token_derivation": [
+        {
+          "derived_token_sha256": "ae9620bd671acee107458bceb925c0fab0262f90f7c58c473c65971e1a61e527",
+          "outcome_index": 1,
+          "parameter_block": "0x53e675d",
+          "raw_token_sha256": "ae9620bd671acee107458bceb925c0fab0262f90f7c58c473c65971e1a61e527",
+          "token_matches": true
+        }
+      ],
+      "token_derivation_matches": true,
+      "wallet_token_side_matches": true
+    },
+    {
+      "block_time_matches": true,
+      "block_ts": 1779701794,
+      "matching_roles": [
+        "order_owner"
+      ],
+      "matching_wallet_legs": 1,
+      "panel_event": 13,
+      "raw_side": "BUY",
+      "raw_ts": 1779701794,
+      "receipt_sha256": "2fededc22dfbbba153b757b5eae9c84d151e2fbd994af9147145bf0250f679d3",
+      "receipt_success": true,
+      "reference": {
+        "asset": "8371892433097585414272637057887141914998149672383260646704679215737857257439",
+        "conditionId": "0x0646da8bcb4358bbd2f1f0e85f236ad8ea1091a0eeb4a8db78cd036fbc3c8dd7",
+        "outcome_index": 0,
+        "reference_payouts": [
+          1.0,
+          0.0
+        ],
+        "resolution_ts": 1780267153,
+        "side": "BUY",
+        "trade_ts": 1779701794,
+        "transaction_hash": "0x2f741290325bad0d0f4b233dfdef0659544e507b81d32a068c1537aee1dcfbf1",
+        "wallet_sha256": "caf4e8e926548da4611e305494c9d3ba48b358fc190252790078f3921cae1695"
+      },
+      "settlement": {
+        "chain_resolution_ts": 1780267153,
+        "clock_matches": true,
+        "event_sha256": "5730ac5cc1de276b4841537ed7d43cd08b16134f9e5a48b7cf414739ac2917a5",
+        "payouts": [
+          1.0,
+          0.0
+        ],
+        "payouts_match": true,
+        "reference_payouts": [
+          1.0,
+          0.0
+        ],
+        "reported_resolution_ts": 1780267153
+      },
+      "token_derivation": [
+        {
+          "derived_token_sha256": "13590a58602c885021a3ce04be92c45ad3fa788f4248a669ce158b3225cb59a9",
+          "outcome_index": 0,
+          "parameter_block": "0x535b93a",
+          "raw_token_sha256": "13590a58602c885021a3ce04be92c45ad3fa788f4248a669ce158b3225cb59a9",
+          "token_matches": true
+        }
+      ],
+      "token_derivation_matches": true,
+      "wallet_token_side_matches": true
+    },
+    {
+      "block_time_matches": true,
+      "block_ts": 1783619953,
+      "matching_roles": [
+        "order_owner"
+      ],
+      "matching_wallet_legs": 1,
+      "panel_event": 14,
+      "raw_side": "BUY",
+      "raw_ts": 1783619953,
+      "receipt_sha256": "365b8f3cd33d7a8aabb9a84f8d303304f85b0883a92602c78d11efb7279c2bec",
+      "receipt_success": true,
+      "reference": {
+        "asset": "101839483319215276958869631690130456892242975311150897544454004689874872948979",
+        "conditionId": "0x4ab2895b715272cf73f2a24d614e4d46252329e83235e94736de08ea45ff08a8",
+        "outcome_index": 0,
+        "reference_payouts": [
+          1.0,
+          0.0
+        ],
+        "resolution_ts": 1783935761,
+        "side": "BUY",
+        "trade_ts": 1783619953,
+        "transaction_hash": "0xdf420b2231eed1b7790e498b05fa941a1cc163c7daea491eb4cca278d06fc0bc",
+        "wallet_sha256": "0e2bddbee65beaa316379a4982c37a9faf5099bd67e8799735fe200866786944"
+      },
+      "settlement": {
+        "chain_resolution_ts": 1783935761,
+        "clock_matches": true,
+        "event_sha256": "ebe339092cbf39a0a2984c8b0fc006dbe55b0d217a51ec0d71ca83b1688df7ff",
+        "payouts": [
+          1.0,
+          0.0
+        ],
+        "payouts_match": true,
+        "reference_payouts": [
+          1.0,
+          0.0
+        ],
+        "reported_resolution_ts": 1783935761
+      },
+      "token_derivation": [
+        {
+          "derived_token_sha256": "37fcb8bf9c13dcbc7a507960bf9f233cc775ff513f1d70c3e6dd3055b4f62f9b",
+          "outcome_index": 0,
+          "parameter_block": "0x55c6d09",
+          "raw_token_sha256": "37fcb8bf9c13dcbc7a507960bf9f233cc775ff513f1d70c3e6dd3055b4f62f9b",
+          "token_matches": true
+        }
+      ],
+      "token_derivation_matches": true,
+      "wallet_token_side_matches": true
+    },
+    {
+      "block_time_matches": true,
+      "block_ts": 1781619565,
+      "matching_roles": [
+        "order_owner"
+      ],
+      "matching_wallet_legs": 1,
+      "panel_event": 15,
+      "raw_side": "BUY",
+      "raw_ts": 1781619565,
+      "receipt_sha256": "8fdaab1acb27a98eaa2000cc34436b89827c0e5be9b1c35c616f268edabc0fdb",
+      "receipt_success": true,
+      "reference": {
+        "asset": "37990501174735137591517735526095322438389460857906592211963839262045167211887",
+        "conditionId": "0xe2ecd1105d08fef39596807f54d6620cdac6080000e49ecf901f82fd686a6e5e",
+        "outcome_index": 0,
+        "reference_payouts": [
+          1.0,
+          0.0
+        ],
+        "resolution_ts": 1782312964,
+        "side": "BUY",
+        "trade_ts": 1781619565,
+        "transaction_hash": "0x7feda89884388f044c80e4d26db478b75ca513db4a2c507a34f048a0a7311c0a",
+        "wallet_sha256": "539c7b6ad417d39689f0baad40d24438cf7dfdb8002a397c949deae97ce79a80"
+      },
+      "settlement": {
+        "chain_resolution_ts": 1782312964,
+        "clock_matches": true,
+        "event_sha256": "2c496a352b26b90045e9a5b0e82b2063c81113a35d544d3ee165a19835132a6e",
+        "payouts": [
+          1.0,
+          0.0
+        ],
+        "payouts_match": true,
+        "reference_payouts": [
+          1.0,
+          0.0
+        ],
+        "reported_resolution_ts": 1782312964
+      },
+      "token_derivation": [
+        {
+          "derived_token_sha256": "a7a11d26e020ce918229e165255582413fe4cb63d97c1d37769c8ea5a6166e4d",
+          "outcome_index": 0,
+          "parameter_block": "0x54813b7",
+          "raw_token_sha256": "a7a11d26e020ce918229e165255582413fe4cb63d97c1d37769c8ea5a6166e4d",
+          "token_matches": true
+        }
+      ],
+      "token_derivation_matches": true,
+      "wallet_token_side_matches": true
+    }
+  ],
+  "generated_at": "2026-10-24T23:10:57+00:00",
+  "matches": {
+    "block_time_matches": 15,
+    "receipt_success": 15,
+    "token_derivation_matches": 15,
+    "wallet_token_side_matches": 15
+  },
+  "n_events": 15,
+  "n_source_wallets": 15,
+  "producer_sha256": "cc895cd581d9db0cc203043627eda32fbf4214c9c7d5b2078b33e269a5cf509b",
+  "reference_head_block": 96113711,
+  "reference_spec_sha256": "04cb7f6fb88360df67d078ccd1074475730a59ea2e84cea7d1afcaa0f1519d2a",
+  "run_status": "completed",
+  "schema_version": 1,
+  "scope": "Recheck from public transaction and minimized source specifications; no author wallet histories or SQLite stores.",
+  "settlement_matches": {
+    "clock_matches": 15,
+    "payouts_match": 15
+  }
+}

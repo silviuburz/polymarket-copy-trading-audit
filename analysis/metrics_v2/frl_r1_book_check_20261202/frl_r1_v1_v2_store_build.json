@@ -1,0 +1,14 @@
+{
+ "counts": {
+  "wallets": 1054,
+  "complete": 1049,
+  "trade_events": 8418384,
+  "resolution_events": 4773978
+ },
+ "overlay": {
+  "v1_rows": 3,
+  "mapped": 3,
+  "unmatched": 0,
+  "path": "STRICT_CLOCK_RECONCILIATION_v2.json"
+ }
+}

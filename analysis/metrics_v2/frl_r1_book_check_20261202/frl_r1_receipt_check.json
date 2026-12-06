@@ -1,0 +1,239 @@
+{
+ "prespecification_commit": "18755d8",
+ "section": "3.2",
+ "deviation": "D2 (Data API v2 market feed)",
+ "seed": 20261202,
+ "pool_size": 282,
+ "rpc": "https://polygon.gateway.tenderly.co",
+ "salt": "sha256(str(seed))",
+ "created_utc": "2026-12-02T16:15:30Z",
+ "summary": {
+  "status_ok": 20,
+  "block_time_equals_feed": 20,
+  "buyer_received_token": 20,
+  "received_at_least_feed_size": 20,
+  "received_equals_feed_size": 18
+ },
+ "checks": [
+  {
+   "tx_sha256": "a235e960ca2a877c7148c95a63139642819657f415793adec1530d153ff173aa",
+   "block": 88635287,
+   "feed_price": 0.9988409208,
+   "feed_size": 1612.09,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "596a50660e20d3739cb29ce7eb80471c6b328eb387a95a6304284b18b5012c59",
+   "block": 88742813,
+   "feed_price": 0.99,
+   "feed_size": 5.0,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "dad68a0097aa6e8b02fb4fbdb0f5ea96933072c67470db1bad5c05db69146b34",
+   "block": 87447690,
+   "feed_price": 0.9800779221,
+   "feed_size": 385.0,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "b85dc1568aa3fa2c1a94e6a68e60ca38bebec9923ea3bfc80f071cb6f6719e33",
+   "block": 90109196,
+   "feed_price": 0.1,
+   "feed_size": 100.0,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "52ba4c0d9d40165ba5a408009c9b711d9feafe710062594105c345c61a274e53",
+   "block": 90109353,
+   "feed_price": 0.017,
+   "feed_size": 20.0,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "649313dedb0c254d34b3e9bc40712dbcb685863b8795644885cd7fd1dcbe3f17",
+   "block": 88846365,
+   "feed_price": 0.999,
+   "feed_size": 75.0,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "fb4a9635e452b1e821a2075ea05227e3fd638a77b7f3ad3f71449414eaff43f9",
+   "block": 88858973,
+   "feed_price": 0.999,
+   "feed_size": 100.0,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "db974e8cfc4aaf4621e908dff40ed5438ab90699f56f01b71d9155a171243f48",
+   "block": 87448987,
+   "feed_price": 0.972,
+   "feed_size": 24.0,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "18a750de774056680793665afd84d37da41a45e590199eb4d95f2351430a099f",
+   "block": 90109245,
+   "feed_price": 0.031,
+   "feed_size": 19.0,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": false
+  },
+  {
+   "tx_sha256": "f3109dc354415ebc7b810b3cdca2e28dc61789316b691e0b41736c19405fa7de",
+   "block": 87449012,
+   "feed_price": 0.975,
+   "feed_size": 24.24612,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "5336917f31a7dfd7c31bcfd772f90a76ef179c9a31a8679b7567472a645accea",
+   "block": 90109251,
+   "feed_price": 0.0300000035,
+   "feed_size": 5.639166,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "d7396e57dbf5e03f1ce8bf6d799e63457673aa0e4459847a79b77908d310373e",
+   "block": 87447337,
+   "feed_price": 0.97,
+   "feed_size": 709.43,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": false
+  },
+  {
+   "tx_sha256": "2505229ecb1583c7426bad81da485ad9d6d6b732e03fa42c5d00b89a6b461439",
+   "block": 90109219,
+   "feed_price": 0.041,
+   "feed_size": 14.0,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "eeb9b7ce5d3e8fe56e2575e90344d245695bd37e7977c7e5bf88d80633be10c6",
+   "block": 87360490,
+   "feed_price": 0.99,
+   "feed_size": 5.0,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "7756e867720847db88e92ddbc81cc4a0e13b9a7fc1fd6bf40ce5752733d5823f",
+   "block": 88647389,
+   "feed_price": 0.78,
+   "feed_size": 50.0,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "05f82387b90a3a9cb0e6ab53f8943f5b0cc45aa293cd92a3a133517435de2eb3",
+   "block": 90259886,
+   "feed_price": 0.999,
+   "feed_size": 100.1,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "d7cf3c24b3b6a7f3156451f5816e564abb906446467c585b4a5408fc37a941a6",
+   "block": 89597848,
+   "feed_price": 0.999,
+   "feed_size": 1.0,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "75cc8a5f0d705936f61f07441ca2d4b0b67257774e83cc0ad98521c76b5fe003",
+   "block": 89943672,
+   "feed_price": 0.999,
+   "feed_size": 100.1,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "1cf050b57418a3e4cecc6a78f33714c7355797c6e8e84b917a344111ce48b9b7",
+   "block": 88646572,
+   "feed_price": 0.74,
+   "feed_size": 5.87,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  },
+  {
+   "tx_sha256": "d9dbaddccdbaa921c2811156b7189fe39eb5610eb7231037877cc20f54787b15",
+   "block": 87308793,
+   "feed_price": 0.999,
+   "feed_size": 121.12,
+   "status_ok": true,
+   "block_time_equals_feed": true,
+   "buyer_received_token": true,
+   "received_at_least_feed_size": true,
+   "received_equals_feed_size": true
+  }
+ ]
+}

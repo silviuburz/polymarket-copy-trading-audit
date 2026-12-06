@@ -1,0 +1,24 @@
+{
+ "prespecification_commit": "18755d8",
+ "section": "8",
+ "created_utc": "2026-12-02T17:40:47.143536+00:00",
+ "inputs": {
+  "ledger_sha256": "3c7d95a4669819797056d629d336de311f29e6b5ab7743c3b43e9ba9b33a3843",
+  "evidence_sha256": "fe933d4ef3129352220cc5bffec8199c6544b6cf56d152b43d7b46dc17704556"
+ },
+ "n": 1470,
+ "pct_mid_below_leader": 92.38095238095238,
+ "pct_mid_plus_premium_below_leader": 86.39455782312925,
+ "elapsed_leader_buy_to_t_p_minutes": {
+  "median": 84.54166666666666,
+  "p25": 70.68333333333334,
+  "p75": 100.88333333333334,
+  "p10": 64.65,
+  "p90": 113.85,
+  "max": 119.95
+ },
+ "target_entry_to_t_p_minutes": {
+  "median": 24.541666666666668,
+  "p90": 53.85
+ }
+}

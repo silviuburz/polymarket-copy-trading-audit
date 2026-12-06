@@ -1,0 +1,91 @@
+{
+ "exploratory": true,
+ "prespecification_commit": "18755d8",
+ "section": "6.2",
+ "created_utc": "2026-12-02T23:00:29.948173+00:00",
+ "compared_wallets": 1052,
+ "groups": {
+  "complete": {
+   "wallets": 1049,
+   "bands": {
+    "avgPrice_equal_1e-6": 674157,
+    "avgPrice_larger": 315887,
+    "avgPrice_v2_equals_v1_rounded_4dp": 1073483,
+    "avgPrice_v2_equals_v1_truncated_4dp": 1398779,
+    "avgPrice_within_0.01_cent": 775182,
+    "avgPrice_within_0.05_cent": 133482,
+    "avgPrice_within_0.5_cent": 535745,
+    "avgPrice_within_1_cent": 318124,
+    "both": 2752577,
+    "totalBought_equal_1e-6": 1851769,
+    "totalBought_larger": 37368,
+    "totalBought_within_0.1_pct": 265198,
+    "totalBought_within_10_pct": 274520,
+    "totalBought_within_1_pct": 323722
+   },
+   "v1_only": {
+    "lost": 39406,
+    "n": 56379,
+    "status_none": 56379,
+    "sum_avgPrice": 15658.737454000002,
+    "sum_brier": 8938.56199064049,
+    "won": 16973
+   },
+   "v2_only": {
+    "lost": 816728,
+    "n": 1325408,
+    "status_CLOSED": 1006990,
+    "status_REDEEMABLE": 318418,
+    "sum_avgPrice": 552142.4927999969,
+    "sum_brier": 168723.00577228147,
+    "won": 508680
+   },
+   "both_v2_rows": {
+    "lost": 1227414,
+    "n": 2752577,
+    "status_CLOSED": 2746500,
+    "status_REDEEMABLE": 6077,
+    "sum_avgPrice": 1446255.7467999835,
+    "sum_brier": 371733.228867024,
+    "won": 1525163
+   }
+  },
+  "incomplete": {
+   "wallets": 3,
+   "bands": {
+    "avgPrice_equal_1e-6": 16886,
+    "avgPrice_larger": 156529,
+    "avgPrice_v2_equals_v1_rounded_4dp": 17781,
+    "avgPrice_v2_equals_v1_truncated_4dp": 17877,
+    "avgPrice_within_0.01_cent": 1754,
+    "avgPrice_within_0.05_cent": 2133,
+    "avgPrice_within_0.5_cent": 48514,
+    "avgPrice_within_1_cent": 67484,
+    "both": 293300,
+    "totalBought_equal_1e-6": 181732,
+    "totalBought_larger": 28,
+    "totalBought_within_0.1_pct": 64625,
+    "totalBought_within_10_pct": 38483,
+    "totalBought_within_1_pct": 8432
+   },
+   "v1_only": {},
+   "v2_only": {
+    "lost": 200360,
+    "n": 402693,
+    "status_CLOSED": 402692,
+    "status_REDEEMABLE": 1,
+    "sum_avgPrice": 204786.2723000007,
+    "sum_brier": 68585.33367449055,
+    "won": 202333
+   },
+   "both_v2_rows": {
+    "lost": 144581,
+    "n": 293300,
+    "status_CLOSED": 293300,
+    "sum_avgPrice": 152833.03059999854,
+    "sum_brier": 44631.48461272026,
+    "won": 148719
+   }
+  }
+ }
+}

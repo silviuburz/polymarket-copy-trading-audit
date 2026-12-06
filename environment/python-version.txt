@@ -1,0 +1,2 @@
+Reference environment: CPython 3.12.3
+Compatibility validation: CPython 3.13.1

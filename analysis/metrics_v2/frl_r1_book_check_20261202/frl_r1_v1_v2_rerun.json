@@ -1,0 +1,53 @@
+{
+ "prespecification_commit": "18755d8",
+ "section": "6.2",
+ "created_utc": "2026-12-02T22:57:07.628305+00:00",
+ "case_id": "429256d126707839559b13a2",
+ "first_exit": {
+  "fill_out_of_bounds": 6865,
+  "no_quote_in_archived_or_captured_search": 424,
+  "accepted": 1416,
+  "cap_suppressed": 393,
+  "settlement_proximity": 5063,
+  "no_quote_before_common_settlement": 30,
+  "missing_common_condition_status_1": 13
+ },
+ "daily_top_ten_jaccard": {
+  "days": 60,
+  "mean": 0.8146464646464647,
+  "minimum": 0.6666666666666666,
+  "days_identical": 13
+ },
+ "distinct_selected_wallets": {
+  "v1": 22,
+  "new": 18
+ },
+ "accepted_follows": {
+  "v1": 1470,
+  "new": 1410,
+  "both": 1394,
+  "v1_only": 76,
+  "new_only": 16
+ },
+ "stub": {
+  "n": 1410,
+  "leaders": 12,
+  "mean_pct": 21.26738574468085,
+  "ci95": [
+   10.8223224177238,
+   31.712449071637902
+  ],
+  "effective_hhi": 2.2457961217910336
+ },
+ "stub_equal_leader_pct": 15.184788850007516,
+ "floor": {
+  "n": 1410,
+  "leaders": 12,
+  "mean_pct": -0.6792287945734558,
+  "ci95": [
+   -2.9545480438916254,
+   1.5960904547447141
+  ]
+ },
+ "floor_equal_leader_pct": 7.943144626725499
+}

@@ -1,0 +1,19 @@
+{
+  "figure": "fig_policy_timeline",
+  "producer": {
+    "path": "docs/research/paper_copy_trading/submission/figures/scripts/make_corrected_figures.py",
+    "sha256": "fee0053eb13f3fd1ef691dba60f9ec15341ba032d6d36e0186fcf5878c011107"
+  },
+  "scope": "Plotted numerical data derive from these immediate artifacts and the supplied function. Axis ticks, layout, and policy annotations are declared in the producer.",
+  "inputs": [],
+  "outputs": [
+    {
+      "path": "docs/research/paper_copy_trading/submission/figures/fig_policy_timeline.pdf",
+      "sha256": "369a473acb4af6a127583ffbd60d818acd3ef27042d865589210d6368454f433"
+    },
+    {
+      "path": "docs/research/paper_copy_trading/submission/figures/fig_policy_timeline.png",
+      "sha256": "d8797a6cd104ce333c02091429f3b3d0fb2a6b22d41806b32fea25fed83f21f3"
+    }
+  ]
+}

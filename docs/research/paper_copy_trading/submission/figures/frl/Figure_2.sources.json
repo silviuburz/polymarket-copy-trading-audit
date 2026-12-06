@@ -1,0 +1,28 @@
+{
+  "figure": "Figure_2",
+  "producer": {
+    "path": "docs/research/paper_copy_trading/submission/figures/scripts/make_frl_figures.py",
+    "sha256": "b3ac3d54aa32a16bf9cd2ce6858092cdcc05b312cb460881725ed34a3c13505f"
+  },
+  "plotting_module": {
+    "path": "docs/research/paper_copy_trading/submission/figures/scripts/make_corrected_figures.py",
+    "sha256": "fee0053eb13f3fd1ef691dba60f9ec15341ba032d6d36e0186fcf5878c011107"
+  },
+  "scope": "Order-book coverage at the price observation and returns on the usable books under rule R1, read from the order-book summary of the Part 2 checks; the same values are in Tables E.1 and E.2.",
+  "inputs": [
+    {
+      "path": "analysis/metrics_v2/frl_r1_book_check_20261202/frl_r1_book_check_summary.json",
+      "sha256": "b6d931953375847c88fa9d2979067b156b8d885a434396ad08aa4f698531ec74"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "docs/research/paper_copy_trading/submission/figures/frl/Figure_2.pdf",
+      "sha256": "404fb9cca234bfaedb21f2bff8005d93f908f33dd4225ba7ad2a2b4c016ebaff"
+    },
+    {
+      "path": "docs/research/paper_copy_trading/submission/figures/frl/Figure_2.png",
+      "sha256": "9b38d632ce5934a134bf5d45e785e09b6c0bd0b7149c1d7f7780dd7c330b5854"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "definitions": {
+    "count_share_benchmark": "premium divided by selected-skilled event share; exact only if skill status and fill-price support factor independently of dynamic leader selection",
+    "global_linear_fit": "OLS line through all prevalence-specific mean cells; descriptive when the curve is nonlinear",
+    "reported_crossing": "first adjacent sign crossing of the prevalence-specific mean curve",
+    "uncertainty": "paired-seed bootstrap resamples complete seeds and preserves all edge cells within a seed"
+  },
+  "generated_at": "2026-07-13T01:48:57+00:00",
+  "n_bootstrap": 10000,
+  "prevalence_audits": [
+    {
+      "global_linear_fit": {
+        "crossing_pp": 4.359132,
+        "intercept_return_pct": -1.051101,
+        "r_squared": 0.980962,
+        "slope_return_pp_per_edge_pp": 0.241126
+      },
+      "mean_curve_crossings_pp": [
+        3.52774
+      ],
+      "mean_curve_is_monotone_nondecreasing": true,
+      "paired_seed_bootstrap": {
+        "first_crossing_ci95_pp": [
+          0.371103,
+          11.256785
+        ],
+        "first_crossing_median_pp": 3.821767,
+        "n_bootstrap": 10000,
+        "n_complete_seeds": 20,
+        "n_with_crossing": 9380,
+        "rng_seed": 20260712,
+        "share_with_multiple_crossings": 0.0,
+        "share_without_crossing": 0.062
+      },
+      "prevalence": 0.1,
+      "prevalence_pct": 10.0,
+      "random_selection_benchmark_crossing_pp": 10.0,
+      "selected_count_share_benchmark_crossing_pp": 9.771617
+    },
+    {
+      "global_linear_fit": {
+        "crossing_pp": 0.978939,
+        "intercept_return_pct": -0.619405,
+        "r_squared": 0.984195,
+        "slope_return_pp_per_edge_pp": 0.63273
+      },
+      "mean_curve_crossings_pp": [
+        1.10364
+      ],
+      "mean_curve_is_monotone_nondecreasing": true,
+      "paired_seed_bootstrap": {
+        "first_crossing_ci95_pp": [
+          0.129269,
+          3.0406
+        ],
+        "first_crossing_median_pp": 1.198132,
+        "n_bootstrap": 10000,
+        "n_complete_seeds": 20,
+        "n_with_crossing": 9452,
+        "rng_seed": 20260713,
+        "share_with_multiple_crossings": 0.0,
+        "share_without_crossing": 0.0548
+      },
+      "prevalence": 0.3,
+      "prevalence_pct": 30.0,
+      "random_selection_benchmark_crossing_pp": 3.333333,
+      "selected_count_share_benchmark_crossing_pp": 3.349115
+    },
+    {
+      "global_linear_fit": {
+        "crossing_pp": 0.64107,
+        "intercept_return_pct": -0.641549,
+        "r_squared": 0.994724,
+        "slope_return_pp_per_edge_pp": 1.000747
+      },
+      "mean_curve_crossings_pp": [
+        0.813555
+      ],
+      "mean_curve_is_monotone_nondecreasing": true,
+      "paired_seed_bootstrap": {
+        "first_crossing_ci95_pp": [
+          0.097866,
+          2.04063
+        ],
+        "first_crossing_median_pp": 0.857067,
+        "n_bootstrap": 10000,
+        "n_complete_seeds": 20,
+        "n_with_crossing": 9472,
+        "rng_seed": 20260714,
+        "share_with_multiple_crossings": 0.0,
+        "share_without_crossing": 0.0528
+      },
+      "prevalence": 0.5,
+      "prevalence_pct": 50.0,
+      "random_selection_benchmark_crossing_pp": 2.0,
+      "selected_count_share_benchmark_crossing_pp": 1.993045
+    },
+    {
+      "global_linear_fit": {
+        "crossing_pp": 0.036479,
+        "intercept_return_pct": -0.076979,
+        "r_squared": 0.994257,
+        "slope_return_pp_per_edge_pp": 2.110246
+      },
+      "mean_curve_crossings_pp": [
+        0.454503
+      ],
+      "mean_curve_is_monotone_nondecreasing": true,
+      "paired_seed_bootstrap": {
+        "first_crossing_ci95_pp": [
+          0.056334,
+          1.006982
+        ],
+        "first_crossing_median_pp": 0.476276,
+        "n_bootstrap": 10000,
+        "n_complete_seeds": 20,
+        "n_with_crossing": 9437,
+        "rng_seed": 20260715,
+        "share_with_multiple_crossings": 0.0,
+        "share_without_crossing": 0.0563
+      },
+      "prevalence": 1.0,
+      "prevalence_pct": 100.0,
+      "random_selection_benchmark_crossing_pp": 1.0,
+      "selected_count_share_benchmark_crossing_pp": 1.0
+    }
+  ],
+  "source": "analysis/metrics_v2/wi207_breakeven_prevalence_grid.json",
+  "source_sha256": "493257b389e8c24f49a28d8bbb607ffa8592440153fca34608efe0279b759b67"
+}

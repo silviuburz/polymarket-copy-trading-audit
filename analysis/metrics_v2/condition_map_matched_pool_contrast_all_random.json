@@ -1,0 +1,2758 @@
+{
+  "definitions": {
+    "exact_match": "pool mean within each common (conditionId, outcome_side), retaining all per-leader follows",
+    "sample": "oracle_history events with mid + 0.01 <= 1; no fill clamp",
+    "standardization": "calendar month x 0.05 mid-price bin; random means weighted to leader stratum shares"
+  },
+  "exact_market_side": {
+    "absolute_entry_time_gap_hours": {
+      "ci95": [
+        439.958761,
+        1025.466334
+      ],
+      "mean": 732.712547,
+      "n": 55,
+      "sd": 1082.91816,
+      "se": 146.020655
+    },
+    "aggregation": "equal-weighted pool mean within each common market-side cell",
+    "duplicate_rows_beyond_first": {
+      "leader": 518,
+      "random": 72
+    },
+    "leader_common_support_share": 0.020751,
+    "leader_equal_market_side_returns": {
+      "ci95": [
+        -46.570215,
+        21.205264
+      ],
+      "mean": -12.682476,
+      "n": 55,
+      "sd": 125.353284,
+      "se": 16.902633
+    },
+    "leader_observation_weighted_returns": {
+      "ci95": [
+        -26.076309,
+        24.59209
+      ],
+      "mean": -0.74211,
+      "n": 79,
+      "sd": 113.105267,
+      "se": 12.725337
+    },
+    "leader_observations_on_common_support": 79,
+    "mid_price_difference_leader_minus_random": {
+      "ci95": [
+        -0.059798,
+        0.053355
+      ],
+      "mean": -0.003222,
+      "n": 55,
+      "sd": 0.209281,
+      "se": 0.02822
+    },
+    "n_pairs": 55,
+    "paired_difference_leader_minus_random_pp": {
+      "ci95": [
+        -13.028984,
+        29.607555
+      ],
+      "mean": 8.289285,
+      "n": 55,
+      "sd": 78.857873,
+      "se": 10.633193
+    },
+    "random_common_support_share": 0.038674,
+    "random_equal_market_side_returns": {
+      "ci95": [
+        -43.389276,
+        1.445754
+      ],
+      "mean": -20.971761,
+      "n": 55,
+      "sd": 82.924066,
+      "se": 11.181479
+    },
+    "random_observation_weighted_returns": {
+      "ci95": [
+        -44.568381,
+        -0.197579
+      ],
+      "mean": -22.38298,
+      "n": 56,
+      "sd": 82.84263,
+      "se": 11.070312
+    },
+    "random_observations_on_common_support": 56
+  },
+  "generated_at": "2026-07-13T01:10:39+00:00",
+  "month_price_standardized": {
+    "leader_common_support_share": 0.520357,
+    "leader_n_on_common_support": 1981,
+    "leader_standardized_mean_pct": -14.782962,
+    "n_common_strata": 218,
+    "random_common_support_share": 0.837707,
+    "random_n_on_common_support": 1213,
+    "random_standardized_to_leader_mean_pct": -12.77891,
+    "standardized_difference_leader_minus_random_pp": -2.004052,
+    "strata": [
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 17,
+        "leader_weight": 0.00858152,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2024-07",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 53.374233,
+        "leader_n": 8,
+        "leader_weight": 0.00403836,
+        "mid_price_bin": [
+          0.05,
+          0.1
+        ],
+        "month": "2024-07",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.2,
+          0.25
+        ],
+        "month": "2024-07",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 19.184712,
+        "leader_n": 6,
+        "leader_weight": 0.00302877,
+        "mid_price_bin": [
+          0.8,
+          0.85
+        ],
+        "month": "2024-07",
+        "random_mean_pct": 18.343195,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 2.380184,
+        "leader_n": 26,
+        "leader_weight": 0.01312468,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2024-07",
+        "random_mean_pct": 5.540897,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 19,
+        "leader_weight": 0.00959112,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2024-08",
+        "random_mean_pct": -100.0,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": 131.512821,
+        "leader_n": 6,
+        "leader_weight": 0.00302877,
+        "mid_price_bin": [
+          0.25,
+          0.3
+        ],
+        "month": "2024-08",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 9,
+        "leader_weight": 0.00454316,
+        "mid_price_bin": [
+          0.45,
+          0.5
+        ],
+        "month": "2024-08",
+        "random_mean_pct": 106.06961,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -29.689047,
+        "leader_n": 11,
+        "leader_weight": 0.00555275,
+        "mid_price_bin": [
+          0.5,
+          0.55
+        ],
+        "month": "2024-08",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -42.508573,
+        "leader_n": 9,
+        "leader_weight": 0.00454316,
+        "mid_price_bin": [
+          0.55,
+          0.6
+        ],
+        "month": "2024-08",
+        "random_mean_pct": 75.438596,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -20.287093,
+        "leader_n": 4,
+        "leader_weight": 0.00201918,
+        "mid_price_bin": [
+          0.6,
+          0.65
+        ],
+        "month": "2024-08",
+        "random_mean_pct": 55.03876,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -76.019185,
+        "leader_n": 6,
+        "leader_weight": 0.00302877,
+        "mid_price_bin": [
+          0.65,
+          0.7
+        ],
+        "month": "2024-08",
+        "random_mean_pct": 48.148148,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -14.24001,
+        "leader_n": 12,
+        "leader_weight": 0.00605755,
+        "mid_price_bin": [
+          0.75,
+          0.8
+        ],
+        "month": "2024-08",
+        "random_mean_pct": 25.786164,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 0.621144,
+        "leader_n": 12,
+        "leader_weight": 0.00605755,
+        "mid_price_bin": [
+          0.8,
+          0.85
+        ],
+        "month": "2024-08",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 5.618936,
+        "leader_n": 27,
+        "leader_weight": 0.01362948,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2024-08",
+        "random_mean_pct": 7.92279,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": -0.591537,
+        "leader_n": 47,
+        "leader_weight": 0.02372539,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2024-08",
+        "random_mean_pct": 2.828443,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 29,
+        "leader_weight": 0.01463907,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2024-09",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 40.873016,
+        "leader_n": 4,
+        "leader_weight": 0.00201918,
+        "mid_price_bin": [
+          0.3,
+          0.35
+        ],
+        "month": "2024-09",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -31.498829,
+        "leader_n": 5,
+        "leader_weight": 0.00252398,
+        "mid_price_bin": [
+          0.55,
+          0.6
+        ],
+        "month": "2024-09",
+        "random_mean_pct": 70.940171,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.6,
+          0.65
+        ],
+        "month": "2024-09",
+        "random_mean_pct": 52.671756,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 5.244785,
+        "leader_n": 7,
+        "leader_weight": 0.00353357,
+        "mid_price_bin": [
+          0.65,
+          0.7
+        ],
+        "month": "2024-09",
+        "random_mean_pct": 41.843972,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 0.909972,
+        "leader_n": 4,
+        "leader_weight": 0.00201918,
+        "mid_price_bin": [
+          0.7,
+          0.75
+        ],
+        "month": "2024-09",
+        "random_mean_pct": 37.931034,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -16.130851,
+        "leader_n": 6,
+        "leader_weight": 0.00302877,
+        "mid_price_bin": [
+          0.75,
+          0.8
+        ],
+        "month": "2024-09",
+        "random_mean_pct": -36.305732,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -2.539655,
+        "leader_n": 7,
+        "leader_weight": 0.00353357,
+        "mid_price_bin": [
+          0.85,
+          0.9
+        ],
+        "month": "2024-09",
+        "random_mean_pct": 16.27907,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 4.177237,
+        "leader_n": 5,
+        "leader_weight": 0.00252398,
+        "mid_price_bin": [
+          0.35,
+          0.4
+        ],
+        "month": "2024-10",
+        "random_mean_pct": 173.972603,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -11.638296,
+        "leader_n": 7,
+        "leader_weight": 0.00353357,
+        "mid_price_bin": [
+          0.6,
+          0.65
+        ],
+        "month": "2024-10",
+        "random_mean_pct": 55.03876,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -2.809496,
+        "leader_n": 6,
+        "leader_weight": 0.00302877,
+        "mid_price_bin": [
+          0.65,
+          0.7
+        ],
+        "month": "2024-10",
+        "random_mean_pct": 45.985401,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -24.498325,
+        "leader_n": 9,
+        "leader_weight": 0.00454316,
+        "mid_price_bin": [
+          0.7,
+          0.75
+        ],
+        "month": "2024-10",
+        "random_mean_pct": 34.228188,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -7.522707,
+        "leader_n": 11,
+        "leader_weight": 0.00555275,
+        "mid_price_bin": [
+          0.75,
+          0.8
+        ],
+        "month": "2024-10",
+        "random_mean_pct": 25.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -6.721863,
+        "leader_n": 9,
+        "leader_weight": 0.00454316,
+        "mid_price_bin": [
+          0.8,
+          0.85
+        ],
+        "month": "2024-10",
+        "random_mean_pct": 21.229933,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 6.576493,
+        "leader_n": 17,
+        "leader_weight": 0.00858152,
+        "mid_price_bin": [
+          0.85,
+          0.9
+        ],
+        "month": "2024-10",
+        "random_mean_pct": 12.161979,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": 6.767538,
+        "leader_n": 18,
+        "leader_weight": 0.00908632,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2024-10",
+        "random_mean_pct": 9.289617,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 20,
+        "leader_weight": 0.01009591,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2024-11",
+        "random_mean_pct": -100.0,
+        "random_n": 10
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 7,
+        "leader_weight": 0.00353357,
+        "mid_price_bin": [
+          0.05,
+          0.1
+        ],
+        "month": "2024-11",
+        "random_mean_pct": -100.0,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": -10.714286,
+        "leader_n": 7,
+        "leader_weight": 0.00353357,
+        "mid_price_bin": [
+          0.1,
+          0.15
+        ],
+        "month": "2024-11",
+        "random_mean_pct": 404.908836,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.15,
+          0.2
+        ],
+        "month": "2024-11",
+        "random_mean_pct": 66.666667,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": 77.304965,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.25,
+          0.3
+        ],
+        "month": "2024-11",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.3,
+          0.35
+        ],
+        "month": "2024-11",
+        "random_mean_pct": 203.030303,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.35,
+          0.4
+        ],
+        "month": "2024-11",
+        "random_mean_pct": -100.0,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.4,
+          0.45
+        ],
+        "month": "2024-11",
+        "random_mean_pct": -100.0,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -27.536232,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.45,
+          0.5
+        ],
+        "month": "2024-11",
+        "random_mean_pct": 25.493746,
+        "random_n": 5
+      },
+      {
+        "leader_mean_pct": 42.551076,
+        "leader_n": 4,
+        "leader_weight": 0.00201918,
+        "mid_price_bin": [
+          0.5,
+          0.55
+        ],
+        "month": "2024-11",
+        "random_mean_pct": -100.0,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.55,
+          0.6
+        ],
+        "month": "2024-11",
+        "random_mean_pct": -3.485364,
+        "random_n": 7
+      },
+      {
+        "leader_mean_pct": -27.142092,
+        "leader_n": 6,
+        "leader_weight": 0.00302877,
+        "mid_price_bin": [
+          0.65,
+          0.7
+        ],
+        "month": "2024-11",
+        "random_mean_pct": -11.97621,
+        "random_n": 5
+      },
+      {
+        "leader_mean_pct": 3.364616,
+        "leader_n": 4,
+        "leader_weight": 0.00201918,
+        "mid_price_bin": [
+          0.7,
+          0.75
+        ],
+        "month": "2024-11",
+        "random_mean_pct": 36.054422,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 28.719906,
+        "leader_n": 5,
+        "leader_weight": 0.00252398,
+        "mid_price_bin": [
+          0.75,
+          0.8
+        ],
+        "month": "2024-11",
+        "random_mean_pct": 27.388535,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -40.998329,
+        "leader_n": 4,
+        "leader_weight": 0.00201918,
+        "mid_price_bin": [
+          0.8,
+          0.85
+        ],
+        "month": "2024-11",
+        "random_mean_pct": 20.481928,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 2.854107,
+        "leader_n": 25,
+        "leader_weight": 0.01261989,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2024-11",
+        "random_mean_pct": 9.289617,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 1.578983,
+        "leader_n": 32,
+        "leader_weight": 0.01615346,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2024-11",
+        "random_mean_pct": 2.015949,
+        "random_n": 6
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 7,
+        "leader_weight": 0.00353357,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2024-12",
+        "random_mean_pct": -68.75,
+        "random_n": 64
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.05,
+          0.1
+        ],
+        "month": "2024-12",
+        "random_mean_pct": 392.296919,
+        "random_n": 8
+      },
+      {
+        "leader_mean_pct": 233.333333,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.1,
+          0.15
+        ],
+        "month": "2024-12",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.15,
+          0.2
+        ],
+        "month": "2024-12",
+        "random_mean_pct": -100.0,
+        "random_n": 7
+      },
+      {
+        "leader_mean_pct": 138.095238,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.2,
+          0.25
+        ],
+        "month": "2024-12",
+        "random_mean_pct": -39.209726,
+        "random_n": 7
+      },
+      {
+        "leader_mean_pct": 217.460317,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.3,
+          0.35
+        ],
+        "month": "2024-12",
+        "random_mean_pct": 125.144421,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.35,
+          0.4
+        ],
+        "month": "2024-12",
+        "random_mean_pct": -41.429204,
+        "random_n": 9
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.4,
+          0.45
+        ],
+        "month": "2024-12",
+        "random_mean_pct": 22.780788,
+        "random_n": 13
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.5,
+          0.55
+        ],
+        "month": "2024-12",
+        "random_mean_pct": -26.564989,
+        "random_n": 18
+      },
+      {
+        "leader_mean_pct": -5.437352,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.65,
+          0.7
+        ],
+        "month": "2024-12",
+        "random_mean_pct": 2.807804,
+        "random_n": 20
+      },
+      {
+        "leader_mean_pct": 34.929989,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.7,
+          0.75
+        ],
+        "month": "2024-12",
+        "random_mean_pct": 5.861363,
+        "random_n": 18
+      },
+      {
+        "leader_mean_pct": 1.968856,
+        "leader_n": 5,
+        "leader_weight": 0.00252398,
+        "mid_price_bin": [
+          0.75,
+          0.8
+        ],
+        "month": "2024-12",
+        "random_mean_pct": -1.511334,
+        "random_n": 21
+      },
+      {
+        "leader_mean_pct": -10.731991,
+        "leader_n": 4,
+        "leader_weight": 0.00201918,
+        "mid_price_bin": [
+          0.8,
+          0.85
+        ],
+        "month": "2024-12",
+        "random_mean_pct": 8.00516,
+        "random_n": 10
+      },
+      {
+        "leader_mean_pct": -6.560985,
+        "leader_n": 6,
+        "leader_weight": 0.00302877,
+        "mid_price_bin": [
+          0.85,
+          0.9
+        ],
+        "month": "2024-12",
+        "random_mean_pct": -16.102102,
+        "random_n": 8
+      },
+      {
+        "leader_mean_pct": 0.024707,
+        "leader_n": 17,
+        "leader_weight": 0.00858152,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2024-12",
+        "random_mean_pct": -14.271372,
+        "random_n": 10
+      },
+      {
+        "leader_mean_pct": -3.613728,
+        "leader_n": 18,
+        "leader_weight": 0.00908632,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2024-12",
+        "random_mean_pct": 1.614503,
+        "random_n": 17
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 14,
+        "leader_weight": 0.00706714,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2025-01",
+        "random_mean_pct": -100.0,
+        "random_n": 28
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.05,
+          0.1
+        ],
+        "month": "2025-01",
+        "random_mean_pct": -100.0,
+        "random_n": 7
+      },
+      {
+        "leader_mean_pct": 222.580645,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.25,
+          0.3
+        ],
+        "month": "2025-01",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 135.294118,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.4,
+          0.45
+        ],
+        "month": "2025-01",
+        "random_mean_pct": 55.227652,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": 96.078431,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.5,
+          0.55
+        ],
+        "month": "2025-01",
+        "random_mean_pct": 87.062937,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -18.032787,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.55,
+          0.6
+        ],
+        "month": "2025-01",
+        "random_mean_pct": -56.140351,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": -23.664122,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.6,
+          0.65
+        ],
+        "month": "2025-01",
+        "random_mean_pct": -48.320413,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": 43.884892,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.65,
+          0.7
+        ],
+        "month": "2025-01",
+        "random_mean_pct": 8.488711,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": 33.333333,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.7,
+          0.75
+        ],
+        "month": "2025-01",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 26.72482,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.75,
+          0.8
+        ],
+        "month": "2025-01",
+        "random_mean_pct": -34.640523,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 19.80631,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.8,
+          0.85
+        ],
+        "month": "2025-01",
+        "random_mean_pct": -39.357186,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 11.358575,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.85,
+          0.9
+        ],
+        "month": "2025-01",
+        "random_mean_pct": 14.300643,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 6.693521,
+        "leader_n": 8,
+        "leader_weight": 0.00403836,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2025-01",
+        "random_mean_pct": -19.472558,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": 1.301956,
+        "leader_n": 17,
+        "leader_weight": 0.00858152,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2025-01",
+        "random_mean_pct": 0.912212,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 27,
+        "leader_weight": 0.01362948,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2025-02",
+        "random_mean_pct": -100.0,
+        "random_n": 15
+      },
+      {
+        "leader_mean_pct": 96.078431,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.2,
+          0.25
+        ],
+        "month": "2025-02",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 48.198971,
+        "leader_n": 5,
+        "leader_weight": 0.00252398,
+        "mid_price_bin": [
+          0.25,
+          0.3
+        ],
+        "month": "2025-02",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 72.923548,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.35,
+          0.4
+        ],
+        "month": "2025-02",
+        "random_mean_pct": 170.27027,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 110.631671,
+        "leader_n": 5,
+        "leader_weight": 0.00252398,
+        "mid_price_bin": [
+          0.45,
+          0.5
+        ],
+        "month": "2025-02",
+        "random_mean_pct": 7.526882,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.5,
+          0.55
+        ],
+        "month": "2025-02",
+        "random_mean_pct": 86.915888,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 63.934426,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.55,
+          0.6
+        ],
+        "month": "2025-02",
+        "random_mean_pct": 68.067227,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 37.931034,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.7,
+          0.75
+        ],
+        "month": "2025-02",
+        "random_mean_pct": -11.10716,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": 30.454341,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.75,
+          0.8
+        ],
+        "month": "2025-02",
+        "random_mean_pct": 26.587349,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 7.733842,
+        "leader_n": 10,
+        "leader_weight": 0.00504796,
+        "mid_price_bin": [
+          0.8,
+          0.85
+        ],
+        "month": "2025-02",
+        "random_mean_pct": 19.760479,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 0.989238,
+        "leader_n": 9,
+        "leader_weight": 0.00454316,
+        "mid_price_bin": [
+          0.85,
+          0.9
+        ],
+        "month": "2025-02",
+        "random_mean_pct": 14.10741,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": 2.118196,
+        "leader_n": 22,
+        "leader_weight": 0.0111055,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2025-02",
+        "random_mean_pct": 6.060395,
+        "random_n": 10
+      },
+      {
+        "leader_mean_pct": 1.613549,
+        "leader_n": 15,
+        "leader_weight": 0.00757193,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2025-02",
+        "random_mean_pct": 1.199007,
+        "random_n": 14
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 39,
+        "leader_weight": 0.01968703,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2025-03",
+        "random_mean_pct": -100.0,
+        "random_n": 7
+      },
+      {
+        "leader_mean_pct": 102.020202,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.45,
+          0.5
+        ],
+        "month": "2025-03",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 52.671756,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.6,
+          0.65
+        ],
+        "month": "2025-03",
+        "random_mean_pct": 5.443027,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.65,
+          0.7
+        ],
+        "month": "2025-03",
+        "random_mean_pct": 43.884892,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 5.50214,
+        "leader_n": 6,
+        "leader_weight": 0.00302877,
+        "mid_price_bin": [
+          0.75,
+          0.8
+        ],
+        "month": "2025-03",
+        "random_mean_pct": 27.388535,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 13.987728,
+        "leader_n": 6,
+        "leader_weight": 0.00302877,
+        "mid_price_bin": [
+          0.85,
+          0.9
+        ],
+        "month": "2025-03",
+        "random_mean_pct": -15.134537,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": -5.365429,
+        "leader_n": 18,
+        "leader_weight": 0.00908632,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2025-03",
+        "random_mean_pct": 9.589864,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -1.232911,
+        "leader_n": 32,
+        "leader_weight": 0.01615346,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2025-03",
+        "random_mean_pct": 1.412603,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 24,
+        "leader_weight": 0.01211509,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2025-04",
+        "random_mean_pct": -100.0,
+        "random_n": 6
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.05,
+          0.1
+        ],
+        "month": "2025-04",
+        "random_mean_pct": 150.0,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": 733.333333,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.1,
+          0.15
+        ],
+        "month": "2025-04",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.2,
+          0.25
+        ],
+        "month": "2025-04",
+        "random_mean_pct": -100.0,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 257.142857,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.25,
+          0.3
+        ],
+        "month": "2025-04",
+        "random_mean_pct": 47.812547,
+        "random_n": 7
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.45,
+          0.5
+        ],
+        "month": "2025-04",
+        "random_mean_pct": -0.990099,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 91.024756,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.5,
+          0.55
+        ],
+        "month": "2025-04",
+        "random_mean_pct": 91.235861,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 68.067227,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.55,
+          0.6
+        ],
+        "month": "2025-04",
+        "random_mean_pct": 69.491525,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 36.529894,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.7,
+          0.75
+        ],
+        "month": "2025-04",
+        "random_mean_pct": -100.0,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 28.210397,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.75,
+          0.8
+        ],
+        "month": "2025-04",
+        "random_mean_pct": 26.62793,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 20.12987,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.8,
+          0.85
+        ],
+        "month": "2025-04",
+        "random_mean_pct": 16.618076,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 11.901226,
+        "leader_n": 5,
+        "leader_weight": 0.00252398,
+        "mid_price_bin": [
+          0.85,
+          0.9
+        ],
+        "month": "2025-04",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 7.706061,
+        "leader_n": 9,
+        "leader_weight": 0.00454316,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2025-04",
+        "random_mean_pct": 6.761114,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": 1.519282,
+        "leader_n": 7,
+        "leader_weight": 0.00353357,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2025-04",
+        "random_mean_pct": 0.791245,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 5,
+        "leader_weight": 0.00252398,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2025-05",
+        "random_mean_pct": -100.0,
+        "random_n": 5
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 4,
+        "leader_weight": 0.00201918,
+        "mid_price_bin": [
+          0.05,
+          0.1
+        ],
+        "month": "2025-05",
+        "random_mean_pct": -100.0,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.25,
+          0.3
+        ],
+        "month": "2025-05",
+        "random_mean_pct": -100.0,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.4,
+          0.45
+        ],
+        "month": "2025-05",
+        "random_mean_pct": 138.095238,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -34.704538,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.5,
+          0.55
+        ],
+        "month": "2025-05",
+        "random_mean_pct": -1.960784,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -43.930474,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.55,
+          0.6
+        ],
+        "month": "2025-05",
+        "random_mean_pct": 73.010381,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 33.33926,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.7,
+          0.75
+        ],
+        "month": "2025-05",
+        "random_mean_pct": 35.80722,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": -37.888199,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.75,
+          0.8
+        ],
+        "month": "2025-05",
+        "random_mean_pct": -9.077308,
+        "random_n": 7
+      },
+      {
+        "leader_mean_pct": 20.4863,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.8,
+          0.85
+        ],
+        "month": "2025-05",
+        "random_mean_pct": 20.77199,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": 14.331443,
+        "leader_n": 4,
+        "leader_weight": 0.00201918,
+        "mid_price_bin": [
+          0.85,
+          0.9
+        ],
+        "month": "2025-05",
+        "random_mean_pct": 14.300643,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 5.540718,
+        "leader_n": 5,
+        "leader_weight": 0.00252398,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2025-05",
+        "random_mean_pct": -7.451893,
+        "random_n": 8
+      },
+      {
+        "leader_mean_pct": -5.873634,
+        "leader_n": 14,
+        "leader_weight": 0.00706714,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2025-05",
+        "random_mean_pct": 2.733595,
+        "random_n": 9
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 16,
+        "leader_weight": 0.00807673,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2025-06",
+        "random_mean_pct": -100.0,
+        "random_n": 6
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.15,
+          0.2
+        ],
+        "month": "2025-06",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.2,
+          0.25
+        ],
+        "month": "2025-06",
+        "random_mean_pct": 127.272727,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.3,
+          0.35
+        ],
+        "month": "2025-06",
+        "random_mean_pct": 56.288156,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.35,
+          0.4
+        ],
+        "month": "2025-06",
+        "random_mean_pct": 154.175744,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 19.047619,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.4,
+          0.45
+        ],
+        "month": "2025-06",
+        "random_mean_pct": 16.995074,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.45,
+          0.5
+        ],
+        "month": "2025-06",
+        "random_mean_pct": -50.0,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": 30.084396,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.5,
+          0.55
+        ],
+        "month": "2025-06",
+        "random_mean_pct": 15.405752,
+        "random_n": 5
+      },
+      {
+        "leader_mean_pct": -17.355372,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.55,
+          0.6
+        ],
+        "month": "2025-06",
+        "random_mean_pct": 69.491525,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 62.601626,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.6,
+          0.65
+        ],
+        "month": "2025-06",
+        "random_mean_pct": 16.912979,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": 45.427249,
+        "leader_n": 6,
+        "leader_weight": 0.00302877,
+        "mid_price_bin": [
+          0.65,
+          0.7
+        ],
+        "month": "2025-06",
+        "random_mean_pct": -29.478138,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 32.450331,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.7,
+          0.75
+        ],
+        "month": "2025-06",
+        "random_mean_pct": -100.0,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 27.35424,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.75,
+          0.8
+        ],
+        "month": "2025-06",
+        "random_mean_pct": 25.527426,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": -54.338353,
+        "leader_n": 8,
+        "leader_weight": 0.00403836,
+        "mid_price_bin": [
+          0.8,
+          0.85
+        ],
+        "month": "2025-06",
+        "random_mean_pct": 21.07975,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -5.748987,
+        "leader_n": 6,
+        "leader_weight": 0.00302877,
+        "mid_price_bin": [
+          0.85,
+          0.9
+        ],
+        "month": "2025-06",
+        "random_mean_pct": 15.106863,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": -12.030356,
+        "leader_n": 17,
+        "leader_weight": 0.00858152,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2025-06",
+        "random_mean_pct": 3.355668,
+        "random_n": 34
+      },
+      {
+        "leader_mean_pct": 1.779204,
+        "leader_n": 25,
+        "leader_weight": 0.01261989,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2025-06",
+        "random_mean_pct": 1.227642,
+        "random_n": 8
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 14,
+        "leader_weight": 0.00706714,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2025-07",
+        "random_mean_pct": -39.668175,
+        "random_n": 65
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.05,
+          0.1
+        ],
+        "month": "2025-07",
+        "random_mean_pct": 92.307692,
+        "random_n": 8
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.1,
+          0.15
+        ],
+        "month": "2025-07",
+        "random_mean_pct": -100.0,
+        "random_n": 9
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.15,
+          0.2
+        ],
+        "month": "2025-07",
+        "random_mean_pct": 50.60241,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.2,
+          0.25
+        ],
+        "month": "2025-07",
+        "random_mean_pct": -100.0,
+        "random_n": 7
+      },
+      {
+        "leader_mean_pct": 252.613672,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.25,
+          0.3
+        ],
+        "month": "2025-07",
+        "random_mean_pct": 175.216355,
+        "random_n": 8
+      },
+      {
+        "leader_mean_pct": 138.095238,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.4,
+          0.45
+        ],
+        "month": "2025-07",
+        "random_mean_pct": -32.372949,
+        "random_n": 7
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.5,
+          0.55
+        ],
+        "month": "2025-07",
+        "random_mean_pct": 46.612905,
+        "random_n": 13
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.55,
+          0.6
+        ],
+        "month": "2025-07",
+        "random_mean_pct": -100.0,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.6,
+          0.65
+        ],
+        "month": "2025-07",
+        "random_mean_pct": -100.0,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.65,
+          0.7
+        ],
+        "month": "2025-07",
+        "random_mean_pct": 14.706439,
+        "random_n": 9
+      },
+      {
+        "leader_mean_pct": 34.681662,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.7,
+          0.75
+        ],
+        "month": "2025-07",
+        "random_mean_pct": 36.054422,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": -12.8784,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.75,
+          0.8
+        ],
+        "month": "2025-07",
+        "random_mean_pct": -100.0,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 20.591399,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.8,
+          0.85
+        ],
+        "month": "2025-07",
+        "random_mean_pct": 17.581495,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": 12.959431,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.85,
+          0.9
+        ],
+        "month": "2025-07",
+        "random_mean_pct": -32.810713,
+        "random_n": 5
+      },
+      {
+        "leader_mean_pct": 6.10306,
+        "leader_n": 15,
+        "leader_weight": 0.00757193,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2025-07",
+        "random_mean_pct": -38.610098,
+        "random_n": 19
+      },
+      {
+        "leader_mean_pct": -2.653294,
+        "leader_n": 24,
+        "leader_weight": 0.01211509,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2025-07",
+        "random_mean_pct": 1.873427,
+        "random_n": 6
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 15,
+        "leader_weight": 0.00757193,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2025-08",
+        "random_mean_pct": -100.0,
+        "random_n": 42
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.05,
+          0.1
+        ],
+        "month": "2025-08",
+        "random_mean_pct": -100.0,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.35,
+          0.4
+        ],
+        "month": "2025-08",
+        "random_mean_pct": -0.786863,
+        "random_n": 8
+      },
+      {
+        "leader_mean_pct": 94.174757,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.5,
+          0.55
+        ],
+        "month": "2025-08",
+        "random_mean_pct": 10.760181,
+        "random_n": 29
+      },
+      {
+        "leader_mean_pct": -33.774834,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.7,
+          0.75
+        ],
+        "month": "2025-08",
+        "random_mean_pct": -8.045977,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": 12.751618,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.85,
+          0.9
+        ],
+        "month": "2025-08",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 6.853774,
+        "leader_n": 4,
+        "leader_weight": 0.00201918,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2025-08",
+        "random_mean_pct": 5.083241,
+        "random_n": 6
+      },
+      {
+        "leader_mean_pct": 1.52236,
+        "leader_n": 21,
+        "leader_weight": 0.01060071,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2025-08",
+        "random_mean_pct": 1.603945,
+        "random_n": 5
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 12,
+        "leader_weight": 0.00605755,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2025-09",
+        "random_mean_pct": 45.137881,
+        "random_n": 26
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 7,
+        "leader_weight": 0.00353357,
+        "mid_price_bin": [
+          0.05,
+          0.1
+        ],
+        "month": "2025-09",
+        "random_mean_pct": -100.0,
+        "random_n": 6
+      },
+      {
+        "leader_mean_pct": 108.333333,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.1,
+          0.15
+        ],
+        "month": "2025-09",
+        "random_mean_pct": -100.0,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.2,
+          0.25
+        ],
+        "month": "2025-09",
+        "random_mean_pct": -100.0,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 233.333333,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.25,
+          0.3
+        ],
+        "month": "2025-09",
+        "random_mean_pct": 72.413793,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.4,
+          0.45
+        ],
+        "month": "2025-09",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 51.785298,
+        "leader_n": 5,
+        "leader_weight": 0.00252398,
+        "mid_price_bin": [
+          0.5,
+          0.55
+        ],
+        "month": "2025-09",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 70.975752,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.55,
+          0.6
+        ],
+        "month": "2025-09",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 3.546826,
+        "leader_n": 4,
+        "leader_weight": 0.00201918,
+        "mid_price_bin": [
+          0.7,
+          0.75
+        ],
+        "month": "2025-09",
+        "random_mean_pct": -32.432432,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 28.548304,
+        "leader_n": 4,
+        "leader_weight": 0.00201918,
+        "mid_price_bin": [
+          0.75,
+          0.8
+        ],
+        "month": "2025-09",
+        "random_mean_pct": 27.901275,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 13.420551,
+        "leader_n": 6,
+        "leader_weight": 0.00302877,
+        "mid_price_bin": [
+          0.85,
+          0.9
+        ],
+        "month": "2025-09",
+        "random_mean_pct": 15.540189,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 1.51654,
+        "leader_n": 19,
+        "leader_weight": 0.00959112,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2025-09",
+        "random_mean_pct": 1.529235,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": 26.984127,
+        "leader_n": 21,
+        "leader_weight": 0.01060071,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2025-10",
+        "random_mean_pct": -100.0,
+        "random_n": 16
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 5,
+        "leader_weight": 0.00252398,
+        "mid_price_bin": [
+          0.05,
+          0.1
+        ],
+        "month": "2025-10",
+        "random_mean_pct": -100.0,
+        "random_n": 3
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 5,
+        "leader_weight": 0.00252398,
+        "mid_price_bin": [
+          0.1,
+          0.15
+        ],
+        "month": "2025-10",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.15,
+          0.2
+        ],
+        "month": "2025-10",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 166.666667,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.35,
+          0.4
+        ],
+        "month": "2025-10",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 76.99115,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.55,
+          0.6
+        ],
+        "month": "2025-10",
+        "random_mean_pct": 73.913043,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 6.590399,
+        "leader_n": 13,
+        "leader_weight": 0.00656234,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2025-10",
+        "random_mean_pct": 4.549231,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 1.358809,
+        "leader_n": 39,
+        "leader_weight": 0.01968703,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2025-10",
+        "random_mean_pct": 1.482575,
+        "random_n": 6
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 8,
+        "leader_weight": 0.00403836,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2025-11",
+        "random_mean_pct": -100.0,
+        "random_n": 27
+      },
+      {
+        "leader_mean_pct": 85.648469,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.5,
+          0.55
+        ],
+        "month": "2025-11",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -3.535537,
+        "leader_n": 45,
+        "leader_weight": 0.0227158,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2025-11",
+        "random_mean_pct": 1.104569,
+        "random_n": 11
+      },
+      {
+        "leader_mean_pct": -33.818663,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.7,
+          0.75
+        ],
+        "month": "2025-12",
+        "random_mean_pct": 32.450331,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 20.481928,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.8,
+          0.85
+        ],
+        "month": "2025-12",
+        "random_mean_pct": -100.0,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -14.920071,
+        "leader_n": 5,
+        "leader_weight": 0.00252398,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2025-12",
+        "random_mean_pct": 6.803517,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": 1.444704,
+        "leader_n": 25,
+        "leader_weight": 0.01261989,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2025-12",
+        "random_mean_pct": 1.164834,
+        "random_n": 11
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 9,
+        "leader_weight": 0.00454316,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2026-01",
+        "random_mean_pct": -100.0,
+        "random_n": 4
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.05,
+          0.1
+        ],
+        "month": "2026-01",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.1,
+          0.15
+        ],
+        "month": "2026-01",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.15,
+          0.2
+        ],
+        "month": "2026-01",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.25,
+          0.3
+        ],
+        "month": "2026-01",
+        "random_mean_pct": -100.0,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 74.121187,
+        "leader_n": 12,
+        "leader_weight": 0.00605755,
+        "mid_price_bin": [
+          0.55,
+          0.6
+        ],
+        "month": "2026-01",
+        "random_mean_pct": 69.779287,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 56.079819,
+        "leader_n": 5,
+        "leader_weight": 0.00252398,
+        "mid_price_bin": [
+          0.6,
+          0.65
+        ],
+        "month": "2026-01",
+        "random_mean_pct": 57.480315,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 6.137387,
+        "leader_n": 2,
+        "leader_weight": 0.00100959,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2026-01",
+        "random_mean_pct": 4.329682,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 2.037195,
+        "leader_n": 24,
+        "leader_weight": 0.01211509,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2026-01",
+        "random_mean_pct": 1.233249,
+        "random_n": 13
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 5,
+        "leader_weight": 0.00252398,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2026-02",
+        "random_mean_pct": -100.0,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 75.189315,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.55,
+          0.6
+        ],
+        "month": "2026-02",
+        "random_mean_pct": -11.504425,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": -25.319782,
+        "leader_n": 3,
+        "leader_weight": 0.00151439,
+        "mid_price_bin": [
+          0.85,
+          0.9
+        ],
+        "month": "2026-02",
+        "random_mean_pct": 9.950522,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 5.200211,
+        "leader_n": 5,
+        "leader_weight": 0.00252398,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2026-02",
+        "random_mean_pct": 9.529025,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": -2.550302,
+        "leader_n": 26,
+        "leader_weight": 0.01312468,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2026-02",
+        "random_mean_pct": 0.435146,
+        "random_n": 10
+      },
+      {
+        "leader_mean_pct": 55.884645,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.6,
+          0.65
+        ],
+        "month": "2026-03",
+        "random_mean_pct": 55.400155,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 23.99256,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.75,
+          0.8
+        ],
+        "month": "2026-03",
+        "random_mean_pct": 31.019809,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 14.047277,
+        "leader_n": 4,
+        "leader_weight": 0.00201918,
+        "mid_price_bin": [
+          0.85,
+          0.9
+        ],
+        "month": "2026-03",
+        "random_mean_pct": 12.39759,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 7.721126,
+        "leader_n": 15,
+        "leader_weight": 0.00757193,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2026-03",
+        "random_mean_pct": 5.732067,
+        "random_n": 6
+      },
+      {
+        "leader_mean_pct": -3.107296,
+        "leader_n": 23,
+        "leader_weight": 0.0116103,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2026-03",
+        "random_mean_pct": -1.189892,
+        "random_n": 42
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 11,
+        "leader_weight": 0.00555275,
+        "mid_price_bin": [
+          0.0,
+          0.05
+        ],
+        "month": "2026-04",
+        "random_mean_pct": -100.0,
+        "random_n": 31
+      },
+      {
+        "leader_mean_pct": -100.0,
+        "leader_n": 1,
+        "leader_weight": 0.0005048,
+        "mid_price_bin": [
+          0.25,
+          0.3
+        ],
+        "month": "2026-04",
+        "random_mean_pct": -100.0,
+        "random_n": 2
+      },
+      {
+        "leader_mean_pct": 7.711833,
+        "leader_n": 109,
+        "leader_weight": 0.05502272,
+        "mid_price_bin": [
+          0.9,
+          0.95
+        ],
+        "month": "2026-04",
+        "random_mean_pct": 4.220948,
+        "random_n": 1
+      },
+      {
+        "leader_mean_pct": 0.48036,
+        "leader_n": 308,
+        "leader_weight": 0.15547703,
+        "mid_price_bin": [
+          0.95,
+          1.0
+        ],
+        "month": "2026-04",
+        "random_mean_pct": 1.084456,
+        "random_n": 23
+      }
+    ]
+  },
+  "raw_unclamped": {
+    "difference_leader_minus_random_pp": 7.556857,
+    "independent_wallet_cluster_bootstrap": {
+      "median_difference_pp": 7.870421,
+      "n_bootstrap": 10000,
+      "n_leader_clusters": 95,
+      "n_random_clusters": 44,
+      "percentile_ci95_pp": [
+        -4.436747,
+        22.120434
+      ],
+      "seed": 20260710
+    },
+    "leader": {
+      "ci95": [
+        -13.965092,
+        -6.623139
+      ],
+      "mean": -10.294116,
+      "n": 3807,
+      "sd": 115.527883,
+      "se": 1.872386
+    },
+    "random": {
+      "ci95": [
+        -27.89072,
+        -7.811225
+      ],
+      "mean": -17.850973,
+      "n": 1448,
+      "sd": 194.758108,
+      "se": 5.118129
+    }
+  },
+  "source_ledgers": {
+    "leader": "analysis/metrics_v2/historical_condition_map_sqlite/complete_wallets_ledger.json.gz",
+    "leader_sha256": "712de87f582dacfec082e80aaa8576ac64b09e276b4d7c8695e3c3a2c6a5c2a8",
+    "random": "analysis/metrics_v2/random_condition_map_sqlite/all_wallets_sensitivity_ledger.json.gz",
+    "random_sha256": "512ce5176f977c0a089e56bd9ab4e6c37adfc8761f4e2a7522059d75504a8dc0"
+  }
+}

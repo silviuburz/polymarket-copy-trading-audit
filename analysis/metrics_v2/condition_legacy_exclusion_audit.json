@@ -1,0 +1,27 @@
+{
+  "accounting_complete": true,
+  "combined_exclusion_accounting": {
+    "missing common condition-resolution timestamp": 15290,
+    "missing one-hot binary outcome vector": 3158,
+    "missing unambiguous outcome labels by index": 91
+  },
+  "database": "analysis/data/condition_resolution_map_v2.sqlite",
+  "eligibility_changed": false,
+  "generated_at": "2026-07-26T17:20:15+00:00",
+  "integrity_check": "ok",
+  "interpretation": "Legacy compact-schema rows remain unusable; field classification explains their missing metadata without re-querying mutable sources.",
+  "legacy_field_classification": {
+    "missing common condition-resolution timestamp": 357,
+    "missing one-hot binary outcome vector": 477,
+    "missing unambiguous outcome labels by index": 37
+  },
+  "legacy_null_reason_records": 871,
+  "named_current_schema_exclusions": {
+    "missing common condition-resolution timestamp": 14933,
+    "missing one-hot binary outcome vector": 2681,
+    "missing unambiguous outcome labels by index": 54
+  },
+  "records": 993381,
+  "unusable_records": 18539,
+  "usable_records": 974842
+}

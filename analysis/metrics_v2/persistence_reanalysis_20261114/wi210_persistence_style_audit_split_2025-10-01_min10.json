@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-14T12:15:15+00:00",
+  "split_date": "2025-10-01",
+  "split_ts": 1759276800,
+  "min_positions_per_half": 10,
+  "n_bootstrap": 5000,
+  "computational_scope": "Recompute position Brier losses, price-time residuals, support restrictions, rank correlations and paired-wallet bootstrap from mapped position facts.",
+  "pools": [
+    {
+      "pool": "leaderboard",
+      "wallets_seen": 1054,
+      "positions_seen": 2864804,
+      "resolved_positions": 2833903,
+      "positions_missing_mapped_clock_or_outcome": 30901,
+      "n_price_time_strata": 1342,
+      "metrics": {
+        "raw": {
+          "split_half_spearman": {
+            "n": 348,
+            "rho": 0.628571,
+            "bootstrap_n": 5000,
+            "bootstrap_ci95": [
+              0.545158,
+              0.701317
+            ]
+          },
+          "top_decile_test": {
+            "n": 348,
+            "n_top_decile": 35,
+            "top_decile_second_half_mean": 0.052142,
+            "remaining_second_half_mean": 0.124754,
+            "difference_top_minus_remaining": -0.072612
+          }
+        },
+        "midrange": {
+          "split_half_spearman": {
+            "n": 316,
+            "rho": 0.353329,
+            "bootstrap_n": 5000,
+            "bootstrap_ci95": [
+              0.239577,
+              0.454456
+            ]
+          },
+          "top_decile_test": {
+            "n": 316,
+            "n_top_decile": 32,
+            "top_decile_second_half_mean": 0.181363,
+            "remaining_second_half_mean": 0.198874,
+            "difference_top_minus_remaining": -0.017511
+          }
+        },
+        "price_time_residual": {
+          "split_half_spearman": {
+            "n": 348,
+            "rho": 0.247682,
+            "bootstrap_n": 5000,
+            "bootstrap_ci95": [
+              0.136842,
+              0.352766
+            ]
+          },
+          "top_decile_test": {
+            "n": 348,
+            "n_top_decile": 35,
+            "top_decile_second_half_mean": 0.01353,
+            "remaining_second_half_mean": 0.015775,
+            "difference_top_minus_remaining": -0.002245
+          }
+        }
+      }
+    },
+    {
+      "pool": "random",
+      "wallets_seen": 1350,
+      "positions_seen": 1762991,
+      "resolved_positions": 1751679,
+      "positions_missing_mapped_clock_or_outcome": 11312,
+      "n_price_time_strata": 508,
+      "metrics": {
+        "raw": {
+          "split_half_spearman": {
+            "n": 43,
+            "rho": 0.693748,
+            "bootstrap_n": 5000,
+            "bootstrap_ci95": [
+              0.463116,
+              0.834607
+            ]
+          },
+          "top_decile_test": {
+            "n": 43,
+            "n_top_decile": 5,
+            "top_decile_second_half_mean": 0.023368,
+            "remaining_second_half_mean": 0.13857,
+            "difference_top_minus_remaining": -0.115202
+          }
+        },
+        "midrange": {
+          "split_half_spearman": {
+            "n": 26,
+            "rho": 0.488547,
+            "bootstrap_n": 5000,
+            "bootstrap_ci95": [
+              0.111493,
+              0.763693
+            ]
+          },
+          "top_decile_test": {
+            "n": 26,
+            "n_top_decile": 3,
+            "top_decile_second_half_mean": 0.172629,
+            "remaining_second_half_mean": 0.224375,
+            "difference_top_minus_remaining": -0.051746
+          }
+        },
+        "price_time_residual": {
+          "split_half_spearman": {
+            "n": 43,
+            "rho": 0.265026,
+            "bootstrap_n": 5000,
+            "bootstrap_ci95": [
+              -0.000757,
+              0.499432
+            ]
+          },
+          "top_decile_test": {
+            "n": 43,
+            "n_top_decile": 5,
+            "top_decile_second_half_mean": 0.001087,
+            "remaining_second_half_mean": 0.002182,
+            "difference_top_minus_remaining": -0.001095
+          }
+        }
+      }
+    }
+  ]
+}

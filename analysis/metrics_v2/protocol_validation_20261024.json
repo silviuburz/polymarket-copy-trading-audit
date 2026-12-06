@@ -1,0 +1,3966 @@
+{
+  "benchmark": {
+    "cases": [
+      {
+        "case": "valid_no_first",
+        "contract_accept": true,
+        "contract_reasons": [],
+        "expected_accept": true,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "valid_yes_first",
+        "contract_accept": true,
+        "contract_reasons": [],
+        "expected_accept": true,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "Yes",
+            "No"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "Yes",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "valid_losing_side",
+        "contract_accept": true,
+        "contract_reasons": [],
+        "expected_accept": true,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 1,
+          "outcome_label": "Yes",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 0.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "valid_target_equality",
+        "contract_accept": true,
+        "contract_reasons": [],
+        "expected_accept": true,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1000,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4600
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "valid_last_pre_settlement_second",
+        "contract_accept": true,
+        "contract_reasons": [],
+        "expected_accept": true,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 9999,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "valid_one_dollar_fill",
+        "contract_accept": true,
+        "contract_reasons": [],
+        "expected_accept": true,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.99,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "future_score",
+        "contract_accept": false,
+        "contract_reasons": [
+          "score_not_before_ranking"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 1001,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": false
+      },
+      {
+        "case": "score_cutoff_equality",
+        "contract_accept": false,
+        "contract_reasons": [
+          "score_not_before_ranking"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 1000,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": false
+      },
+      {
+        "case": "action_before_ranking",
+        "contract_accept": false,
+        "contract_reasons": [
+          "event_time_order"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 999,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": false
+      },
+      {
+        "case": "missing_observation_time",
+        "contract_accept": false,
+        "contract_reasons": [
+          "event_time_order"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": null,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": false
+      },
+      {
+        "case": "observation_before_target",
+        "contract_accept": false,
+        "contract_reasons": [
+          "event_time_order"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4600,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": false
+      },
+      {
+        "case": "observation_at_settlement",
+        "contract_accept": false,
+        "contract_reasons": [
+          "event_time_order"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 10000,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": false
+      },
+      {
+        "case": "wallet_clock_after_common_resolution",
+        "contract_accept": false,
+        "contract_reasons": [
+          "wrong_settlement_clock"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 4000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "wrong_condition",
+        "contract_accept": false,
+        "contract_reasons": [
+          "wrong_settlement_condition"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "other",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "wrong_token_same_time",
+        "contract_accept": false,
+        "contract_reasons": [
+          "wrong_quote_token"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "other-token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "sell_with_valid_timestamps",
+        "contract_accept": false,
+        "contract_reasons": [
+          "not_a_buy"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "SELL",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "index_label_conflict",
+        "contract_accept": false,
+        "contract_reasons": [
+          "outcome_join"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "Yes",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "wrong_reported_payoff",
+        "contract_accept": false,
+        "contract_reasons": [
+          "outcome_join"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 0.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "negative_outcome_index",
+        "contract_accept": false,
+        "contract_reasons": [
+          "outcome_join"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": -1,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "fractional_payout",
+        "contract_accept": false,
+        "contract_reasons": [
+          "non_binary_payout",
+          "outcome_join"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            0.5,
+            0.5
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "nonfinite_price",
+        "contract_accept": false,
+        "contract_reasons": [
+          "invalid_price_or_fill"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": "inf",
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "over_one_dollar_fill",
+        "contract_accept": false,
+        "contract_reasons": [
+          "invalid_price_or_fill"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 1.0,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "negative_price",
+        "contract_accept": false,
+        "contract_reasons": [
+          "invalid_price_or_fill"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": false,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": -0.001,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      },
+      {
+        "case": "repeated_follow_key",
+        "contract_accept": false,
+        "contract_reasons": [
+          "duplicate_follow"
+        ],
+        "expected_accept": false,
+        "record": {
+          "action_condition": "condition",
+          "action_token": "token",
+          "action_ts": 1001,
+          "common_resolution_ts": 10000,
+          "followed_before": true,
+          "labels": [
+            "No",
+            "Yes"
+          ],
+          "observation_ts": 4601,
+          "outcome_index": 0,
+          "outcome_label": "No",
+          "payouts": [
+            1.0,
+            0.0
+          ],
+          "price": 0.5,
+          "quote_token": "token",
+          "ranking_ts": 1000,
+          "reported_outcome": 1.0,
+          "reported_resolution_ts": 10000,
+          "score_resolution_ts": 900,
+          "settlement_condition": "condition",
+          "side": "BUY",
+          "target_ts": 4601
+        },
+        "timestamp_only_accept": true
+      }
+    ],
+    "contract_correct": 24,
+    "design": "24 disclosed deterministic cases; a conformance test, not a held-out error-rate estimate.",
+    "invalid_cases": 18,
+    "n_cases": 24,
+    "reference": "Hand-specified valid/invalid cases, separate from policy returns.",
+    "timestamp_baseline": "Strict score cutoff and the four reported timestamps only.",
+    "timestamp_only_invalid_accepted": 12,
+    "valid_controls": 6
+  },
+  "candidate_replay": {
+    "historical": {
+      "candidate_accounting": {
+        "accepted_events": 3815,
+        "rejected_candidates": 18389,
+        "scope": "Loaded event-store rows from included wallets; one first-exit category per row.",
+        "selected_candidates_reconciled": true,
+        "trade_rows_reconciled": true
+      },
+      "diagnostics": {
+        "buy_events_not_selected": 1307180,
+        "follow_events_accepted": 3815,
+        "follow_events_entry_not_before_resolution": 457,
+        "follow_events_fill_out_of_bounds": 0,
+        "follow_events_missing_condition_record": 0,
+        "follow_events_missing_outcome": 0,
+        "follow_events_missing_resolution_clock": 98,
+        "follow_events_price_before_entry": 0,
+        "follow_events_price_missing": 11277,
+        "follow_events_price_not_before_resolution": 0,
+        "follow_events_price_timestamp_missing": 0,
+        "follow_events_price_value_invalid": 0,
+        "follow_events_suppressed_by_prior_follow_cap": 4017,
+        "follow_events_suppressed_by_same_day_follow_cap": 2540,
+        "positions_missing_condition_record": 0,
+        "positions_missing_outcome": 0,
+        "positions_missing_resolution_clock": 29202,
+        "positions_seen": 2719691,
+        "positions_usable": 2690489,
+        "resolution_mode": "condition_map_sqlite",
+        "selected_buy_candidates": 22204,
+        "source_closed_position_rows": 2719691,
+        "source_trade_rows": 39356877,
+        "trade_events_not_buy": 342970,
+        "trade_events_processed": 1672354,
+        "wallets": 1049
+      },
+      "ledger_comparison": {
+        "derived_tolerance": 0.000100000001,
+        "equivalent": true,
+        "event_keys_identical_in_order": true,
+        "frozen_selection_sha256": "801e8c9bb1d32f498798425b30a4d47f85a9103b7814cbf06399b4c18e937d86",
+        "max_numeric_difference": {},
+        "mismatch_counts": {},
+        "reproduced_selection_sha256": "801e8c9bb1d32f498798425b30a4d47f85a9103b7814cbf06399b4c18e937d86",
+        "rounding_only": true
+      },
+      "price_client_stats": null,
+      "scope": "Selection replay using frozen accepted-event prices only. price_missing counts candidates absent from that ledger, not missing historical endpoint data.",
+      "source_ledger_sha256": "b3b019012e7a12eb8dc12710fb85f72703046954e23cf8be300804dbcb123333"
+    },
+    "prospective": {
+      "candidate_accounting": {
+        "accepted_events": 1476,
+        "rejected_candidates": 12924,
+        "scope": "Loaded event-store rows from included wallets; one first-exit category per row.",
+        "selected_candidates_reconciled": true,
+        "trade_rows_reconciled": true
+      },
+      "diagnostics": {
+        "buy_events_not_selected": 5598358,
+        "follow_events_accepted": 1476,
+        "follow_events_entry_not_before_resolution": 5147,
+        "follow_events_fill_out_of_bounds": 0,
+        "follow_events_missing_condition_record": 0,
+        "follow_events_missing_outcome": 0,
+        "follow_events_missing_resolution_clock": 8,
+        "follow_events_price_before_entry": 0,
+        "follow_events_price_missing": 7254,
+        "follow_events_price_not_before_resolution": 0,
+        "follow_events_price_timestamp_missing": 0,
+        "follow_events_price_value_invalid": 0,
+        "follow_events_suppressed_by_prior_follow_cap": 56,
+        "follow_events_suppressed_by_same_day_follow_cap": 459,
+        "positions_missing_condition_record": 0,
+        "positions_missing_outcome": 0,
+        "positions_missing_resolution_clock": 63695,
+        "positions_seen": 4493182,
+        "positions_usable": 4429487,
+        "resolution_mode": "condition_map_sqlite",
+        "selected_buy_candidates": 14400,
+        "source_closed_position_rows": 4493182,
+        "source_trade_rows": 5615680,
+        "trade_events_not_buy": 0,
+        "trade_events_processed": 5612758,
+        "wallets": 1051
+      },
+      "ledger_comparison": {
+        "derived_tolerance": 0.000100000001,
+        "equivalent": true,
+        "event_keys_identical_in_order": true,
+        "frozen_selection_sha256": "5932fe1d2a240b9093cdeb7933b538b079a63f7e62db78dd506b783ab93f6324",
+        "max_numeric_difference": {
+          "follower_pnl": 9.999999999976694e-05,
+          "follower_return_pct": 9.999999999976694e-05
+        },
+        "mismatch_counts": {
+          "follower_pnl": 1,
+          "follower_return_pct": 1
+        },
+        "reproduced_selection_sha256": "5932fe1d2a240b9093cdeb7933b538b079a63f7e62db78dd506b783ab93f6324",
+        "rounding_only": true
+      },
+      "price_client_stats": null,
+      "scope": "Selection replay using frozen accepted-event prices only. price_missing counts candidates absent from that ledger, not missing historical endpoint data.",
+      "source_ledger_sha256": "f1a23835b609098fab14873ae07bc53bd43ac75e7deaab1a6eb078dafd15831f"
+    }
+  },
+  "dependence": {
+    "historical": {
+      "condition": {
+        "ci95": [
+          -13.834527,
+          -6.753708
+        ],
+        "critical_value": 1.960769,
+        "mean_pct": -10.294117,
+        "n": 3807,
+        "n_clusters": 2950,
+        "se_pp": 1.805623
+      },
+      "entry_week": {
+        "ci95": [
+          -14.977918,
+          -5.610317
+        ],
+        "critical_value": 1.974185,
+        "mean_pct": -10.294117,
+        "n": 3807,
+        "n_clusters": 169,
+        "se_pp": 2.372523
+      },
+      "scope": "Separate one-way condition and ISO-entry-week checks; neither resolves shared ownership or event-family dependence.",
+      "source_ledger_sha256": "b3b019012e7a12eb8dc12710fb85f72703046954e23cf8be300804dbcb123333"
+    },
+    "prospective": {
+      "condition": {
+        "ci95": [
+          18.032208,
+          23.020115
+        ],
+        "critical_value": 1.961595,
+        "mean_pct": 20.526162,
+        "n": 1470,
+        "n_clusters": 1457,
+        "se_pp": 1.271391
+      },
+      "entry_week": {
+        "ci95": [
+          8.272957,
+          32.779367
+        ],
+        "critical_value": 2.262157,
+        "mean_pct": 20.526162,
+        "n": 1470,
+        "n_clusters": 10,
+        "se_pp": 5.416602
+      },
+      "scope": "Separate one-way condition and ISO-entry-week checks; neither resolves shared ownership or event-family dependence.",
+      "source_ledger_sha256": "f1a23835b609098fab14873ae07bc53bd43ac75e7deaab1a6eb078dafd15831f"
+    }
+  },
+  "generated_at": "2026-10-24T19:46:33+00:00",
+  "passed": true,
+  "reference_panel": {
+    "all_reference_checks_match": true,
+    "checks": [
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783562405,
+          "cached_price": 0.9805,
+          "cached_source": "history",
+          "common_resolution_ts": 1783563191,
+          "ledger_observation_ts": 1783562405,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9805,
+          "ledger_resolution_ts": 1783563191,
+          "raw_asset_sha256": "3a599e5b1f045f515dab3d39bf497cb8ce35155e8f61f2536cb7457af79014f1",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1783559477,
+          "wallet_close_ts": 1783563202
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 1,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780408811,
+          "cached_price": 0.9005,
+          "cached_source": "history",
+          "common_resolution_ts": 1780413817,
+          "ledger_observation_ts": 1780408811,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9005,
+          "ledger_resolution_ts": 1780413817,
+          "raw_asset_sha256": "1a4c468fe61ba0cad54817a26c74974b7ebd4afd695383f95e4532b3ad5bada9",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1780406609,
+          "wallet_close_ts": 1780413833
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 2,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779876003,
+          "cached_price": 0.988,
+          "cached_source": "history",
+          "common_resolution_ts": 1780058322,
+          "ledger_observation_ts": 1779876003,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.988,
+          "ledger_resolution_ts": 1780058322,
+          "raw_asset_sha256": "432d40e053a21238e74c92ff7c1256c34d2820b651b425b70a91562bf41f33da",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1779872924,
+          "wallet_close_ts": 1780058544
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 3,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1781668805,
+          "cached_price": 0.9005,
+          "cached_source": "history",
+          "common_resolution_ts": 1781669101,
+          "ledger_observation_ts": 1781668805,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9005,
+          "ledger_resolution_ts": 1781669101,
+          "raw_asset_sha256": "b24b112e524743a5c7cf3edaddadb7efd49dd89c9510239e30782a97b882bb35",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1781665422,
+          "wallet_close_ts": 1781669111
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 4,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1784012408,
+          "cached_price": 0.9805,
+          "cached_source": "history",
+          "common_resolution_ts": 1784013341,
+          "ledger_observation_ts": 1784012408,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9805,
+          "ledger_resolution_ts": 1784013341,
+          "raw_asset_sha256": "592df782634dc0e56f8f685010e921fbecb086d921796d8d6ee7defe441b7dab",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1784009648,
+          "wallet_close_ts": 1784013655
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 5,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779559209,
+          "cached_price": 0.0035,
+          "cached_source": "history",
+          "common_resolution_ts": 1779572877,
+          "ledger_observation_ts": 1779559209,
+          "ledger_outcome": 0.0,
+          "ledger_price": 0.0035,
+          "ledger_resolution_ts": 1779572877,
+          "raw_asset_sha256": "6cf03c887fabfac0a38839155c9d8e1ef7aafea68bf6a02050d857c0dc18728a",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1779558404,
+          "wallet_close_ts": 1779555293
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 6,
+        "raw_buy": true,
+        "wallet_clock_admissible": false,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780495206,
+          "cached_price": 0.74,
+          "cached_source": "history",
+          "common_resolution_ts": 1780497559,
+          "ledger_observation_ts": 1780495206,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.74,
+          "ledger_resolution_ts": 1780497559,
+          "raw_asset_sha256": "53c6623d101b255d04a4abae26f70f8ac8008259bdaa1fb543b428f72924428c",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1780495152,
+          "wallet_close_ts": 1780497574
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 7,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783090804,
+          "cached_price": 0.954,
+          "cached_source": "history",
+          "common_resolution_ts": 1783091456,
+          "ledger_observation_ts": 1783090804,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.954,
+          "ledger_resolution_ts": 1783091456,
+          "raw_asset_sha256": "de142e4498610843e597e7855a381e2cd41a5939f83e69027af69abbb04f1e13",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1783088207,
+          "wallet_close_ts": 1783091471
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 8,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779739204,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1779741269,
+          "ledger_observation_ts": 1779739204,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1779741269,
+          "raw_asset_sha256": "2237c58defe2014f365071c4afa1e2b2edac00f947b3eca13783fc2991687332",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1779737590,
+          "wallet_close_ts": 1779741284
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 9,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1784052019,
+          "cached_price": 0.9795,
+          "cached_source": "history",
+          "common_resolution_ts": 1784055641,
+          "ledger_observation_ts": 1784052019,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9795,
+          "ledger_resolution_ts": 1784055641,
+          "raw_asset_sha256": "e2a232cac03dec47b5bc5b63671f500fde2addd9a9183fac3012729260a30f42",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1784051975,
+          "wallet_close_ts": 1784055652
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 10,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783213203,
+          "cached_price": 0.922,
+          "cached_source": "history",
+          "common_resolution_ts": 1783214570,
+          "ledger_observation_ts": 1783213203,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.922,
+          "ledger_resolution_ts": 1783214570,
+          "raw_asset_sha256": "fe1dd8f98138238851ded28b0cf0723ab98eb2e44670fa131d70cac6a22cac56",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1783210621,
+          "wallet_close_ts": 1783214581
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 11,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779930004,
+          "cached_price": 0.885,
+          "cached_source": "history",
+          "common_resolution_ts": 1779994426,
+          "ledger_observation_ts": 1779930004,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.885,
+          "ledger_resolution_ts": 1779994426,
+          "raw_asset_sha256": "873cb2b075403413b5ff89e4b56435ae91573e44ae98b0aa384b6934d60f7728",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1779927344,
+          "wallet_close_ts": 1779987409
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 12,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1781967604,
+          "cached_price": 0.9755,
+          "cached_source": "history",
+          "common_resolution_ts": 1781970227,
+          "ledger_observation_ts": 1781967604,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9755,
+          "ledger_resolution_ts": 1781970227,
+          "raw_asset_sha256": "9013030d406bc3c9c77de13a99e2786406a9e25f569fb0df4fcb4176e6c8e23d",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1781966780,
+          "wallet_close_ts": 1781970238
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 13,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783004408,
+          "cached_price": 0.535,
+          "cached_source": "history",
+          "common_resolution_ts": 1783007063,
+          "ledger_observation_ts": 1783004408,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.535,
+          "ledger_resolution_ts": 1783007063,
+          "raw_asset_sha256": "3d7c9c69d0690aea36e6247a365f4c669ebe6001dbe0abb6a1283d44e20915f8",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1783003351,
+          "wallet_close_ts": 1783007075
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 14,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1784026806,
+          "cached_price": 0.5055,
+          "cached_source": "history",
+          "common_resolution_ts": 1784028596,
+          "ledger_observation_ts": 1784026806,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.5055,
+          "ledger_resolution_ts": 1784028596,
+          "raw_asset_sha256": "292a3f498a486f01155c47e3a27577f0c3702805249cb70fa6115c5cf3866cbb",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1784024881,
+          "wallet_close_ts": 1784028607
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 15,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782932404,
+          "cached_price": 0.565,
+          "cached_source": "history",
+          "common_resolution_ts": 1782933430,
+          "ledger_observation_ts": 1782932404,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.565,
+          "ledger_resolution_ts": 1782933430,
+          "raw_asset_sha256": "91683f74370f6c03f9fbaf694de943d95993cf5365a39222ac80f771430ae080",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1782930169,
+          "wallet_close_ts": 1782933442
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 16,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783659603,
+          "cached_price": 0.955,
+          "cached_source": "history",
+          "common_resolution_ts": 1783662583,
+          "ledger_observation_ts": 1783659603,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.955,
+          "ledger_resolution_ts": 1783662583,
+          "raw_asset_sha256": "bc2feb637a3e0ff927e779013a19343d637e751248572748b3bcd744e00e2622",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1783658911,
+          "wallet_close_ts": 1783662593
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 17,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1781974812,
+          "cached_price": 0.9005,
+          "cached_source": "history",
+          "common_resolution_ts": 1781977489,
+          "ledger_observation_ts": 1781974812,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9005,
+          "ledger_resolution_ts": 1781977489,
+          "raw_asset_sha256": "11b70fb8667991cfd1a18a32af6e6011219a929964ec59178ce572754a4605b3",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1781974148,
+          "wallet_close_ts": 1781977502
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 18,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782363605,
+          "cached_price": 0.955,
+          "cached_source": "history",
+          "common_resolution_ts": 1782364324,
+          "ledger_observation_ts": 1782363605,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.955,
+          "ledger_resolution_ts": 1782364324,
+          "raw_asset_sha256": "f073fe454abdcb9e69539883c1a646b0a2754ecde0dc6a7793051a8d3a84f696",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1782360619,
+          "wallet_close_ts": 1782364334
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 19,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782932405,
+          "cached_price": 0.565,
+          "cached_source": "history",
+          "common_resolution_ts": 1782933430,
+          "ledger_observation_ts": 1782932405,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.565,
+          "ledger_resolution_ts": 1782933430,
+          "raw_asset_sha256": "516b5232d58fdc461c43708f35ec6f7e786ae906999b9af1a4243f6cc57e4b20",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1782930167,
+          "wallet_close_ts": 1782933442
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 20,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780347608,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1780355407,
+          "ledger_observation_ts": 1780347608,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1780355407,
+          "raw_asset_sha256": "94418cfc650637d161d84c4709c91c773a40c192335322da015a25944c00fc2c",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1780345751,
+          "wallet_close_ts": 1780355421
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 21,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780372803,
+          "cached_price": 0.9755,
+          "cached_source": "history",
+          "common_resolution_ts": 1780443128,
+          "ledger_observation_ts": 1780372803,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9755,
+          "ledger_resolution_ts": 1780443128,
+          "raw_asset_sha256": "1c26224533fbe583608d8aeb83a8039c3053b43554a3bff4d115625560f506b1",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1780370286,
+          "wallet_close_ts": 1780443476
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 22,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782835206,
+          "cached_price": 0.525,
+          "cached_source": "history",
+          "common_resolution_ts": 1782835930,
+          "ledger_observation_ts": 1782835206,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.525,
+          "ledger_resolution_ts": 1782835930,
+          "raw_asset_sha256": "536268e7b7beeccb3d01d7142ee4746c13afa139724e490cbfca389a508d7a1a",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1782832406,
+          "wallet_close_ts": 1782835943
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 23,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782561608,
+          "cached_price": 0.8735,
+          "cached_source": "history",
+          "common_resolution_ts": 1782563092,
+          "ledger_observation_ts": 1782561608,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.8735,
+          "ledger_resolution_ts": 1782563092,
+          "raw_asset_sha256": "8c1064db25ad585510ebb8462119fc69f0872f6ce0abe1b1a9495824578645f1",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1782559379,
+          "wallet_close_ts": 1782563104
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 24,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782849605,
+          "cached_price": 0.5255,
+          "cached_source": "history",
+          "common_resolution_ts": 1782851228,
+          "ledger_observation_ts": 1782849605,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.5255,
+          "ledger_resolution_ts": 1782851228,
+          "raw_asset_sha256": "3c26b31d3e9647ac322fb94a5b5c4cc6a45571c6c1bb18ff9ff5ad3a23a3577b",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1782847660,
+          "wallet_close_ts": 1782851242
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 25,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783533609,
+          "cached_price": 0.806,
+          "cached_source": "history",
+          "common_resolution_ts": 1783539419,
+          "ledger_observation_ts": 1783533609,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.806,
+          "ledger_resolution_ts": 1783539419,
+          "raw_asset_sha256": "b7c532b07bdbb3d9f2434c429f453ae365704818f03401254f5436aaf5d40159",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1783530137,
+          "wallet_close_ts": 1783539430
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 26,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1781172007,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1781174862,
+          "ledger_observation_ts": 1781172007,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1781174862,
+          "raw_asset_sha256": "89eb8cc191e9483da10cb86bdc896787762599541529ddfeb2b1584982473f8f",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1781171119,
+          "wallet_close_ts": 1781174871
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 27,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1781056805,
+          "cached_price": 0.76,
+          "cached_source": "history",
+          "common_resolution_ts": 1781303194,
+          "ledger_observation_ts": 1781056805,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.76,
+          "ledger_resolution_ts": 1781303194,
+          "raw_asset_sha256": "f2c66ad1e27452b2d1589478a1c0a7b17fdf12c34bb4366b31cdfe035e11862a",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1781054113,
+          "wallet_close_ts": 1781095098
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 28,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782136805,
+          "cached_price": 0.9855,
+          "cached_source": "history",
+          "common_resolution_ts": 1782139723,
+          "ledger_observation_ts": 1782136805,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9855,
+          "ledger_resolution_ts": 1782139723,
+          "raw_asset_sha256": "3ceb88964693b8a70559ce15c32ea388ba3e4357c0b9edd3e43c7f97cdaaef90",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1782135853,
+          "wallet_close_ts": 1782139733
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 29,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1781967607,
+          "cached_price": 0.9855,
+          "cached_source": "history",
+          "common_resolution_ts": 1781967947,
+          "ledger_observation_ts": 1781967607,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9855,
+          "ledger_resolution_ts": 1781967947,
+          "raw_asset_sha256": "284e5ad6597bc958a72e612a5e9302b4711f1049245ac34a7b9a226f678c898c",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1781964301,
+          "wallet_close_ts": 1781967958
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 30,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1781452807,
+          "cached_price": 0.9005,
+          "cached_source": "history",
+          "common_resolution_ts": 1781455708,
+          "ledger_observation_ts": 1781452807,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9005,
+          "ledger_resolution_ts": 1781455708,
+          "raw_asset_sha256": "91af20c0a0bd99924ba960135d6b98f3a56b6ce9533a380f6cf2ba718b622730",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1781452431,
+          "wallet_close_ts": 1781455720
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 31,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779904807,
+          "cached_price": 0.923,
+          "cached_source": "history",
+          "common_resolution_ts": 1779957729,
+          "ledger_observation_ts": 1779904807,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.923,
+          "ledger_resolution_ts": 1779957729,
+          "raw_asset_sha256": "56cd98c6d526cdef9d00d721a76e975fe15db0204d72266969fc6dc2c2c724ab",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1779901356,
+          "wallet_close_ts": 1779958016
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 32,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779667210,
+          "cached_price": 0.975,
+          "cached_source": "history",
+          "common_resolution_ts": 1779672886,
+          "ledger_observation_ts": 1779667210,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.975,
+          "ledger_resolution_ts": 1779672886,
+          "raw_asset_sha256": "d06861d66492de3bf2bc5ff0599026176691d2daf4303b2d7be659ff66e1577c",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1779666274,
+          "wallet_close_ts": 1779672901
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 33,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782493224,
+          "cached_price": 0.5305,
+          "cached_source": "history",
+          "common_resolution_ts": 1782494962,
+          "ledger_observation_ts": 1782493224,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.5305,
+          "ledger_resolution_ts": 1782494962,
+          "raw_asset_sha256": "73261f9b4ba532be49fc25f7f43dea60a9fa6fb02b0543159416dc3da5e565a4",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1782491257,
+          "wallet_close_ts": 1782494974
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 34,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779739208,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1779740577,
+          "ledger_observation_ts": 1779739208,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1779740577,
+          "raw_asset_sha256": "53d5b657beb0bb09daac8840fe69a00bd158f78c3e0a6e39bcdb8f1d0e013136",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1779737344,
+          "wallet_close_ts": 1779740626
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 35,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780290006,
+          "cached_price": 0.9005,
+          "cached_source": "history",
+          "common_resolution_ts": 1780313789,
+          "ledger_observation_ts": 1780290006,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9005,
+          "ledger_resolution_ts": 1780313789,
+          "raw_asset_sha256": "a56f8fb2a501fa751a541803302a0a0a1ec3200fe455dcb9234f9a6b10366f75",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1780289538,
+          "wallet_close_ts": 1780313803
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 36,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1781722805,
+          "cached_price": 0.9835,
+          "cached_source": "history",
+          "common_resolution_ts": 1781723524,
+          "ledger_observation_ts": 1781722805,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9835,
+          "ledger_resolution_ts": 1781723524,
+          "raw_asset_sha256": "fb450a09be9a57c57df00a881ab3f028185f20625164a922fd6fc3abc4a30ea1",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1781719648,
+          "wallet_close_ts": 1781723536
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 37,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780347606,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1780355413,
+          "ledger_observation_ts": 1780347606,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1780355413,
+          "raw_asset_sha256": "20637614c54f5a968d957aec244eaeb74dd263cf6d72895f07e63394e39a86fd",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1780346441,
+          "wallet_close_ts": 1780355444
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 38,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780268405,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1780291837,
+          "ledger_observation_ts": 1780268405,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1780291837,
+          "raw_asset_sha256": "95f5bc5398533c56b6af866b3e55765ee2136d23e0521648c962e7763696ca85",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1780267720,
+          "wallet_close_ts": 1780291851
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 39,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1781211606,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1781213647,
+          "ledger_observation_ts": 1781211606,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1781213647,
+          "raw_asset_sha256": "ada3f5494fe2207a8c31b96a06f5a09e2671955ef9668456dbd3b303a0fc67ce",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1781209869,
+          "wallet_close_ts": 1781213658
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 40,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779930005,
+          "cached_price": 0.9865,
+          "cached_source": "history",
+          "common_resolution_ts": 1780133219,
+          "ledger_observation_ts": 1779930005,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9865,
+          "ledger_resolution_ts": 1780133219,
+          "raw_asset_sha256": "69f8d1785cfd0c0f3c5d78dc5e2121e092ca240bb12df613528d2bcf680ef701",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1779928856,
+          "wallet_close_ts": 1780133306
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 41,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782136805,
+          "cached_price": 0.984,
+          "cached_source": "history",
+          "common_resolution_ts": 1782139325,
+          "ledger_observation_ts": 1782136805,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.984,
+          "ledger_resolution_ts": 1782139325,
+          "raw_asset_sha256": "210779a6dca3ac8ba94c90f327d97aaf40b0b110bac3cb796a71c33e4e8b7909",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1782135578,
+          "wallet_close_ts": 1782139337
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 42,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780934405,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1780937329,
+          "ledger_observation_ts": 1780934405,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1780937329,
+          "raw_asset_sha256": "c56920761e63c5e6797e4213486006440deb45972e1c6d8c841757190e10c951",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1780933195,
+          "wallet_close_ts": 1780937347
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 43,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1784185208,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1784185777,
+          "ledger_observation_ts": 1784185208,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1784185777,
+          "raw_asset_sha256": "dc25422c9944d075f7acc16dec4f3c9b9e374df5bcddc3853999e895ab35b5e6",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1784181968,
+          "wallet_close_ts": 1784185787
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 44,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783443612,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1783446737,
+          "ledger_observation_ts": 1783443612,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1783446737,
+          "raw_asset_sha256": "d0e5b12ccd68414ef433496d37b2ad446cfaac0baba63b6d9a118583dc6156a2",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1783443032,
+          "wallet_close_ts": 1783446749
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 45,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779638406,
+          "cached_price": 0.5005,
+          "cached_source": "history",
+          "common_resolution_ts": 1779644730,
+          "ledger_observation_ts": 1779638406,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.5005,
+          "ledger_resolution_ts": 1779644730,
+          "raw_asset_sha256": "c431bb48b9c01bac0a78af30a626677989e33a6812f57e28cc9d84b06cf49951",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1779636920,
+          "wallet_close_ts": 1779644744
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 46,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783202406,
+          "cached_price": 0.53,
+          "cached_source": "history",
+          "common_resolution_ts": 1783205870,
+          "ledger_observation_ts": 1783202406,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.53,
+          "ledger_resolution_ts": 1783205870,
+          "raw_asset_sha256": "6b0ccaa03e00da746b89e9a5edb020cc1daefd34a296a0e6d4f0897b7b4e5dec",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1783202179,
+          "wallet_close_ts": 1783206046
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 47,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1781730008,
+          "cached_price": 0.1935,
+          "cached_source": "history",
+          "common_resolution_ts": 1782885836,
+          "ledger_observation_ts": 1781730008,
+          "ledger_outcome": 0.0,
+          "ledger_price": 0.1935,
+          "ledger_resolution_ts": 1782885836,
+          "raw_asset_sha256": "23c61078fb17385a617854b8d5fd1f36ff1b901bf264bf7cfb7006031030f25a",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1781728957,
+          "wallet_close_ts": 1782012304
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 48,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1781744405,
+          "cached_price": 0.875,
+          "cached_source": "history",
+          "common_resolution_ts": 1781746487,
+          "ledger_observation_ts": 1781744405,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.875,
+          "ledger_resolution_ts": 1781746487,
+          "raw_asset_sha256": "6e35bc23256ed440ad604fe4a9cf20fe006a18aab5e4bbade65cece102317a68",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1781742790,
+          "wallet_close_ts": 1781746499
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 49,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782763207,
+          "cached_price": 0.51,
+          "cached_source": "history",
+          "common_resolution_ts": 1782773071,
+          "ledger_observation_ts": 1782763207,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.51,
+          "ledger_resolution_ts": 1782773071,
+          "raw_asset_sha256": "d97a1a08bf911bcf4a8f8977363f1caecc8ed590e0c9775fe647ced5bcd11681",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1782762857,
+          "wallet_close_ts": 1782773083
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 50,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779739206,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1779740577,
+          "ledger_observation_ts": 1779739206,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1779740577,
+          "raw_asset_sha256": "3465320c07798e8a458e05b842a01ff6e5c5b87103d797905fea0989c0846c3b",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1779737331,
+          "wallet_close_ts": 1779740630
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 51,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779656407,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1779662109,
+          "ledger_observation_ts": 1779656407,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1779662109,
+          "raw_asset_sha256": "cf36c412b8378b6040c02e5e089be0476c18540ffc87aa284121892a3134e769",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1779654532,
+          "wallet_close_ts": 1779662148
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 52,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782414021,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1782417722,
+          "ledger_observation_ts": 1782414021,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1782417722,
+          "raw_asset_sha256": "55f410bc40e010a4f3fa08a989d0136341c86543e961617d519564366caaaa7d",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1782414005,
+          "wallet_close_ts": 1782417734
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 53,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780495205,
+          "cached_price": 0.56,
+          "cached_source": "history",
+          "common_resolution_ts": 1780497568,
+          "ledger_observation_ts": 1780495205,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.56,
+          "ledger_resolution_ts": 1780497568,
+          "raw_asset_sha256": "ec1bdfd46612a1ec3bc0c57f516d9fee2862b3105530c7699343fd8a506e1bfd",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1780495166,
+          "wallet_close_ts": 1780497586
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 54,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779912011,
+          "cached_price": 0.899,
+          "cached_source": "history",
+          "common_resolution_ts": 1779930427,
+          "ledger_observation_ts": 1779912011,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.899,
+          "ledger_resolution_ts": 1779930427,
+          "raw_asset_sha256": "309f34f22963f6a545a4bea507e9f8af23353d298a5d68816b470527cdc29501",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1779911594,
+          "wallet_close_ts": 1779930444
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 55,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782918005,
+          "cached_price": 0.963,
+          "cached_source": "history",
+          "common_resolution_ts": 1782921026,
+          "ledger_observation_ts": 1782918005,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.963,
+          "ledger_resolution_ts": 1782921026,
+          "raw_asset_sha256": "95c4e59cdf3c9578feb835c1efbe7407329111f922f57980b2ba1bc6f667522e",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1782917210,
+          "wallet_close_ts": 1782921038
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 56,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782867620,
+          "cached_price": 0.9405,
+          "cached_source": "history",
+          "common_resolution_ts": 1782944455,
+          "ledger_observation_ts": 1782867620,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9405,
+          "ledger_resolution_ts": 1782944455,
+          "raw_asset_sha256": "7ecaebad453592498bd4814294efbc719a1d9f7586ec1303697227b03f770f1d",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1782867218,
+          "wallet_close_ts": 1782865489
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 57,
+        "raw_buy": true,
+        "wallet_clock_admissible": false,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783868405,
+          "cached_price": 0.5015,
+          "cached_source": "history",
+          "common_resolution_ts": 1783869896,
+          "ledger_observation_ts": 1783868405,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.5015,
+          "ledger_resolution_ts": 1783869896,
+          "raw_asset_sha256": "9cd70aad8adf394405e1e98869ab7595e7d84f6c27648a3418084e3ce4264411",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1783866200,
+          "wallet_close_ts": 1783869907
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 58,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783234806,
+          "cached_price": 0.99,
+          "cached_source": "history",
+          "common_resolution_ts": 1783238090,
+          "ledger_observation_ts": 1783234806,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.99,
+          "ledger_resolution_ts": 1783238090,
+          "raw_asset_sha256": "a895c2f10ba67a579918635d7b61fd4dfcdf797dabb2cc5b5a437458cde4cc56",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1783234375,
+          "wallet_close_ts": 1783238102
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 59,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780257606,
+          "cached_price": 0.905,
+          "cached_source": "history",
+          "common_resolution_ts": 1780294754,
+          "ledger_observation_ts": 1780257606,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.905,
+          "ledger_resolution_ts": 1780294754,
+          "raw_asset_sha256": "4bda7c3561721758f396eee6b17150e64f381629fae749abaf7ffa593fdad7c3",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1780256995,
+          "wallet_close_ts": 1780294770
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 60,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783101609,
+          "cached_price": 0.535,
+          "cached_source": "history",
+          "common_resolution_ts": 1783102163,
+          "ledger_observation_ts": 1783101609,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.535,
+          "ledger_resolution_ts": 1783102163,
+          "raw_asset_sha256": "f0db160b2f2d562286b7231e6894343bee3b89d1d5df4cbc3b83aeb4ca9c3884",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1783100498,
+          "wallet_close_ts": 1783102175
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 61,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779681605,
+          "cached_price": 0.0055,
+          "cached_source": "history",
+          "common_resolution_ts": 1780351022,
+          "ledger_observation_ts": 1779681605,
+          "ledger_outcome": 0.0,
+          "ledger_price": 0.0055,
+          "ledger_resolution_ts": 1780351022,
+          "raw_asset_sha256": "7dbe11b0211caca6b8a44260d20d8d5f037810cbf0eb0c0d37c8ed136ec4136c",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1779681191,
+          "wallet_close_ts": 1780354448
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 62,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1784070007,
+          "cached_price": 0.5255,
+          "cached_source": "history",
+          "common_resolution_ts": 1784071379,
+          "ledger_observation_ts": 1784070007,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.5255,
+          "ledger_resolution_ts": 1784071379,
+          "raw_asset_sha256": "72c2075966e772259a1ed171a8d01ef07fb3d274e08170713a599452d8c2baab",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1784066630,
+          "wallet_close_ts": 1784071391
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 63,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782910804,
+          "cached_price": 0.9005,
+          "cached_source": "history",
+          "common_resolution_ts": 1782913252,
+          "ledger_observation_ts": 1782910804,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9005,
+          "ledger_resolution_ts": 1782913252,
+          "raw_asset_sha256": "e1256a79dffe27223b553427cc6fc8ed50cd6e6ce6ca5a6732bb1b90d0fb225f",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1782909440,
+          "wallet_close_ts": 1782913264
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 64,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780437608,
+          "cached_price": 0.97,
+          "cached_source": "history",
+          "common_resolution_ts": 1780674918,
+          "ledger_observation_ts": 1780437608,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.97,
+          "ledger_resolution_ts": 1780674918,
+          "raw_asset_sha256": "903371f65172739fb3c2de3d7d8dcf0c0b1300b89afd8429d0cdb6fba3e67156",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1780435946,
+          "wallet_close_ts": 1780674931
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 65,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1781996404,
+          "cached_price": 0.9855,
+          "cached_source": "history",
+          "common_resolution_ts": 1781996957,
+          "ledger_observation_ts": 1781996404,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9855,
+          "ledger_resolution_ts": 1781996957,
+          "raw_asset_sha256": "144f626430610d95981c633910149ada9659bf3171a4dd5d35e6bf3573302927",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1781993246,
+          "wallet_close_ts": 1781996966
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 66,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1784451610,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1784452017,
+          "ledger_observation_ts": 1784451610,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1784452017,
+          "raw_asset_sha256": "be0a2c3a41c3b56e0b604e6baf424601ac9a430f3111ee8279fb06156707014d",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1784448316,
+          "wallet_close_ts": 1784452029
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 67,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1784433603,
+          "cached_price": 0.9795,
+          "cached_source": "history",
+          "common_resolution_ts": 1784433988,
+          "ledger_observation_ts": 1784433603,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9795,
+          "ledger_resolution_ts": 1784433988,
+          "raw_asset_sha256": "15b7cac556c01b271690c9321764819e5703d4508af2bbe38ca000628ae0adf1",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1784430193,
+          "wallet_close_ts": 1784434314
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 68,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780977605,
+          "cached_price": 0.5265,
+          "cached_source": "history",
+          "common_resolution_ts": 1780979511,
+          "ledger_observation_ts": 1780977605,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.5265,
+          "ledger_resolution_ts": 1780979511,
+          "raw_asset_sha256": "c059657b7528983ae6b3df240ecaaff964a4fb79c2487e9e835c3f3b2eb37b78",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1780975755,
+          "wallet_close_ts": 1780979523
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 69,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779530405,
+          "cached_price": 0.602,
+          "cached_source": "history",
+          "common_resolution_ts": 1779535117,
+          "ledger_observation_ts": 1779530405,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.602,
+          "ledger_resolution_ts": 1779535117,
+          "raw_asset_sha256": "a3f129953470f727566474beadb448dc9fa8a866ffdf26c9d99da0d0bbe18e59",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1779530294,
+          "wallet_close_ts": 1779535133
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 70,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779739204,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1779740577,
+          "ledger_observation_ts": 1779739204,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1779740577,
+          "raw_asset_sha256": "e358c94605b768d37e019a8681a9b104092606c9e460d7f2e8fcfc342b862c58",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1779737335,
+          "wallet_close_ts": 1779740628
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 71,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783054803,
+          "cached_price": 0.975,
+          "cached_source": "history",
+          "common_resolution_ts": 1783056145,
+          "ledger_observation_ts": 1783054803,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.975,
+          "ledger_resolution_ts": 1783056145,
+          "raw_asset_sha256": "375c46efedea49c07df723fb111ccf80e6733303b416ca21ca8d8e54bd4a388e",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1783052446,
+          "wallet_close_ts": 1783056280
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 72,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779505212,
+          "cached_price": 0.525,
+          "cached_source": "history",
+          "common_resolution_ts": 1779510585,
+          "ledger_observation_ts": 1779505212,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.525,
+          "ledger_resolution_ts": 1779510585,
+          "raw_asset_sha256": "52be252e45b378394087d106fc5171147dbbf132659eae3d19ab3d0e24445e14",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1779502373,
+          "wallet_close_ts": 1779510599
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 73,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782424831,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1782426950,
+          "ledger_observation_ts": 1782424831,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1782426950,
+          "raw_asset_sha256": "d1b2fa45c24c09a264009a775d36fd18c973c7b3daf6ce6f0b02a9fbd7908427",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1782423236,
+          "wallet_close_ts": 1782426962
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 74,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779908421,
+          "cached_price": 0.955,
+          "cached_source": "history",
+          "common_resolution_ts": 1779910655,
+          "ledger_observation_ts": 1779908421,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.955,
+          "ledger_resolution_ts": 1779910655,
+          "raw_asset_sha256": "3922d139b223771e5da2e43783ab7c1e5e9bfb7dd550a77de705f6b52680c10c",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1779906891,
+          "wallet_close_ts": 1779910676
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 75,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1781481609,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1781483103,
+          "ledger_observation_ts": 1781481609,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1781483103,
+          "raw_asset_sha256": "12fb17856608c41e24521f51517ed4110f4797a4ee96601eb3e67a1c0d1ca69d",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1781479242,
+          "wallet_close_ts": 1781483143
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 76,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783047606,
+          "cached_price": 0.975,
+          "cached_source": "history",
+          "common_resolution_ts": 1783048883,
+          "ledger_observation_ts": 1783047606,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.975,
+          "ledger_resolution_ts": 1783048883,
+          "raw_asset_sha256": "17d33a3f4ab0263952c20d3b8d052c16c57061f99a68c902490d11305580a048",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1783045156,
+          "wallet_close_ts": 1783048895
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 77,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780372805,
+          "cached_price": 0.986,
+          "cached_source": "history",
+          "common_resolution_ts": 1780554993,
+          "ledger_observation_ts": 1780372805,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.986,
+          "ledger_resolution_ts": 1780554993,
+          "raw_asset_sha256": "aaa2a3f22f953082dcf7a8c58c91f8875a918f66fb1c3def53f69891bbcb0040",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1780371585,
+          "wallet_close_ts": 1780555044
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 78,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780351208,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1780358657,
+          "ledger_observation_ts": 1780351208,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1780358657,
+          "raw_asset_sha256": "64bac993c99028b138ccaacb3b9ff26558a482c5419aae23937f97fdc3d4ff6f",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1780349417,
+          "wallet_close_ts": 1780358671
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 79,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779739203,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1779740588,
+          "ledger_observation_ts": 1779739203,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1779740588,
+          "raw_asset_sha256": "0097fee5b32bf5e7f8c5f3ccb7115d362f42327821efc9be02bd5aa0a5945aa3",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1779737328,
+          "wallet_close_ts": 1779740607
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 80,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782802805,
+          "cached_price": 0.6775,
+          "cached_source": "history",
+          "common_resolution_ts": 1782805415,
+          "ledger_observation_ts": 1782802805,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.6775,
+          "ledger_resolution_ts": 1782805415,
+          "raw_asset_sha256": "0b87ad3135d80396423f88ca7cea8ff1967790f12b5bed15979871b3a089c313",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1782801415,
+          "wallet_close_ts": 1782805427
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 81,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780369205,
+          "cached_price": 0.915,
+          "cached_source": "history",
+          "common_resolution_ts": 1780442998,
+          "ledger_observation_ts": 1780369205,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.915,
+          "ledger_resolution_ts": 1780442998,
+          "raw_asset_sha256": "cf36a54a531a8c1055c6c14d286ffc2647c7dfa32d68d6882062191eb4c6050e",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1780368492,
+          "wallet_close_ts": 1780443446
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 82,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783767606,
+          "cached_price": 0.951,
+          "cached_source": "history",
+          "common_resolution_ts": 1783770746,
+          "ledger_observation_ts": 1783767606,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.951,
+          "ledger_resolution_ts": 1783770746,
+          "raw_asset_sha256": "14db46f373306cd2445906c2568811c21fca00b9901ec56396c33d9fbe09cbd8",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1783766942,
+          "wallet_close_ts": 1783770758
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 83,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1781125206,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1781128371,
+          "ledger_observation_ts": 1781125206,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1781128371,
+          "raw_asset_sha256": "32c6eaa6db139d1d73a3867a7a43adfbaf8b62579b98b21cd87595846d04670e",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1781124601,
+          "wallet_close_ts": 1781128380
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 84,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1784329210,
+          "cached_price": 0.901,
+          "cached_source": "history",
+          "common_resolution_ts": 1784332438,
+          "ledger_observation_ts": 1784329210,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.901,
+          "ledger_resolution_ts": 1784332438,
+          "raw_asset_sha256": "e01edde794628303391952cbf362b831bd3ae8839da0badc0d23cf2eacce31b1",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1784328876,
+          "wallet_close_ts": 1784332537
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 85,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1782421206,
+          "cached_price": 0.9005,
+          "cached_source": "history",
+          "common_resolution_ts": 1782423712,
+          "ledger_observation_ts": 1782421206,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9005,
+          "ledger_resolution_ts": 1782423712,
+          "raw_asset_sha256": "34e978f27eb5acea6db9c5f684234930a3c6557270f9fb98fa583c2c07d4c807",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1782419998,
+          "wallet_close_ts": 1782423724
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 86,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783238404,
+          "cached_price": 0.9005,
+          "cached_source": "history",
+          "common_resolution_ts": 1783238767,
+          "ledger_observation_ts": 1783238404,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9005,
+          "ledger_resolution_ts": 1783238767,
+          "raw_asset_sha256": "07e31f6d051dc2b75b2707e94c4856822d8590e3532ee44ea2d1e464b8ac515a",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1783234957,
+          "wallet_close_ts": 1783238779
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 87,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780182006,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1780184618,
+          "ledger_observation_ts": 1780182006,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1780184618,
+          "raw_asset_sha256": "fe8d809e27925df61b95f0596fe60c5d846b3c45c48732feaeafd2205efdd4bf",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1780181353,
+          "wallet_close_ts": 1780184656
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 88,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783929607,
+          "cached_price": 0.985,
+          "cached_source": "history",
+          "common_resolution_ts": 1783930961,
+          "ledger_observation_ts": 1783929607,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.985,
+          "ledger_resolution_ts": 1783930961,
+          "raw_asset_sha256": "31a70069105564d6fc2d676c46fdd2f3ef331f05587abb5039e1baf2fae7af94",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1783927280,
+          "wallet_close_ts": 1783930972
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 89,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780866006,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1780867686,
+          "ledger_observation_ts": 1780866006,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1780867686,
+          "raw_asset_sha256": "fb6328a6fa30807606ab85f47a4049733f09913545a31dea79470e6716323093",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1780865799,
+          "wallet_close_ts": 1780867699
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 90,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1781596804,
+          "cached_price": 0.953,
+          "cached_source": "history",
+          "common_resolution_ts": 1781599363,
+          "ledger_observation_ts": 1781596804,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.953,
+          "ledger_resolution_ts": 1781599363,
+          "raw_asset_sha256": "1c20c6c691c1a6319e407db76e9e091a5ef5b133bd867f9f32965f9dbd15f90f",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1781595691,
+          "wallet_close_ts": 1781599374
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 91,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780437608,
+          "cached_price": 0.984,
+          "cached_source": "history",
+          "common_resolution_ts": 1780512835,
+          "ledger_observation_ts": 1780437608,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.984,
+          "ledger_resolution_ts": 1780512835,
+          "raw_asset_sha256": "003937cc9b5125ff30a4ab30aa08b0828204777ab914da1e2d3fb4fbc2a2b714",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1780435904,
+          "wallet_close_ts": 1780512853
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 92,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1784070007,
+          "cached_price": 0.5255,
+          "cached_source": "history",
+          "common_resolution_ts": 1784071379,
+          "ledger_observation_ts": 1784070007,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.5255,
+          "ledger_resolution_ts": 1784071379,
+          "raw_asset_sha256": "e327765cf8b080136e706ed43e22659e4e311708d6564bc0451ecbe7b47ee1f2",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1784066630,
+          "wallet_close_ts": 1784071391
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 93,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780902004,
+          "cached_price": 0.942,
+          "cached_source": "history",
+          "common_resolution_ts": 1780902754,
+          "ledger_observation_ts": 1780902004,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.942,
+          "ledger_resolution_ts": 1780902754,
+          "raw_asset_sha256": "d9d71d075905712c473445204105372866dc19e3866a1f0df1f72d90f4239471",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1780899016,
+          "wallet_close_ts": 1780902766
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 94,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1779735603,
+          "cached_price": 0.53,
+          "cached_source": "history",
+          "common_resolution_ts": 1779740408,
+          "ledger_observation_ts": 1779735603,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.53,
+          "ledger_resolution_ts": 1779740408,
+          "raw_asset_sha256": "22ddb5da78f20c3cef58021aa856e9efd148cf45857ecb2593dddef0f7ff359d",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1779734782,
+          "wallet_close_ts": 1779740420
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 95,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783188007,
+          "cached_price": 0.9,
+          "cached_source": "history",
+          "common_resolution_ts": 1783189856,
+          "ledger_observation_ts": 1783188007,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9,
+          "ledger_resolution_ts": 1783189856,
+          "raw_asset_sha256": "a7d466671a2e95c1d2601ccaf76b8fbc4bc7707c0f6c4cda2e5ba5f351e507ec",
+          "raw_outcome_index": 0,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            1.0,
+            0.0
+          ],
+          "target_ts": 1783186304,
+          "wallet_close_ts": 1783189880
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 96,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1783177204,
+          "cached_price": 0.535,
+          "cached_source": "history",
+          "common_resolution_ts": 1783191970,
+          "ledger_observation_ts": 1783177204,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.535,
+          "ledger_resolution_ts": 1783191970,
+          "raw_asset_sha256": "b42b9e41ec6f19e6b0786cfb8b57b3ac42eba64485ed163032a6e798533ac1a6",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1783176814,
+          "wallet_close_ts": 1783191982
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 97,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1780333206,
+          "cached_price": 0.979,
+          "cached_source": "history",
+          "common_resolution_ts": 1780342422,
+          "ledger_observation_ts": 1780333206,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.979,
+          "ledger_resolution_ts": 1780342422,
+          "raw_asset_sha256": "3b1bf101af839d97760997b88e63f1fd3494744c4b3de997c98dbd4ead6a8045",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1780332920,
+          "wallet_close_ts": 1780342435
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 98,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1784278804,
+          "cached_price": 0.9005,
+          "cached_source": "history",
+          "common_resolution_ts": 1784282046,
+          "ledger_observation_ts": 1784278804,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9005,
+          "ledger_resolution_ts": 1784282046,
+          "raw_asset_sha256": "b7dd3eebbbb81ebaa0e37a5162466276100c405ba90dcfa38aef91a9126f24ee",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1784278180,
+          "wallet_close_ts": 1784282058
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 99,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      },
+      {
+        "common_clock_admissible": true,
+        "common_clock_matches": true,
+        "evidence": {
+          "cached_observation_ts": 1784242808,
+          "cached_price": 0.9005,
+          "cached_source": "history",
+          "common_resolution_ts": 1784244943,
+          "ledger_observation_ts": 1784242808,
+          "ledger_outcome": 1.0,
+          "ledger_price": 0.9005,
+          "ledger_resolution_ts": 1784244943,
+          "raw_asset_sha256": "acd8a6ab387d2ff6b7a396a4cf483cc0c12b40a2cc9a24c4644424f9d574767d",
+          "raw_outcome_index": 1,
+          "raw_side": "BUY",
+          "reference_payouts": [
+            0.0,
+            1.0
+          ],
+          "target_ts": 1784241251,
+          "wallet_close_ts": 1784244955
+        },
+        "exact_token_quote_matches": true,
+        "indexed_payoff_matches": true,
+        "panel_event": 100,
+        "raw_buy": true,
+        "wallet_clock_admissible": true,
+        "wallet_clock_unique": true
+      }
+    ],
+    "frame": "Uniform sample without replacement from 1,470 frozen direct-history prospective follows.",
+    "matches": {
+      "common_clock_admissible": 100,
+      "common_clock_matches": 100,
+      "exact_token_quote_matches": 100,
+      "indexed_payoff_matches": 100,
+      "raw_buy": 100
+    },
+    "price_client_stats": {
+      "api_errors": 0,
+      "cache_hits": 200,
+      "cache_misses": 0,
+      "hit_rate": 1.0,
+      "trades_cache_hit_rate": 0,
+      "trades_cache_hits": 0,
+      "trades_cache_misses": 0,
+      "trades_fallback_succeeded": 0,
+      "trades_fallback_success_rate": 0,
+      "trades_fallback_used": 0
+    },
+    "sample_size": 100,
+    "scope": "Raw API records, frozen condition map, and exact-token cached histories. Not independent on-chain trade-side validation or historical feed-availability validation. The wallet-clock substitution changes only the final timestamp test on this fixed selected panel.",
+    "seed": 20261024,
+    "source_condition_db_sha256": "99486f1da21841c5e748ddc586f205321900103b1dca91cb6e66d01680c98642",
+    "source_ledger_sha256": "f1a23835b609098fab14873ae07bc53bd43ac75e7deaab1a6eb078dafd15831f",
+    "source_tape_summary_sha256": "57fcd1f3a5c04f9709e51023a549639d11ab9a6696b216c4ec05d5175410e8fb",
+    "wallet_clock_rejects": 2,
+    "wallet_clock_unique": 100
+  },
+  "schema_version": 1,
+  "source_sha256": "6b68027be373a07b25d40f320e67b73935eec2271c0f98e582348d9a674e7e46"
+}
