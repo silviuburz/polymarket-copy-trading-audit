@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Polymarket copy-trading audit | Burz, Chiru &amp; Rebedea</title>
+  <meta name="description" content="Auditing delayed copy-trading backtests on Polymarket: archived prices give +20.53% per trade, a leader-price floor gives -0.58%, and archived order books match the floor.">
+  <meta name="theme-color" content="#15304a">
+  <meta name="citation_title" content="Realistic Entry Prices Turn Apparent Polymarket Copy-Trading Profits into Losses">
+  <meta name="citation_author" content="Burz, Silviu">
+  <meta name="citation_author" content="Chiru, Costin-Gabriel">
+  <meta name="citation_author" content="Rebedea, Traian">
+  <meta name="citation_journal_title" content="Finance Research Letters">
+  <meta name="citation_publication_date" content="2026">
+  <link rel="canonical" href="https://silviuburz.github.io/polymarket-copy-trading-audit/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Polymarket copy-trading audit | Burz, Chiru &amp; Rebedea">
+  <meta property="og:description" content="Auditing delayed copy-trading backtests on Polymarket: archived prices give +20.53% per trade, a leader-price floor gives -0.58%, and archived order books match the floor.">
+  <meta property="og:url" content="https://silviuburz.github.io/polymarket-copy-trading-audit/">
+  <meta property="og:image" content="https://silviuburz.github.io/polymarket-copy-trading-audit/assets/order-books.png">
+  <meta property="og:image:width" content="1953">
+  <meta property="og:image:height" content="937">
+  <meta property="og:image:alt" content="Order-book coverage and $100 trade returns on usable Polymarket order books under archived prices, the leader-price floor, and actual ask prices.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image:alt" content="Order-book coverage and $100 trade returns on usable Polymarket order books under archived prices, the leader-price floor, and actual ask prices.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page">
+    <header class="site-header">
+      <a class="project-name" href="#main">Polymarket copy-trading audit</a>
+      <nav aria-label="On this page">
+        <a href="#findings">Findings</a>
+        <a href="#abstract">Abstract</a>
+        <a href="#materials">Materials</a>
+        <a href="#citation">Cite</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="paper-title">
+        <div class="publication">
+          <span class="badge">Finance Research Letters</span>
+          <span class="publication-year">Accepted article &middot; December 2026</span>
+        </div>
+        <h1 id="paper-title">Realistic Entry Prices Turn Apparent Polymarket Copy-Trading Profits into Losses</h1>
+        <p class="authors">
+          <span class="author-item"><span class="author-profile">
+            <a href="https://orcid.org/0009-0007-3074-8414">Silviu Burz</a>
+            <a class="author-website" href="https://silviuburz.com/" rel="author" aria-label="Silviu Burz's personal website">Website</a>
+          </span><span aria-hidden="true">,</span></span>
+          <a href="https://orcid.org/0000-0002-1142-8008">Costin-Gabriel Chiru</a>
+          <span aria-hidden="true">&amp;</span>
+          <a href="https://orcid.org/0000-0002-7255-5537">Traian Rebedea</a>
+        </p>
+        <p class="affiliation">Georgia Institute of Technology &middot; National University of Science and Technology POLITEHNICA Bucharest</p>
+        <p class="hero-summary">Public blockchain records let anyone simulate copying top-ranked Polymarket traders. Do delayed followers earn the returns these backtests report, or does the entry-price rule create them?</p>
+        <div class="actions">
+          <a class="button button-primary" href="https://github.com/silviuburz/polymarket-copy-trading-audit">Code &amp; replication <span aria-hidden="true">&nearr;</span></a>
+          <a class="button button-secondary" href="https://github.com/silviuburz/polymarket-copy-trading-audit/blob/main/RESULTS_INDEX.md">Results index <span aria-hidden="true">&nearr;</span></a>
+          <a class="text-link" href="#citation">Cite this work <span aria-hidden="true">&darr;</span></a>
+        </div>
+        <p class="doi">Accepted for publication in <em>Finance Research Letters</em> (December 9, 2026; article FRL_111223). DOI and ScienceDirect link will be added upon online publication.</p>
+      </section>
+
+      <figure class="instrument">
+        <div class="figure-heading">
+          <span class="eyebrow">Order-book coverage and $100 fill returns</span>
+          <a href="assets/order-books.png" target="_blank" rel="noopener">Open full-size figure <span aria-hidden="true">&nearr;</span></a>
+        </div>
+        <a class="figure-link" href="assets/order-books.png" target="_blank" rel="noopener" aria-label="Open Figure 2 at full size">
+          <img src="assets/order-books.png" width="1953" height="937"
+            alt="Two panels from Figure 2: Panel A shows order-book coverage across 1,470 Days 1-60 copied trades (368 not captured, 603 stale, 354 no ask, 13 thin, 132 usable); Panel B shows mean $100 trade returns on the 132 usable books, where actual book prices (-7.18%) track the leader-price floor (-6.62%) instead of archived prices (+7.09%).">
+        </a>
+        <figcaption><strong>Where order books offered $100 of shares, book prices matched the floor, not archived prices.</strong>
+          Across 1,470 Days 1&ndash;60 copied trades, 971 lacked a timely book (&le; 30 minutes old), 354 had an observed book with no ask at any price, and 13 offered less than $100.
+          On the 132 usable books, mean returns are +7.09% at the archived price plus one cent, &minus;6.62% under the leader-price floor, and &minus;7.18% at actual ask prices.</figcaption>
+      </figure>
+
+      <section class="section findings" id="findings" aria-labelledby="findings-title">
+        <div class="section-heading">
+          <p class="eyebrow">Main findings</p>
+          <h2 id="findings-title">On the exact same 1,470 copied trades, the entry-price rule alone decides whether copying looks profitable.</h2>
+        </div>
+        <div class="finding-grid">
+          <div class="result">
+            <div class="headline-stats">
+              <div class="stat-block">
+                <p class="result-label">Archived-price rule (<em>m</em> + $0.01)</p>
+                <p class="result-number"><span data-claim="d60-archived">+20.53%</span> <span class="result-unit">per copied trade, Days 1&ndash;60</span></p>
+                <p class="interval">About 3&times; the leaders' own <span data-claim="d60-leader-own">+6.89%</span> return on the same <span data-claim="d60-n">1,470</span> purchases held to settlement (95% CI [<span data-claim="d60-archived-low">+10.55</span>, <span data-claim="d60-archived-high">+30.50</span>], descriptive).</p>
+              </div>
+              <div class="stat-block">
+                <p class="result-label">Leader-price floor</p>
+                <p class="result-number"><span data-claim="d60-floor">&minus;0.58%</span> <span class="result-unit">same 1,470 trades, Days 1&ndash;60</span></p>
+                <p class="interval">Requiring the follower to pay at least the leader's fill turns the mean negative (95% CI [<span data-claim="d60-floor-low">&minus;2.68</span>, <span data-claim="d60-floor-high">+1.52</span>], descriptive).</p>
+              </div>
+            </div>
+            <ul class="key-metrics">
+              <li><strong><span data-claim="r1-book">&minus;7.18%</span> at archived order-book prices</strong> on the <span data-claim="r1-usable">132</span> usable books, tracking the floor (<span data-claim="r1-floor">&minus;6.62%</span>) rather than archived prices (<span data-claim="r1-archived">+7.09%</span>); asks at or below <em>m</em> + $0.01 filled the full $100 on only <span data-claim="r1-full-share">41.7%</span> of usable books.</li>
+              <li><strong><span data-claim="top2-share">90.41%</span> from two wallets:</strong> two short-horizon carry accounts generate 1,329 of the 1,470 Days 1&ndash;60 copies and account for about 20 of the 21 percentage points between the price rules.</li>
+              <li><strong><span data-claim="proposals-before-tp">1,314</span> of 1,470 after oracle proposals:</strong> on-chain UMA records show an outcome was already proposed before the follower's price observation (<span data-claim="proposals-before-buy">1,274</span> even before the leader's own purchase), including all 977 trades settling within one hour.</li>
+              <li><strong><span data-claim="grid-positive-ci">0</span> of <span data-claim="grid-total">1,030</span> sensitivity cases</strong> across the historical arm and cumulative Days 1&ndash;150 windows achieve a 95% CI wholly above zero under the floor; ranking only on midrange prices ([0.15, 0.85]) removes nearly all of the archived-price gain (<span data-claim="midrange-150-archived">+0.80%</span> archived, <span data-claim="midrange-150-floor">&minus;3.62%</span> floored over Days 1&ndash;150).</li>
+            </ul>
+          </div>
+          <aside class="result-context" aria-label="How to interpret this result">
+            <p><strong>1,054 leaderboard wallets, two study arms.</strong> We apply a four-clock audit protocol to a retrospective historical arm (2023-01-01 to 2026-05-02; <span data-claim="hist-n">3,807</span> direct follows, <span data-claim="hist-floor">&minus;13.65%</span> floored and <span data-claim="hist-archived">&minus;10.29%</span> archived) and a prospective arm with wallets fixed beforehand (Days 1&ndash;150, 2026-05-23 to 2026-10-19; &minus;1.84% floored and +15.52% archived across 3,246 follows).</p>
+            <p><strong>Why archived prices mislead:</strong> On <span data-claim="r1-no-ask">354</span> of 499 timely observed books, there was no ask at any price. On <span data-claim="probe-no-ask-matches">331</span> of the <span data-claim="probe-no-ask-total">353</span> empty-ask books with bids, Polymarket's archived price sat within 0.5 cents of halfway between the best bid and $1, crediting simulated buyers with fills no seller offered.</p>
+            <p class="scope-note">Delayed public-feed backtests, before fees, blockchain gas, and market impact. Usable books cover only 132 of 1,470 trades (63 of 1,329 for the two most active wallets), so the book check tests the archived-price rule rather than measuring the live return of the full policy.</p>
+          </aside>
+        </div>
+
+        <figure class="instrument">
+          <div class="figure-heading">
+            <span class="eyebrow">Price ranges and leader concentration</span>
+            <a href="assets/returns-and-concentration.png" target="_blank" rel="noopener">Open full-size figure <span aria-hidden="true">&nearr;</span></a>
+          </div>
+          <a class="figure-link" href="assets/returns-and-concentration.png" target="_blank" rel="noopener" aria-label="Open Figure 3 at full size">
+            <img src="assets/returns-and-concentration.png" width="1890" height="1595"
+              alt="Three panels from Figure 3: Panel A decomposes historical and Days 1-60 mean returns into sub-cent longshots and interior prices; Panel B shows L1 and L2 account for 90.41% of Days 1-60 follows; Panel C plots within-leader mean returns under the leader-price floor versus archived prices.">
+          </a>
+          <figcaption><strong>Sub-cent longshots drive historical losses, and two wallets drive the prospective gap.</strong>
+            In the historical arm, trades priced below $0.01 (all of which lose) account for over half of the &minus;13.65% floored loss.
+            In Days 1&ndash;60, leaders L1 (677 trades) and L2 (652 trades) generate 90.41% of copied trades and nearly all of the gap between archived-price and floored returns.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section abstract" id="abstract" aria-labelledby="abstract-title">
+        <div class="section-heading">
+          <p class="eyebrow">The paper</p>
+          <h2 id="abstract-title">Abstract</h2>
+        </div>
+        <div class="abstract-text" id="paper-abstract">
+          <p>Public blockchain records let anyone simulate copying top-ranked traders in a
+            prediction market. We ask whether these simulations measure returns that a
+            delayed follower could earn. Each day, we rank Polymarket leaderboard wallets
+            on positions resolved before the ranking, copy the top wallets' purchases at
+            least one hour later, and hold each copy to settlement. In Days 1&ndash;60 of a
+            prospective sample, the 1,470 copied trades average +20.53% per trade at the
+            archived public price plus one cent, about three times the leaders' own
+            return on the same purchases held to settlement. The same trades average
+            &minus;0.58% when the follower must pay at least the leader's price, a floor that
+            we added after data collection. Thus the entry-price rule alone decides
+            whether copying seems profitable. Only 132 of these trades had an archived
+            order book at most 30 minutes old that offered a $100 purchase. For these
+            trades, the book price gave about the floored return, not the archived-price
+            return. Two wallets account for most copied trades, and they mainly bought
+            near-certain contracts after an outcome had been proposed on-chain.
+            Copy-trading evaluations should compare entry prices with the leaders' fills
+            and with order books, and report oracle timing and leader concentration.</p>
+        </div>
+      </section>
+
+      <section class="section materials" id="materials" aria-labelledby="materials-title">
+        <div class="section-heading">
+          <p class="eyebrow">Code &amp; replication</p>
+          <h2 id="materials-title">Check every number. Redraw every figure. Re-run both parts offline.</h2>
+        </div>
+        <p>The repository contains the full simulation, audit, and figure-generation code, pinned
+          Python requirements, checked-in reference outputs, a results index mapping every table,
+          figure, and prose number to its source field, and a one-command runner
+          (<code>reproduce_all.py</code>). Two frozen normalized data archives (~1 GB each,
+          attached to GitHub releases <code>frl-v1</code> and <code>frl-r1</code>) let anyone
+          recompute every reported number, all <strong>1,030</strong> sensitivity cases, all
+          order-book, oracle-timing, midrange, and API checks, and all <strong>4</strong> article
+          figures offline without API keys or network calls after download.</p>
+        <p>Raw third-party collections (PMXT hourly order-book files, retired Polymarket Data API v1
+          wallet files, and daily snapshot archives) are not redistributed directly; the SHA-256
+          checksum and origin of every raw source file are recorded in <code>DATA_DICTIONARY.md</code>.</p>
+        <div class="resource-links">
+          <a href="https://github.com/silviuburz/polymarket-copy-trading-audit#start-here">Quick start &amp; offline replay <span aria-hidden="true">&nearr;</span></a>
+          <a href="https://github.com/silviuburz/polymarket-copy-trading-audit/blob/main/RESULTS_INDEX.md">Results index <span aria-hidden="true">&nearr;</span></a>
+          <a href="https://github.com/silviuburz/polymarket-copy-trading-audit/blob/main/DATA_DICTIONARY.md">Data dictionary <span aria-hidden="true">&nearr;</span></a>
+          <a href="https://github.com/silviuburz/polymarket-copy-trading-audit/releases/tag/frl-v1">Part 1 data (frl-v1) <span aria-hidden="true">&nearr;</span></a>
+          <a href="https://github.com/silviuburz/polymarket-copy-trading-audit/releases/tag/frl-r1">Part 2 data (frl-r1) <span aria-hidden="true">&nearr;</span></a>
+        </div>
+        <p class="snapshot">Want to check the headline numbers without downloading the 2 GB data archives?
+          Run <code>python3 reproduce_all.py --quick</code> (about 2 minutes) to run the unit tests,
+          verify all 324 Part 2 indexed values, and recompute the Part 1 headline returns from the
+          checked-in ledgers.</p>
+      </section>
+
+      <section class="section citation" id="citation" aria-labelledby="citation-title">
+        <div class="citation-heading">
+          <div class="section-heading">
+            <p class="eyebrow">Reference</p>
+            <h2 id="citation-title">Cite this work</h2>
+          </div>
+          <div class="citation-actions">
+            <button type="button" class="button button-small" id="copy-citation" hidden>Copy BibTeX</button>
+            <a class="text-link" href="citation.bib" download>Download .bib</a>
+          </div>
+        </div>
+        <pre class="citation-code" tabindex="0" aria-label="BibTeX citation"><code id="bibtex">@article{BurzChiruRebedea2026PolymarketCopy,
+  author  = {Burz, Silviu and Chiru, Costin-Gabriel and Rebedea, Traian},
+  title   = {Realistic Entry Prices Turn Apparent Polymarket Copy-Trading Profits into Losses},
+  journal = {Finance Research Letters},
+  year    = {2026},
+  note    = {Accepted for publication, December 2026. Volume, article number, and DOI will be added upon publication},
+  url     = {https://github.com/silviuburz/polymarket-copy-trading-audit}
+}</code></pre>
+        <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+        <noscript><p>Select the citation above or download the BibTeX file. Copying with the button requires JavaScript.</p></noscript>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Authors' project page for <em>Finance Research Letters</em>.
+        <a href="https://silviuburz.com/research/">More research by Silviu Burz</a>.</p>
+      <p>Code: <a href="https://github.com/silviuburz/polymarket-copy-trading-audit/blob/main/LICENSE-code">MIT</a>.
+        Derived data &amp; docs: <a href="https://github.com/silviuburz/polymarket-copy-trading-audit/blob/main/LICENSE-data">CC BY 4.0</a>.</p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -5,6 +5,10 @@ Silviu Burz, Costin-Gabriel Chiru, and Traian Rebedea. With this package you
 can find the source of every number in the article and recompute all of them
 offline from frozen data.
 
+**Project website:** [silviuburz.github.io/polymarket-copy-trading-audit](https://silviuburz.github.io/polymarket-copy-trading-audit/)
+
+Citation details are in [CITATION.cff](./CITATION.cff).
+
 ## Start here
 
 **Check a number without running anything.** Two guides describe the package:

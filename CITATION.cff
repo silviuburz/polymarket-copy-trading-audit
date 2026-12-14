@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the associated article."
+type: software
+title: "Polymarket copy-trading audit: replication materials"
+authors:
+  - family-names: Burz
+    given-names: Silviu
+    orcid: "https://orcid.org/0009-0007-3074-8414"
+  - family-names: Chiru
+    given-names: Costin-Gabriel
+    orcid: "https://orcid.org/0000-0002-1142-8008"
+  - family-names: Rebedea
+    given-names: Traian
+    orcid: "https://orcid.org/0000-0002-7255-5537"
+repository-code: "https://github.com/silviuburz/polymarket-copy-trading-audit"
+url: "https://silviuburz.github.io/polymarket-copy-trading-audit/"
+preferred-citation:
+  type: article
+  title: "Realistic Entry Prices Turn Apparent Polymarket Copy-Trading Profits into Losses"
+  authors:
+    - family-names: Burz
+      given-names: Silviu
+      orcid: "https://orcid.org/0009-0007-3074-8414"
+    - family-names: Chiru
+      given-names: Costin-Gabriel
+      orcid: "https://orcid.org/0000-0002-1142-8008"
+    - family-names: Rebedea
+      given-names: Traian
+      orcid: "https://orcid.org/0000-0002-7255-5537"
+  journal: "Finance Research Letters"
+  year: 2026
+  status: in-press
+  notes: "Accepted for publication, December 2026. Volume, article number, and DOI will be added upon publication."
