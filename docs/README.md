@@ -12,6 +12,11 @@ The author line retains all three ORCID profiles and includes a link to
 to [Silviu Burz's research overview](https://silviuburz.com/research/). The
 project's canonical address remains on GitHub Pages.
 
+The affiliation numbers are 1 for Georgia Institute of Technology and 2 for
+National University of Science and Technology POLITEHNICA Bucharest. Burz
+lists both; Chiru and Rebedea list only 2. Match the journal proof if its
+affiliation order differs.
+
 **Website:** [silviuburz.github.io/polymarket-copy-trading-audit](https://silviuburz.github.io/polymarket-copy-trading-audit/)
 
 ## Local preview

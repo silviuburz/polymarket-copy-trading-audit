@@ -21,6 +21,7 @@ class PaperPage(HTMLParser):
         self.stack = []
         self.values = {}
         self.meta = {}
+        self.author_affiliations = {}
         self.images = []
         self.scripts = []
         self.visible = []
@@ -39,6 +40,8 @@ class PaperPage(HTMLParser):
             key = attributes.get("name") or attributes.get("property")
             if key:
                 self.meta.setdefault(key, []).append(attributes["content"])
+        if tag == "a" and attributes.get("href", "").startswith("https://orcid.org/"):
+            self.author_affiliations[attributes["href"]] = attributes.get("aria-describedby", "").split()
         if tag == "img":
             self.images.append(attributes)
         if tag == "script":
@@ -97,6 +100,18 @@ class PaperSiteTests(unittest.TestCase):
         self.assertEqual(self.page.meta["citation_journal_title"], ["Finance Research Letters"])
         self.assertIn("https://silviuburz.com/", self.page.links)
         self.assertIn("https://silviuburz.com/research/", self.page.links)
+
+    def test_authors_reference_their_affiliations(self):
+        self.assertEqual(self.page.author_affiliations, {
+            "https://orcid.org/0009-0007-3074-8414": ["affiliation-1", "affiliation-2"],
+            "https://orcid.org/0000-0002-1142-8008": ["affiliation-2"],
+            "https://orcid.org/0000-0002-7255-5537": ["affiliation-2"],
+        })
+        self.assertEqual(self.page.values["affiliation-1"], "Georgia Institute of Technology")
+        self.assertEqual(
+            self.page.values["affiliation-2"],
+            "National University of Science and Technology POLITEHNICA Bucharest",
+        )
 
     def test_visible_results_match_reference_artifacts(self):
         primary = json.loads((METRICS / "leader_price_floor_primary_20261119.json").read_text(encoding="utf-8"))
