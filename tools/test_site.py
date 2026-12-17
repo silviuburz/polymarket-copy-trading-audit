@@ -181,6 +181,19 @@ class PaperSiteTests(unittest.TestCase):
         self.assertIn("{Burz, Silviu and Chiru, Costin-Gabriel and Rebedea, Traian}", citation)
         self.assertIn("{Finance Research Letters}", citation)
 
+    def test_dois_agree_across_page_bibtex_and_citation_file(self):
+        article, archive = "10.1016/j.frl.2026.111223", "10.5281/zenodo.25319504"
+        self.assertEqual(self.page.meta["citation_doi"], [article])
+        self.assertIn(f"https://doi.org/{article}", self.page.links)
+        self.assertIn(f"https://doi.org/{archive}", self.page.links)
+        self.assertIn(f"doi     = {{{article}}}", (SITE / "citation.bib").read_text(encoding="utf-8"))
+        cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+        self.assertIn(f'\ndoi: "{archive}"', cff)
+        self.assertIn(f'\n  doi: "{article}"', cff)
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn(f"https://doi.org/{article}", readme)
+        self.assertIn(f"https://doi.org/{archive}", readme)
+
     def test_figures_and_social_preview_dimensions_match_files(self):
         self.assertEqual(len(self.page.images), 2)
         for image in self.page.images:

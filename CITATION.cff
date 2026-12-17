@@ -14,6 +14,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-7255-5537"
 repository-code: "https://github.com/silviuburz/polymarket-copy-trading-audit"
 url: "https://silviuburz.github.io/polymarket-copy-trading-audit/"
+doi: "10.5281/zenodo.25319504"
 preferred-citation:
   type: article
   title: "Realistic Entry Prices Turn Apparent Polymarket Copy-Trading Profits into Losses"
@@ -29,5 +30,6 @@ preferred-citation:
       orcid: "https://orcid.org/0000-0002-7255-5537"
   journal: "Finance Research Letters"
   year: 2026
+  doi: "10.1016/j.frl.2026.111223"
   status: in-press
-  notes: "Accepted for publication, December 2026. Volume, article number, and DOI will be added upon publication."
+  notes: "Accepted 9 December 2026; article 111223. The volume will be added upon publication."

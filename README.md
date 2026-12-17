@@ -1,11 +1,24 @@
 # Realistic Entry Prices Turn Apparent Polymarket Copy-Trading Profits into Losses
 
+[![Article DOI](https://img.shields.io/badge/Finance%20Research%20Letters-10.1016%2Fj.frl.2026.111223-eb6500)](https://doi.org/10.1016/j.frl.2026.111223)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319504.svg)](https://doi.org/10.5281/zenodo.25319504)
+[![Project page](https://img.shields.io/badge/project%20page-silviuburz.github.io-2ea44f)](https://silviuburz.github.io/polymarket-copy-trading-audit/)
+[![Code license: MIT](https://img.shields.io/badge/code-MIT-yellow)](LICENSE-code)
+[![Data license: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-data)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-3776ab?logo=python&logoColor=white)](requirements-lock.txt)
+
 Code, data, and reference outputs for the Finance Research Letters article by
 Silviu Burz, Costin-Gabriel Chiru, and Traian Rebedea. With this package you
 can find the source of every number in the article and recompute all of them
 offline from frozen data.
 
 **Project website:** [silviuburz.github.io/polymarket-copy-trading-audit](https://silviuburz.github.io/polymarket-copy-trading-audit/)
+
+**Article:** *Finance Research Letters*, article 111223 (in press),
+[doi:10.1016/j.frl.2026.111223](https://doi.org/10.1016/j.frl.2026.111223).
+
+**Archived copy:** the code at tag `frl-r1` and both data archives are on
+Zenodo, [doi:10.5281/zenodo.25319504](https://doi.org/10.5281/zenodo.25319504).
 
 Citation details are in [CITATION.cff](./CITATION.cff).
 
@@ -75,6 +88,9 @@ python3 reproduce_all.py           # about 1.5 hours: downloads the data (about 
   `replication/logs/` keeps the full log.
 - If a step stops, for example for lack of disk space, the script says why and
   what to do. Run the same command again to continue: finished parts are kept.
+- To use the copies of the data archives on Zenodo instead of the GitHub
+  downloads, put both ZIP files in `replication/data/` before the full run.
+  The script checks their SHA-256 and does not download them again.
 - Options: `--part 1` or `--part 2` runs one part; `--work-dir PATH` puts the
   data and outputs on another disk; `--python PATH` chooses the Python
   interpreter. To remove everything that the script made, delete
@@ -86,7 +102,9 @@ what each run recomputes, and where the code is.
 ## Run the parts by hand
 
 Install the pinned packages with `python -m pip install -r requirements-lock.txt`.
-Download the two archives, compare their SHA-256 with the values below
+Download the two archives (from the links below, or from the
+[Zenodo record](https://doi.org/10.5281/zenodo.25319504), which holds the same
+files), compare their SHA-256 with the values below
 (`sha256sum` on Linux, `Get-FileHash -Algorithm SHA256` in PowerShell), and
 extract them outside the checkout:
 
