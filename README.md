@@ -4,7 +4,7 @@
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319504.svg)](https://doi.org/10.5281/zenodo.25319504)
 [![Project page](https://img.shields.io/badge/project%20page-silviuburz.github.io-2ea44f)](https://silviuburz.github.io/polymarket-copy-trading-audit/)
 [![Code license: MIT](https://img.shields.io/badge/code-MIT-yellow)](LICENSE-code)
-[![Data license: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-data)
+[![Derived data license: CC BY 4.0](https://img.shields.io/badge/derived%20data-CC%20BY%204.0-lightgrey)](LICENSE-data)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776ab?logo=python&logoColor=white)](requirements-lock.txt)
 
 Code, data, and reference outputs for the Finance Research Letters article by
