@@ -14,7 +14,7 @@ offline from frozen data.
 
 **Project website:** [silviuburz.github.io/polymarket-copy-trading-audit](https://silviuburz.github.io/polymarket-copy-trading-audit/)
 
-**Article:** *Finance Research Letters*, article 111223 (in press),
+**Article:** *Finance Research Letters* 115 (2027), article 111223,
 [doi:10.1016/j.frl.2026.111223](https://doi.org/10.1016/j.frl.2026.111223).
 
 **Archived copy:** the code at tag `frl-r1` and both data archives are on

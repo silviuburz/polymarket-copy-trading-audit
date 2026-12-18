@@ -181,15 +181,21 @@ class PaperSiteTests(unittest.TestCase):
         self.assertIn("{Burz, Silviu and Chiru, Costin-Gabriel and Rebedea, Traian}", citation)
         self.assertIn("{Finance Research Letters}", citation)
 
-    def test_dois_agree_across_page_bibtex_and_citation_file(self):
+    def test_citation_details_agree_across_page_bibtex_and_citation_file(self):
         article, archive = "10.1016/j.frl.2026.111223", "10.5281/zenodo.25319504"
         self.assertEqual(self.page.meta["citation_doi"], [article])
+        self.assertEqual(self.page.meta["citation_volume"], ["115"])
+        self.assertEqual(self.page.meta["citation_publication_date"], ["2027"])
         self.assertIn(f"https://doi.org/{article}", self.page.links)
         self.assertIn(f"https://doi.org/{archive}", self.page.links)
-        self.assertIn(f"doi     = {{{article}}}", (SITE / "citation.bib").read_text(encoding="utf-8"))
+        bib = (SITE / "citation.bib").read_text(encoding="utf-8")
+        for field in (f"doi     = {{{article}}}", "volume  = {115}", "year    = {2027}", "pages   = {111223}"):
+            self.assertIn(field, bib)
         cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
         self.assertIn(f'\ndoi: "{archive}"', cff)
-        self.assertIn(f'\n  doi: "{article}"', cff)
+        for field in (f'\n  doi: "{article}"', "\n  volume: 115\n", "\n  year: 2027\n", '\n  start: "111223"\n'):
+            self.assertIn(field, cff)
+        self.assertNotIn("in-press", cff)
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn(f"https://doi.org/{article}", readme)
         self.assertIn(f"https://doi.org/{archive}", readme)
