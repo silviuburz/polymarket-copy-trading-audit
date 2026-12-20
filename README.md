@@ -1,48 +1,44 @@
 # Realistic Entry Prices Turn Apparent Polymarket Copy-Trading Profits into Losses
 
-Code, data, and reference outputs for the Finance Research Letters article by
-Silviu Burz, Costin-Gabriel Chiru, and Traian Rebedea. With this package you
-can find the source of every number in the article and recompute all of them
-offline from frozen data.
+[![Article DOI](https://img.shields.io/badge/Finance%20Research%20Letters-10.1016%2Fj.frl.2026.111223-eb6500)](https://doi.org/10.1016/j.frl.2026.111223)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319504.svg)](https://doi.org/10.5281/zenodo.25319504)
+[![Project page](https://img.shields.io/badge/project%20page-silviuburz.github.io-2ea44f)](https://silviuburz.github.io/polymarket-copy-trading-audit/)
+[![Code license: MIT](https://img.shields.io/badge/code-MIT-yellow)](LICENSE-code)
+[![Derived data license: CC BY 4.0](https://img.shields.io/badge/derived%20data-CC%20BY%204.0-lightgrey)](LICENSE-data)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-3776ab?logo=python&logoColor=white)](requirements-lock.txt)
+
+On the same 1,470 copied trades, the mean simulated return changed from
++20.53% to −0.58% when the follower had to pay at least the leader's price.
+This repository lets you check both results and rerun the study offline.
+
+Silviu Burz, Costin-Gabriel Chiru and Traian Rebedea. *Finance Research
+Letters* 115 (2027), article 111223. See [CITATION.cff](./CITATION.cff)
+for the article and archive identifiers. Zenodo preserves the code at
+`frl-r1` and both data archives.
 
 ## Start here
 
-**Check a number without running anything.** Two guides describe the package:
+To check a number without running code, use these two guides:
 
-- [RESULTS_INDEX.md](RESULTS_INDEX.md) shows where each table, figure, and
-  number of the article and its online supplement comes from: the output file
-  in this repository and the field inside it.
-- [DATA_DICTIONARY.md](DATA_DICTIONARY.md) describes each input file: what it
-  holds, the units of its fields, and where, when, and how its data were
-  collected.
+- [RESULTS_INDEX.md](RESULTS_INDEX.md) maps each result in the article and
+  supplement to a file and field. Start with the two headline returns.
+- [DATA_DICTIONARY.md](DATA_DICTIONARY.md) describes the inputs, their
+  units and how the authors collected them.
 
-**Recompute everything.** The analysis has two parts. Each part has a data
-archive of about 1 GB, attached to a GitHub release, and an offline run. An
-offline run needs no internet connection and no API key: it checks every
-input file against the archive's manifest, recomputes every output from the
-frozen inputs, and stops at the first value that differs from the reference
-copy in this repository.
+The full calculation uses two archives of about 1 GB each. After download,
+neither part needs a network connection or an API key. The program checks
+the inputs against the archive's file list. It stops if a result differs
+from the reference copy.
 
-- **Part 1: core backtest and sensitivity grid.** It covers Tables 1-5, A.1-A.3,
-  B.1, and C.1, Figures 1, 3, and 4, and the online supplement. Its data archive is
-  `polymarket-copy-trading-data.zip` (release `frl-v1`). The offline run takes
-  about 75 minutes. It simulates every copied trade again under both price
-  rules: the archived price plus a premium, and the leader-price floor. Then it
-  recomputes the returns, intervals, comparison pools, persistence tests, and
-  audits, runs the 1,030 cases of the sensitivity grid, and draws the figures.
-- **Part 2: order-book, oracle-timing, midrange, and API checks.** It covers
-  Appendix E (Tables E.1-E.5), Figure 2 (which plots the values of Tables E.1
-  and E.2), the midrange row of Table 4, and the related
-  text. Its data archive is `polymarket-copy-trading-r1-data.zip` (release
-  `frl-r1`); it also reads the Part 1 archive. The offline run takes about 12
-  minutes. It rebuilds the order book at the price time of each copied trade
-  from archived order-book rows, and it finds other buyers' purchases. It dates
-  the oracle's outcome proposals from on-chain events and compares the v1 and
-  v2 Polymarket Data APIs. It also reruns the baseline policy on three other
-  input sets and applies the midrange ranking rule.
-
-Neither run collects data from the internet again; the data dictionary says
-where every input came from.
+- Part 1 takes about 75 minutes. It runs both pricing rules on the same trades,
+  checks the returns and runs 1,030 variations of the strategy. It covers
+  Tables 1-5, A.1-A.3, B.1 and C.1, Figures 1, 3 and 4, and the supplement.
+- Part 2 takes about 12 minutes and needs both archives. It reconstructs the
+  order books and checks other buyers' trades. It dates proposed outcomes
+  from blockchain records and compares two versions of the Polymarket Data
+  API. It also tests three alternative inputs and a ranking based on midrange
+  prices. These checks cover Appendix E, Figure 2 and the midrange row of
+  Table 4.
 
 ### Run everything
 
@@ -62,29 +58,27 @@ python3 reproduce_all.py           # about 1.5 hours: downloads the data (about 
   `.venv`, runs the unit tests, checks every Part 2 number of the results
   index against the stored outputs, and recomputes the Part 1 headline
   returns from the stored ledgers.
-- The full run does the same, then downloads both data archives, checks their
-  SHA-256, extracts them (and deletes the ZIP files), runs Parts 1 and 2, and
-  draws the article's figures: Figures 1, 3, and 4 from the Part 1 outputs, and
-  Figure 2 from the Part 2 outputs.
+- The full run starts with those checks. It downloads both archives, verifies
+  their SHA-256 checksums and extracts them. It deletes the ZIP files after
+  extraction. Then it runs both parts and draws all four article figures.
 - The script prints each step with its time and ends with `PASSED` or `FAILED`
   for each check. `replication/SUMMARY.md` keeps the result, and
   `replication/logs/` keeps the full log.
-- If a step stops, for example for lack of disk space, the script says why and
-  what to do. Run the same command again to continue: finished parts are kept.
+- If a step fails, follow the message and run the same command again.
+  The script keeps completed parts.
+- To use the Zenodo copies, put both ZIP files in `replication/data/` before
+  the full run. The script checks their SHA-256 and skips the download.
 - Options: `--part 1` or `--part 2` runs one part; `--work-dir PATH` puts the
   data and outputs on another disk; `--python PATH` chooses the Python
   interpreter. To remove everything that the script made, delete
   `replication/` and `.venv/`.
 
-The rest of this file is reference material: how to run each part by hand,
-what each run recomputes, and where the code is.
-
 ## Run the parts by hand
 
 Install the pinned packages with `python -m pip install -r requirements-lock.txt`.
-Download the two archives, compare their SHA-256 with the values below
-(`sha256sum` on Linux, `Get-FileHash -Algorithm SHA256` in PowerShell), and
-extract them outside the checkout:
+Download both archives from the table or the Zenodo record above. Check the
+SHA-256 values with `sha256sum` on Linux or `Get-FileHash -Algorithm SHA256`
+in PowerShell. Extract the files outside the checkout.
 
 | archive | release | bytes | SHA-256 |
 |---|---|---:|---|
@@ -146,64 +140,64 @@ E.1 and E.2.
 | `receipts` | Table E.3 note (feed legs match their on-chain receipts) | 2 s |
 | `world_cup` | Table E.1 note (cross-check with the World Cup collector) | under 1 s |
 
-## What the runs recompute and what they take as given
+## What each run checks
 
-**Part 1**
+### Part 1
 
-- Recomputes every copied trade and its return under the archived-price rule,
-  m + c, and the leader-price floor, max(m + c, p_leader). From these it
-  recomputes the summaries by price range, holding time, and premium; the
-  intervals and equal-leader means; the inclusion shares of a leader bootstrap
-  (that is, a resampling of whole leaders with replacement); the comparisons
-  with random wallets; and rank persistence. It also recomputes the synthetic
-  breakeven grid, the 24 validator cases, the source, receipt, and clock
-  audits, the 1,030 policy cases of the sensitivity grid, and the five figures.
-- Takes as given the frozen normalized trades, positions, price histories,
-  settlements, and cached replies of Polygon nodes (the live Polymarket Data
-  API v1 closed in November 2026). It also takes as given the declared
-  protocol dates and parameters (`policy_freeze_20260522.json`), the join
-  counts of the raw scoring fields, and the accounting totals of the API
-  endpoints.
+The simulator prices a copy at the archived price `m` plus the premium `c`.
+The floor raises that price to `max(m + c, p_leader)`, where `p_leader` is
+the price the leader paid. The simulator recomputes returns by price range,
+holding time and premium. It also checks intervals, equal weights per leader,
+comparisons with random wallets and how long leaders keep their ranks.
 
-**Part 2**
+The remaining checks cover how often resampled groups include each leader,
+the synthetic break-even grid, 24 validation cases and 1,030 policy variations.
+Part 1 also checks sources, receipts and timing, and draws five figures.
 
-- Recomputes every number of Appendix E, the midrange row of Table 4, and the
-  related text (the step table above lists the checks). For the three reruns
-  and the midrange rule, the Part 1 simulator runs the baseline selection and
-  trading policy again on the stored inputs.
-- Takes as given the raw collections that are not redistributed: the hour
-  files of PMXT (a public archive of Polymarket order-book messages), the Data
-  API v1 and v2 wallet files, and the daily snapshot archives. The data archive
-  lists the SHA-256 of each. It also takes as given the event stores and the
-  strict-clock normalization that the reruns start from, the recorded price
-  lookups and node replies, and the per-wallet counts and digests of the v1
-  and v2 trade keys (the key lists are equal for every wallet). In the
-  rebuild-accuracy hours, it takes as given the list of assets with a snapshot
-  pair. One calibration reading is stored, not recomputed (see the end of the
-  results index).
+Inputs include the saved trades, positions, prices, settlements and Polygon
+node responses. Polymarket closed Data API v1 in November 2026. The program
+uses the dates and settings in `policy_freeze_20260522.json`, the join counts
+for scoring fields and the totals for each API endpoint as supplied.
+
+### Part 2
+
+Part 2 recomputes the Appendix E numbers, the midrange row of Table 4 and
+the related text values. It calls the Part 1 simulator for the three extra
+runs and the midrange rule.
+
+The archives list checksums for the original PMXT hourly order books,
+wallet files from both API versions and daily snapshots. They do not include
+those original collections. The checks start from the stored events and
+their normalized timestamps. They use the recorded price lookups, node
+responses and the counts and digests of trade keys for each wallet.
+Both API versions returned the same keys for every wallet.
+
+The check on reconstruction accuracy uses the supplied list of assets with
+paired snapshots. One calibration reading comes from the archive. The end
+of the results index identifies it.
 
 ## Repository layout
 
-- `reproduce_all.py`: the one-command run of Start here (Python standard
-  library only).
-- `tools/`: the runners (Part 1: `reproduce_copy_trading.py` and the
-  `copy_trading_repro_*.py` modules; Part 2: `reproduce_frl_r1.py` and
-  `frl_r1_replay.py`), the checks, and the unit tests. `export_frl_r1_facts.py`
-  and `prepare_frl_r1_inputs.py` built the Part 2 archive on the authors'
-  collection machine and are included for transparency.
-  `frl_r1_results_index.py` and `frl_r1_data_dictionary.py` write Part 2 of the
-  results index and Archive 2 of the data dictionary.
+- `reproduce_all.py` runs the steps under Start here. The runner itself
+  needs only the Python standard library.
+- `tools/` contains the runners and tests. Part 1 uses
+  `reproduce_copy_trading.py` and `copy_trading_repro_*.py`. Part 2 uses
+  `reproduce_frl_r1.py` and `frl_r1_replay.py`.
+- The authors built the second archive on the collection machine using
+  `export_frl_r1_facts.py` and `prepare_frl_r1_inputs.py` in `tools/`.
+  You do not need these scripts to rerun the study.
+- `tools/frl_r1_results_index.py` and `tools/frl_r1_data_dictionary.py`
+  write the Part 2 entries in the results index and data dictionary.
 - `analysis/`: the code that collected the data and computed the results; the
   Part 2 scripts are `studies/d1_rebuild/frl_r1_*.py` (`d1_rebuild` and
   `wi204`-`wi213` are internal module names).
 - `analysis/metrics_v2/`: the reference outputs, with which the runs compare
   their results; no run reads them as inputs. The Part 2 outputs are in
   `frl_r1_book_check_20261202/`.
-- `docs/research/paper_copy_trading/`: the reference figures and their scripts
-  (`submission/figures/`) and `release/REPRODUCTION_STATUS.json`, the record of
-  a clean-room run of the two commands of Start here on a fresh clone (the
-  environment, the result of each check, and the SHA-256 of every input,
-  program, output, and figure).
+- `docs/research/paper_copy_trading/`: reference figures and their scripts
+  under `submission/figures/`. The file `release/REPRODUCTION_STATUS.json`
+  records both commands on a fresh clone. It lists the environment, check
+  results and SHA-256 checksums of inputs, programs, outputs and figures.
 
 ## Software tests
 
@@ -222,8 +216,8 @@ downloads both.
 
 ## License
 
-- Code: [MIT](LICENSE-code).
-- Derived data, schemas, manifests, and documentation: [CC BY 4.0](LICENSE-data).
+- Code: MIT.
+- Derived data, schemas, manifests and documentation: CC BY 4.0.
   Third-party source records in the two data archives keep their source terms;
   the PMXT order-book rows in `polymarket-copy-trading-r1-data.zip` are CC BY
   4.0, credited to PMXT, from the unmodified Pendulum Flow mirror.
