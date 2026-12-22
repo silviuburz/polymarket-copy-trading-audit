@@ -1,6 +1,7 @@
 """Check the paper landing page's links, citation, figures, and numerical claims."""
 import hashlib
 import json
+import os
 import struct
 import unittest
 from html.parser import HTMLParser
@@ -128,6 +129,13 @@ class PaperSiteTests(unittest.TestCase):
         probe = json.loads((r1_dir / "frl_r1_midpoint_probe.json").read_text(encoding="utf-8"))["summary"]["all"]
 
         p60 = primary["arms"]["prospective_days_1_60"]
+        limited = next(case for case in cases["cases"]
+                       if case["arm"] == "prospective150" and case["execution"]["delay"] == 3600
+                       and case["execution"]["gate"] == "G1_fill_le_leader")
+        limited_floor = limited["floors"]["leader_fill_floor"]["summary"]
+        self.assertEqual(limited["baseline"]["n"], limited_floor["n"])
+        self.assertLess(limited_floor["ci95"][0], 0)
+        self.assertGreater(limited_floor["ci95"][1], 0)
         remaining = p60["baseline"]["drop_top_two"]
         remaining_floor = p60["floors"]["leader_fill_floor"]["summary"]["drop_top_two"]
         self.assertEqual(remaining["n"], remaining_floor["n"])
@@ -147,6 +155,9 @@ class PaperSiteTests(unittest.TestCase):
             "d60-floor": signed_pct(p60["floors"]["leader_fill_floor"]["summary"]["mean_pct"]),
             "d60-floor-low": signed_num(p60["floors"]["leader_fill_floor"]["summary"]["ci95"][0]),
             "d60-floor-high": signed_num(p60["floors"]["leader_fill_floor"]["summary"]["ci95"][1]),
+            "price-limit-n": f"{limited['baseline']['n']:,}",
+            "price-limit-archived": signed_pct(limited["baseline"]["mean_pct"]),
+            "price-limit-floor": signed_pct(limited_floor["mean_pct"]),
             "remaining-n": str(remaining["n"]),
             "remaining-archived": signed_pct(remaining["mean_pct"]),
             "remaining-floor": signed_pct(remaining_floor["mean_pct"]),
@@ -172,6 +183,66 @@ class PaperSiteTests(unittest.TestCase):
         for field, value in expected.items():
             with self.subTest(field=field):
                 self.assertEqual(self.page.values[field].strip(), value)
+
+    def test_delay_results_use_the_same_trades_for_both_rules(self):
+        displayed = json.loads(self.page.values["delay-results"])
+        for rule, filename in (("archived", "wi212_latency_decay_audit_60d.json"),
+                               ("floor", "leader_price_floor_delay_60d_20261119.json")):
+            source = json.loads((METRICS / filename).read_text(encoding="utf-8"))["prospective"]
+            count = source["common_support"]["n"]
+            self.assertIn(f"{count:,}", self.page.values["waits"])
+            self.assertEqual(list(displayed), [str(r["delay_seconds"] // 60) for r in source["delays"]])
+            for row in source["delays"]:
+                summary = row["common_support_summary"]
+                minutes = row["delay_seconds"] // 60
+                self.assertEqual(summary["n"], count)
+                self.assertEqual(displayed[str(minutes)][rule],
+                                 [summary["event_weighted_mean_pct"], *summary["leader_clustered"]["ci95"]])
+                if minutes == 1:
+                    excluded = row["coverage"]["excluded"]["infeasible_fill"]
+                    self.assertEqual(self.page.values["delay-excluded"], str(excluded))
+                    self.assertEqual(count + excluded, row["coverage"]["requested"])
+                    low, high = row["paired_vs_one_hour"]["leader_bootstrap"]["ci95"]
+                    self.assertLess(low, 0)
+                    self.assertGreater(high, 0)
+                if minutes in (1, 60):
+                    self.assertEqual(self.page.values[f"delay-{minutes}-{rule}"],
+                                     signed_pct(summary["event_weighted_mean_pct"]))
+
+    @unittest.skipUnless(os.environ.get("SITE_BROWSER"), "Set SITE_BROWSER for the Playwright checks")
+    def test_delay_selection_and_sample_switches(self):
+        from playwright.sync_api import sync_playwright
+
+        rows = json.loads(self.page.values["delay-results"])
+        with sync_playwright() as pw:
+            browser = pw.chromium.launch(channel=os.environ["SITE_BROWSER"])
+            page = browser.new_page(reduced_motion="reduce")
+            page.set_default_timeout(4000)
+            page.goto((SITE / "index.html").as_uri() + "#demo")
+            demo = page.locator("#demo")
+            value = demo.locator("#settlement-value")
+            for minutes, row in rows.items():
+                demo.locator(f'[name=delay][value="{minutes}"]').check()
+                for rule in ("archived", "floor"):
+                    demo.locator(f"[data-timing={rule}]").check()
+                    self.assertEqual(value.inner_text(), f"${100 + row[rule][0]:.2f}")
+                    gap = row["archived"][0] - row["floor"][0]
+                    self.assertEqual(demo.locator("#price-gap").inner_text(), f"${gap:.2f}")
+                    means = [r[rule][0] for r in rows.values()]
+                    self.assertEqual(demo.locator("#delay-gap").inner_text(), f"${max(means) - min(means):.2f}")
+
+            demo.locator("[value=all]").check()
+            self.assertTrue(demo.locator("#waits").is_hidden())
+            self.assertEqual(value.inner_text(), "$99.42")
+            demo.locator("[data-all=d60-leader-own]").check()
+            demo.locator("[value=books]").check()
+            self.assertEqual(value.inner_text(), "$107.09")
+            demo.locator("[data-books=r1-book]").check()
+            self.assertEqual(value.inner_text(), "$92.82")
+            demo.locator("[value=timing]").check()
+            self.assertEqual(value.inner_text(), "$121.95")
+            self.assertTrue(demo.locator("[data-books=r1-book]").is_disabled())
+            browser.close()
 
     def test_local_links_and_page_anchors_resolve(self):
         for link in self.page.links:
@@ -245,7 +316,10 @@ class PaperSiteTests(unittest.TestCase):
 
     def test_site_has_no_external_runtime_dependencies(self):
         version = hashlib.sha256((SITE / "site.js").read_bytes()).hexdigest()[:7]
-        self.assertEqual(self.page.scripts, [{"src": f"site.js?v={version}", "defer": None}])
+        self.assertEqual(self.page.scripts, [
+            {"src": f"site.js?v={version}", "defer": None},
+            {"id": "delay-results", "type": "application/json"},
+        ])
         css = (SITE / "styles.css").read_text(encoding="utf-8")
         self.assertNotIn("@import", css)
         self.assertNotIn("url(", css)

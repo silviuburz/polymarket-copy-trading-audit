@@ -27,8 +27,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image:alt" content="Order-book coverage and $100 trade returns on usable Polymarket order books under archived prices, the leader-price floor, and actual ask prices.">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=49cccad">
-  <script src="site.js?v=1a66c01" defer></script>
+  <link rel="stylesheet" href="styles.css?v=4540729">
+  <script src="site.js?v=cbcf664" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -153,6 +153,81 @@
           </aside>
         </div>
 
+        <details class="demo" id="demo" hidden>
+          <summary><span class="eyebrow">Try it</span> What matters more: speed or price?</summary>
+          <div class="demo-body">
+            <fieldset class="samples">
+              <legend>Copied trades in the first 60 days</legend>
+              <label><input type="radio" name="sample" value="timing" checked> Delay test (1,152 trades)</label>
+              <label><input type="radio" name="sample" value="all"> One-hour target (all 1,470 trades)</label>
+              <label><input type="radio" name="sample" value="books"> One-hour target (132 usable books)</label>
+            </fieldset>
+            <div class="demo-grid">
+              <fieldset id="waits">
+                <legend>How long would you wait after the leader buys?</legend>
+                <div class="delay-options">
+                  <label><input type="radio" name="delay" value="1" checked> 1 min</label>
+                  <label><input type="radio" name="delay" value="5"> 5 min</label>
+                  <label><input type="radio" name="delay" value="15"> 15 min</label>
+                  <label><input type="radio" name="delay" value="30"> 30 min</label>
+                  <label><input type="radio" name="delay" value="60"> 60 min</label>
+                </div>
+                <p class="demo-scope">At the one-minute target, <span data-claim="delay-excluded">318</span>
+                  archived prices exceeded 99&cent;. Adding one cent would put the price above
+                  the $1 payout. That left 1,152 trades to compare across all five delays.</p>
+              </fieldset>
+              <fieldset class="price-rules">
+                <legend>Mean return by price rule</legend>
+                <label>
+                  <input type="radio" name="price" checked data-timing="archived" data-all="d60-archived" data-books="r1-archived"
+                    data-note="The backtest adds one cent to the archived price. That price need not have been available to a buyer.">
+                  Archived price + 1&cent;
+                  <span class="bar" aria-hidden="true"></span><span class="rate"></span>
+                </label>
+                <label>
+                  <input type="radio" name="price" data-all="d60-leader-own"
+                    data-note="This is the leaders' own benchmark if they held to settlement. A follower arriving later could not count on that price.">
+                  Leaders' own prices
+                  <span class="bar" aria-hidden="true"></span><span class="rate"></span>
+                </label>
+                <label>
+                  <input type="radio" name="price" data-timing="floor" data-all="d60-floor" data-books="r1-floor"
+                    data-note="The follower pays the higher of the leader's price and the archived price plus one cent.">
+                  Leader-price floor
+                  <span class="bar" aria-hidden="true"></span><span class="rate"></span>
+                </label>
+                <label>
+                  <input type="radio" name="price" data-books="r1-book"
+                    data-note="The backtest buys $100 of shares from the cheapest offers first. Only the 132 usable books support this comparison.">
+                  Sellers' asking prices
+                  <span class="bar" aria-hidden="true"></span><span class="rate"></span>
+                </label>
+              </fieldset>
+              <div class="result-context" role="status" aria-atomic="true">
+                <p class="result-label">Mean value at settlement per $100</p>
+                <p class="result-number" id="settlement-value"></p>
+                <p class="interval" id="mean-interval"></p>
+                <p id="price-note"></p>
+                <dl id="delay-comparison">
+                  <div><dt id="price-gap-label"></dt><dd id="price-gap"></dd></div>
+                  <div><dt>Largest gap across delays with this rule</dt><dd id="delay-gap"></dd></div>
+                </dl>
+              </div>
+            </div>
+            <p class="demo-scope">Each row applies the reported mean return to one $100 trade.
+              The example excludes costs and does not reinvest gains.</p>
+          </div>
+          <script type="application/json" id="delay-results">
+            {
+              "1": {"archived":[23.106138,11.09445,35.117826],"floor":[-0.856204,-3.494311,1.781904]},
+              "5": {"archived":[22.896283,11.115994,34.676571],"floor":[-0.864997,-3.490087,1.760093]},
+              "15": {"archived":[21.46467,11.212433,31.716908],"floor":[-0.870499,-3.49233,1.751333]},
+              "30": {"archived":[21.385694,11.133633,31.637755],"floor":[-0.914949,-3.541836,1.711938]},
+              "60": {"archived":[21.953392,11.247966,32.658817],"floor":[-0.78153,-3.331814,1.768754]}
+            }
+          </script>
+        </details>
+
         <figure class="instrument">
           <div class="figure-heading">
             <span class="eyebrow">Figure 3 &middot; Which trades drove the gap?</span>
@@ -179,9 +254,38 @@
 
       <section class="section methods" id="methods" aria-labelledby="methods-title">
         <div class="section-heading">
-          <p class="eyebrow">Methods</p>
+          <p class="eyebrow">Methods &amp; interpretation</p>
           <h2 id="methods-title">From a leaderboard to a simulated purchase</h2>
         </div>
+        <details>
+          <summary>Would copying after one minute instead of an hour have helped?</summary>
+          <p>There was no clear advantage in the first 60 days. Table C.1 compares
+            the same 1,152 trades at both target delays.
+            With the archived price plus one cent, the mean return was
+            <span data-claim="delay-1-archived">+23.11%</span> at one minute and
+            <span data-claim="delay-60-archived">+21.95%</span> at one hour.
+            With the leader-price floor, the corresponding means were
+            <span data-claim="delay-1-floor">&minus;0.86%</span> and
+            <span data-claim="delay-60-floor">&minus;0.78%</span>.</p>
+          <p>For both rules, the 95% interval for the difference between one minute
+            and one hour included zero. Changing the price rule reversed the sign of
+            the mean at every delay. The first recorded price could come later than
+            the target time.</p>
+        </details>
+        <details>
+          <summary>Why not copy only when I can pay less than the leader?</summary>
+          <p>Waiting for a discount means missing trades that rise and never come back.
+            A lower price in the archive can also be an old quote or a midpoint,
+            not an offer to sell.</p>
+          <p>Supplementary Table S11 tests a related rule over 150 days: copy only if the
+            archived price plus one cent is no higher than the leader paid. The
+            <span data-claim="price-limit-n">2,816</span> copies averaged
+            <span data-claim="price-limit-archived">+18.74%</span> at that assumed price
+            and <span data-claim="price-limit-floor">&minus;1.32%</span> at the leader's price.
+            The 95% interval at the leader's price included zero.</p>
+          <p>The two busiest wallets often bought after someone proposed an outcome on the
+            blockchain. The records cannot tell us whether they waited for that signal.</p>
+        </details>
         <details>
           <summary>How did the study choose traders?</summary>
           <p>The study tracked 1,054 leaderboard wallets. Each day, the ranking used only positions
@@ -191,7 +295,7 @@
         </details>
         <details>
           <summary>What did the follower pay?</summary>
-          <p>The follower copied purchases at least an hour later and held them to settlement.
+          <p>In the main test, the follower copied purchases at least an hour later and held them to settlement.
             The first rule used the archived price plus one cent. The second used the higher of
             that amount and the leader's purchase price. The authors added this floor after
             collecting the data. It tests a pricing assumption, not a guaranteed offer.</p>
@@ -291,7 +395,7 @@
     </main>
 
     <footer class="site-footer">
-      <p><a href="https://silviuburz.com/research/">More research by Silviu Burz</a></p>
+      <p><a href="https://silviuburz.com/research/">Research overview</a></p>
       <p>Paper: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
         Code: <a href="https://github.com/silviuburz/polymarket-copy-trading-audit/blob/main/LICENSE-code">MIT</a>.
         Derived data &amp; docs: <a href="https://github.com/silviuburz/polymarket-copy-trading-audit/blob/main/LICENSE-data">CC BY 4.0</a>.</p>
