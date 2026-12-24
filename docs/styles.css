@@ -93,6 +93,19 @@ h1 {
 .button-primary:hover { background: #24465f; color: #fff; border-color: #24465f; }
 .button-secondary { border-color: #afc5ce; }
 .text-link { font-size: .87rem; font-weight: 600; }
+.supplement {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 .45rem;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 44px;
+  margin-top: .35rem;
+  text-decoration: none;
+}
+.supplement > span:first-child { text-decoration: underline; }
+.supplement .file-info { font-size: .83rem; font-weight: 400; color: var(--muted); white-space: nowrap; }
 .instrument { padding: 1.5rem; border: 1px solid var(--line); border-radius: 10px; }
 .instrument + .instrument,
 .demo + .instrument { margin-top: 2.4rem; }
@@ -244,6 +257,7 @@ figcaption strong { color: var(--text); }
   .actions { flex-direction: column; align-items: stretch; gap: .6rem; }
   .button { padding-inline: .85rem; font-size: .82rem; }
   .actions > .text-link { align-self: center; padding: .5rem; }
+  .supplement { justify-content: center; margin: 0 auto; }
   .instrument { padding: 1rem; }
   .demo summary { padding: 1rem .8rem; }
   .demo-body { padding: 0 .8rem 1rem; }

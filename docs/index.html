@@ -27,7 +27,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image:alt" content="Order-book coverage and $100 trade returns on usable Polymarket order books under archived prices, the leader-price floor, and actual ask prices.">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=4540729">
+  <link rel="stylesheet" href="styles.css?v=5aa364f">
   <script src="site.js?v=cbcf664" defer></script>
 </head>
 <body>
@@ -71,6 +71,10 @@
           <a class="button button-secondary" href="https://github.com/silviuburz/polymarket-copy-trading-audit">Code &amp; replication <span aria-hidden="true">&nearr;</span></a>
           <a class="text-link" href="#citation">Cite this work <span aria-hidden="true">&darr;</span></a>
         </div>
+        <a id="supplement" class="text-link supplement" href="supplement.pdf" type="application/pdf" target="_blank" rel="noopener">
+          <span>Supplementary material <span aria-hidden="true">&nearr;</span></span>
+          <span class="file-info">(PDF, 12 pages)</span>
+        </a>
       </section>
 
       <figure class="instrument">
@@ -277,7 +281,9 @@
           <p>Waiting for a discount means missing trades that rise and never come back.
             A lower price in the archive can also be an old quote or a midpoint,
             not an offer to sell.</p>
-          <p>Supplementary Table S11 tests a related rule over 150 days: copy only if the
+          <p><a href="supplement.pdf#page=10" type="application/pdf" target="_blank" rel="noopener"
+            aria-label="Supplementary Table S11 (PDF, page 10)" title="PDF, page 10">Supplementary Table S11</a>
+            tests a related rule over 150 days: copy only if the
             archived price plus one cent is no higher than the leader paid. The
             <span data-claim="price-limit-n">2,816</span> copies averaged
             <span data-claim="price-limit-archived">+18.74%</span> at that assumed price

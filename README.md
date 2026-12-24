@@ -21,7 +21,8 @@ for the article and archive identifiers. Zenodo preserves the code at
 To check a number without running code, use these two guides:
 
 - [RESULTS_INDEX.md](RESULTS_INDEX.md) maps each result in the article and
-  supplement to a file and field. Start with the two headline returns.
+  [online supplement](./docs/supplement.pdf) to a file and field. Start
+  with the two headline returns.
 - [DATA_DICTIONARY.md](DATA_DICTIONARY.md) describes the inputs, their
   units and how the authors collected them.
 

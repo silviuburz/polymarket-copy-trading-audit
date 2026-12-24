@@ -12,6 +12,10 @@ question. Use **Read the paper**, **Code & replication** and **Cite this work**
 once each. Place the website link beside the first author's name. Label
 the footer link **Research overview**. Keep this page's own canonical URL.
 
+Place **Supplementary material** below the three actions. Show the page
+count and link straight to the PDF. The price-limit answer links to
+[Table S11 on page 10](./supplement.pdf#page=10) of the same file.
+
 Describe what the study tested and what the software did. Keep author
 names in the byline, citations and metadata rather than repeating them
 in the methods and findings.
@@ -85,6 +89,9 @@ to the first seven characters of the file's SHA-256 checksum.
 - [styles.css](./styles.css) controls screen and print layouts.
 - [site.js](./site.js) handles the price comparison, panel selection and BibTeX copying.
 - [citation.bib](./citation.bib) matches the citation on the page.
+- [supplement.pdf](./supplement.pdf) is an unchanged copy of the
+  [12-page supplement](https://ars.els-cdn.com/content/image/1-s2.0-S1544612326017496-mmc1.pdf)
+  published with the [article](https://doi.org/10.1016/j.frl.2026.111223).
 - [Figure 2](./assets/order-books.png) shows order-book coverage and returns.
   [Figure 3](./assets/returns-and-concentration.png) shows how much the
   results depend on price ranges and individual wallets.
